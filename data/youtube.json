@@ -1,10 +1,18 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-11-28T13:32:45.828529+00:00",
+  "lastUpdated": "2026-11-28T21:16:57.604847+00:00",
   "channelTitle": "ivanguys",
   "subscribers": 672,
-  "videoCount": 196,
+  "videoCount": 197,
   "videos": [
+    {
+      "id": "eYjUeVv30IM",
+      "title": "#subte #freestyle #opera #rapero",
+      "url": "https://www.youtube.com/watch?v=eYjUeVv30IM",
+      "thumbnail": "https://i2.ytimg.com/vi/eYjUeVv30IM/hqdefault.jpg",
+      "published": "2026-11-28T18:00:30+00:00",
+      "type": "video"
+    },
     {
       "id": "JWOqcMSFv7Y",
       "title": "TAN CIERTO XD #yosoydelos7mil #stumbleguys #elpersonajedelasemana #pesopluma #roblox",
@@ -115,14 +123,6 @@
       "url": "https://www.youtube.com/watch?v=oXFzs_y944c",
       "thumbnail": "https://i4.ytimg.com/vi/oXFzs_y944c/hqdefault.jpg",
       "published": "2026-11-03T23:00:36+00:00",
-      "type": "video"
-    },
-    {
-      "id": "VwjgQiOsvY8",
-      "title": "SOLO QUEDAN 2 DÍAS. 🚨🗡️ | OCARINA OF TIME REMAKE",
-      "url": "https://www.youtube.com/watch?v=VwjgQiOsvY8",
-      "thumbnail": "https://i3.ytimg.com/vi/VwjgQiOsvY8/hqdefault.jpg",
-      "published": "2026-11-02T23:00:22+00:00",
       "type": "video"
     }
   ]
