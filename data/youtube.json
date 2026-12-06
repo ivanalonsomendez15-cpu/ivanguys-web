@@ -1,10 +1,18 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-06T03:53:06.555902+00:00",
+  "lastUpdated": "2026-12-06T13:18:06.878303+00:00",
   "channelTitle": "ivanguys",
   "subscribers": 671,
-  "videoCount": 197,
+  "videoCount": 198,
   "videos": [
+    {
+      "id": "jePMsFbSGlI",
+      "title": "USA ESTE SONIDO PARA OBTENER  MUCHAS VISITAS #viral #shorts",
+      "url": "https://www.youtube.com/watch?v=jePMsFbSGlI",
+      "thumbnail": "https://i3.ytimg.com/vi/jePMsFbSGlI/hqdefault.jpg",
+      "published": "2026-12-06T10:30:03+00:00",
+      "type": "short"
+    },
     {
       "id": "eYjUeVv30IM",
       "title": "#subte #freestyle #opera #rapero",
@@ -115,14 +123,6 @@
       "url": "https://www.youtube.com/watch?v=x-GVftDgwaI",
       "thumbnail": "https://i1.ytimg.com/vi/x-GVftDgwaI/hqdefault.jpg",
       "published": "2026-11-04T23:00:03+00:00",
-      "type": "video"
-    },
-    {
-      "id": "oXFzs_y944c",
-      "title": "MAÑANA. 💚🗡️",
-      "url": "https://www.youtube.com/watch?v=oXFzs_y944c",
-      "thumbnail": "https://i4.ytimg.com/vi/oXFzs_y944c/hqdefault.jpg",
-      "published": "2026-11-03T23:00:36+00:00",
       "type": "video"
     }
   ]
