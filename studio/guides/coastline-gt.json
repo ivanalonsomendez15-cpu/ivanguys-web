@@ -1,0 +1,26 @@
+{
+  "version": "Guía provisional — V187 pendiente de contraste",
+  "sections": [
+    {
+      "heading": "Explorar Oviedo",
+      "paragraphs": [
+        "Abre el juego desde su enlace original, sin descargar un instalador. Usa el menú para conducir o explorar a pie. Puedes entrar o salir del coche mediante la acción que muestre la interfaz y consultar los modos de cámara disponibles."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Conducción, móvil y mapa",
+      "paragraphs": [
+        "Utiliza los controles de acelerador, freno y dirección que muestre el juego. En móvil están disponibles botones táctiles. Toca el minimapa para ampliar el mapa; arrastra para desplazarte, acerca o aleja con zoom o pellizco y utiliza X para cerrar si aparece. Usa el buscador de calles y el GPS cuando estén disponibles. Comprueba los controles exactos en el menú de la versión actual."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Rendimiento y exploración",
+      "paragraphs": [
+        "Consulta el mapa antes de iniciar una ruta. Detén el vehículo antes de cambiar de modo. Si el navegador pierde el foco, vuelve al juego y comprueba los controles antes de continuar. Las representaciones de edificios pueden ser aproximadas."
+      ],
+      "controls": []
+    }
+  ]
+}
