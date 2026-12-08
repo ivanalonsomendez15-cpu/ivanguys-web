@@ -1,49 +1,238 @@
 {
-  "version": "Controles de la edición anterior; V12 pendiente de contraste",
+  "version": "V13.0",
   "sections": [
     {
-      "heading": "Cómo empezar y modos",
+      "heading": "1. Primeros pasos",
       "paragraphs": [
-        "Descarga el HTML y ábrelo en un navegador moderno. El menú permite iniciar una partida, entrar en multijugador, competitivo, clásico o seleccionar mapa. Para los modos online necesitas conexión. Sigue las instrucciones de cada sala y de sus rondas."
-      ],
-      "controls": []
+        "Descarga GRIDLOCK.html desde el enlace oficial permanente: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html. Abre el archivo en un navegador moderno. El modo de oleadas puede jugarse localmente; las funciones de red requieren conexión a Internet y que PeerJS esté disponible.",
+        "En el menú principal puedes entrar directamente a jugar, elegir uno de los mapas, acceder a multijugador, clásico, competitivo, configuración, perfil, amigos y clasificación. Si cambias de versión, exporta antes tu progreso desde Configuración."
+      ]
     },
     {
-      "heading": "PC y teclado",
-      "paragraphs": [],
+      "heading": "2. Teclado y ratón",
+      "paragraphs": [
+        "En ordenador, haz clic en la pantalla de juego para capturar el puntero. Mantén pulsado el disparo para fuego continuo. La inspección y la recarga son acciones independientes. El apuntado aproxima el arma a la mira y reduce la dispersión; no constituye un zoom óptico."
+      ],
       "controls": [
         [
-          "W A S D",
-          "Moverse."
+          "W / A / S / D",
+          "Desplazamiento hacia delante, izquierda, atrás y derecha."
         ],
         [
-          "Ratón / clic",
-          "Apuntar / disparar."
+          "Flechas arriba y abajo",
+          "Alternativa para avanzar y retroceder."
         ],
         [
-          "R / Shift",
-          "Recargar / correr."
+          "Flechas izquierda y derecha",
+          "Girar si el puntero no está capturado."
         ],
         [
-          "T / O",
-          "Chat multijugador / ajustes."
+          "Ratón",
+          "Orientar la cámara."
         ],
         [
-          "F / Tab",
-          "Inspeccionar arma / marcador multijugador."
+          "Botón izquierdo",
+          "Disparar; mantener para fuego continuo."
         ],
         [
-          "Enter / Esc",
-          "Enviar o cancelar el chat."
+          "Botón derecho",
+          "Mantener para apuntar."
+        ],
+        [
+          "R",
+          "Recargar."
+        ],
+        [
+          "Shift",
+          "Correr."
+        ],
+        [
+          "F",
+          "Inspeccionar el arma."
+        ],
+        [
+          "T",
+          "Chat de partida online."
+        ],
+        [
+          "TAB",
+          "Marcador multijugador; volver a pulsar para cerrar."
+        ],
+        [
+          "O",
+          "Abrir los ajustes."
+        ],
+        [
+          "Esc",
+          "Liberar el puntero según el navegador."
         ]
       ]
     },
     {
-      "heading": "Móvil, comunicación y consejos",
+      "heading": "3. Mando estándar",
       "paragraphs": [
-        "Activa el modo móvil si es necesario. Usa el joystick táctil, la zona de cámara y los botones que aparecen durante la partida. En los descansos entre rondas, espera a que termine la cuenta atrás. Recarga a cubierto y consulta el marcador. Ajusta la sensibilidad desde el menú."
+        "V13 incorpora compatibilidad inicial mediante la API Gamepad de navegadores compatibles. Conecta el mando por USB o Bluetooth y pulsa un botón si el navegador no lo detecta inicialmente. No todos los modelos utilizan la misma distribución; la compatibilidad con mandos físicos todavía no se ha verificado."
       ],
-      "controls": []
+      "controls": [
+        [
+          "Stick izquierdo",
+          "Moverse."
+        ],
+        [
+          "Stick derecho",
+          "Girar y ajustar la altura de la cámara."
+        ],
+        [
+          "Gatillo derecho",
+          "Disparar, mantener para fuego continuo."
+        ],
+        [
+          "Gatillo izquierdo",
+          "Apuntar."
+        ],
+        [
+          "X / cuadrado",
+          "Recargar."
+        ],
+        [
+          "Y / triángulo",
+          "Inspeccionar."
+        ],
+        [
+          "Pulsar stick izquierdo",
+          "Correr."
+        ],
+        [
+          "Start / Options",
+          "Abrir configuración."
+        ]
+      ]
+    },
+    {
+      "heading": "4. Controles móviles",
+      "paragraphs": [
+        "En Configuración, selecciona Móvil como dispositivo para mostrar el joystick virtual y los controles táctiles. Gira la cámara arrastrando en la zona de mirada; usa los botones de acción. El modo ordenador se puede seleccionar manualmente si lo prefieres."
+      ],
+      "controls": [
+        [
+          "Joystick izquierdo",
+          "Desplazamiento."
+        ],
+        [
+          "Zona derecha de mirada",
+          "Mover la cámara."
+        ],
+        [
+          "●",
+          "Disparar; mantener pulsado para fuego continuo."
+        ],
+        [
+          "R",
+          "Recargar."
+        ],
+        [
+          "CORRER",
+          "Correr."
+        ],
+        [
+          "F",
+          "Inspeccionar el arma."
+        ],
+        [
+          "☰",
+          "Abrir ajustes."
+        ],
+        [
+          "CHAT",
+          "Abrir chat en multijugador."
+        ]
+      ]
+    },
+    {
+      "heading": "5. Oleadas contra bots",
+      "paragraphs": [
+        "JUGAR comienza una partida contra enemigos controlados por el juego. El HUD indica salud, munición, oleada, bajas y minimapa. Derrota a los enemigos para avanzar de oleada; las siguientes incrementan la dificultad. La salud se recupera gradualmente mientras sigues vivo y la munición de reserva se consume al recargar.",
+        "Los enemigos de V13 pueden buscar rutas por las celdas del mapa, además de perseguirte cuando tienen línea de visión. Los impactos en la cabeza conceden daño adicional; apunta a la altura de la cabeza del modelo. Si te eliminan, puedes reintentar o volver al menú. La repetición táctica muestra las posiciones registradas durante el tramo capturado."
+      ]
+    },
+    {
+      "heading": "6. Escenarios",
+      "paragraphs": [
+        "Original es el mapa clásico de 16×16; Arsenal es un entorno industrial de 24×24; Laberinto tiene corredores y una ambientación oscura; Duna presenta una temática desértica; Terracota utiliza calles y estructuras de tonos cálidos. Selecciona MAPA y después JUGAR. Las cinco distribuciones de V12 se conservan; V13 añade proyección corregida, franjas, luces de techo y sombreado.",
+        "Los fragmentos dorados de determinados espacios pueden recogerse jugando contra bots con sesión iniciada. Cada fragmento identificado se recompensa una sola vez."
+      ]
+    },
+    {
+      "heading": "7. Multijugador por sala",
+      "paragraphs": [
+        "Desde MULTIJUGADOR, crea una sala o únete utilizando el código de cinco caracteres de otra persona. El anfitrión debe compartirlo con los demás jugadores; la sala muestra equipos rojo y azul y permite invitar a amigos. Vota el mapa antes de comenzar y espera a que el anfitrión inicie la partida.",
+        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cuando todos los integrantes de un equipo caen, se resuelve la ronda y se prepara la siguiente. La puntuación y el marcador detallado se consultan con TAB. Se muestran estadísticas de bajas, muertes, daño confirmado y salud. Usa la misma V13 en todos los dispositivos; no es compatible en red con V12.",
+        "El juego utiliza conexiones entre pares, no servidores dedicados. No se garantiza conectividad en todas las redes."
+      ]
+    },
+    {
+      "heading": "8. Clásico y competitivo",
+      "paragraphs": [
+        "CLÁSICO permite buscar partidas 1v1, 2v2, 3v3 o 4v4 sin modificar la clasificación competitiva. COMPETITIVO permite formatos 1v1, 2v2 y 3v3. Para desbloquearlo, crea una cuenta, inicia sesión y alcanza la oleada 2 contra bots.",
+        "Las partidas competitivas tienen un proceso inicial de posicionamiento de tres partidas y después utilizan el ELO. Consulta tu perfil y la clasificación. Si no se encuentran rivales en el tiempo de búsqueda, vuelve a intentarlo o utiliza una sala privada. No todas las funciones online han sido verificadas entre dispositivos reales en esta versión."
+      ]
+    },
+    {
+      "heading": "9. Combate y señales del HUD",
+      "paragraphs": [
+        "La mira central orienta el disparo. El cargador y la reserva se muestran abajo a la derecha; la salud abajo a la izquierda. Recarga antes de quedarte sin munición, especialmente al entrar en zonas abiertas. Los indicadores de impacto, dirección de daño, bajas, rachas y medallas ofrecen información sobre el combate.",
+        "Los eventos automáticos disponibles según el horario local incluyen balas sorpresa los sábados de 17:00 a 18:00 y ELO doble los domingos de 15:30 a 16:15. Las balas sorpresa pueden aplicar efectos especiales; el resultado es aleatorio."
+      ]
+    },
+    {
+      "heading": "10. Cuenta y progreso",
+      "paragraphs": [
+        "En Configuración puedes crear una cuenta local, iniciar y cerrar sesión. El nombre admite entre 3 y 16 caracteres válidos. Usa una contraseña exclusiva para el juego, no una que utilices en otros servicios. El progreso está asociado al almacenamiento del navegador y no se sincroniza automáticamente entre dispositivos.",
+        "El perfil muestra ELO, victorias, derrotas, nivel, experiencia, bajas, muertes, K/D, precisión, headshots, racha, tiempo de juego, mapa favorito, fragmentos, daño online y créditos, según los datos disponibles. La clasificación refleja los jugadores que detecta la red del juego, no un registro global permanente."
+      ]
+    },
+    {
+      "heading": "11. Misiones, recompensas e inventario",
+      "paragraphs": [
+        "Completa objetivos y reclama sus recompensas en el perfil. Las bajas otorgan experiencia y créditos, y las bajas de headshot ofrecen experiencia adicional. V13 añade Cartógrafo (bajas en cinco mapas, 250 créditos), Veterano (100 bajas, 300 créditos) y Punto exacto (20 bajas de headshot, 300 créditos). También se mantienen los objetivos de primeras bajas, precisión, oleadas, exploración, victorias, impactos, daño y rachas.",
+        "En Configuración puedes consultar la galería de skins, buscar por nombre, marcar favoritas y equipar las disponibles. Las skins se consiguen mediante recompensas o compras con créditos del juego. Llegar a la oleada 5 diez veces activa el progreso de drop semanal y puede conceder una skin aleatoria. No hay compras con dinero real."
+      ]
+    },
+    {
+      "heading": "12. Personalización y ajustes",
+      "paragraphs": [
+        "Configura el estilo de mira, tamaño, grosor, separación, opacidad y color. Copia el ID de tu mira o introduce otro ID válido para aplicar un diseño. Ajusta la sensibilidad del ratón, consulta la conversión aproximada CS2/Valorant y define el ping máximo para la búsqueda.",
+        "Regula el brillo, el volumen y la resolución interna: automática, 640×360, 960×540 o 1280×720. V13 conserva la resolución manual al iniciar y ajusta la automática hacia un objetivo de 60 FPS. El objetivo no garantiza esa cifra. Puedes elegir colores principal, secundario y oscuro para los equipos rojo y azul; el modelo V13 utiliza una identificación visual de equipo."
+      ]
+    },
+    {
+      "heading": "13. Amigos, perfiles y grupos",
+      "paragraphs": [
+        "Inicia sesión y entra en AMIGOS. Busca a otros usuarios por nombre, gestiona solicitudes pendientes y consulta su estado y estadísticas cuando estén disponibles. Puedes acceder a perfiles, invitar a una sala o enviar mensajes privados. Los mensajes privados tienen un límite de 300 caracteres.",
+        "Puedes gestionar hasta tres grupos de diez miembros cada uno. Utiliza las opciones de grupo para comunicarte con sus integrantes y realizar llamadas cuando la conexión lo permita. Las llamadas requieren permiso para utilizar el micrófono y pueden depender del navegador y del contexto de seguridad. No compartas datos personales en el chat."
+      ]
+    },
+    {
+      "heading": "14. Transferir progreso",
+      "paragraphs": [
+        "Antes de actualizar o cambiar de navegador, entra en Configuración → Guardar / transferir progreso → Exportar datos. Guarda el texto exportado en un archivo privado. En la nueva versión, pega el texto y pulsa Importar datos; vuelve a iniciar sesión si es necesario.",
+        "El archivo de exportación contiene datos de tu perfil y no debe publicarse ni compartirse. Importar puede sustituir datos guardados previamente, de modo que conviene conservar una copia de seguridad de ambos perfiles."
+      ]
+    },
+    {
+      "heading": "15. Estrategia de juego",
+      "paragraphs": [
+        "Consulta el minimapa, mantén distancia de los bots y utiliza los muros como cobertura. Evita quedarte sin balas durante un enfrentamiento; recarga cuando estés protegido. Utiliza ráfagas cortas si necesitas precisión. En equipo, reparte los ángulos y comunica posiciones para no exponeros todos a la vez."
+      ]
+    },
+    {
+      "heading": "16. Solución de errores y preguntas frecuentes",
+      "paragraphs": [
+        "Si el archivo no abre, vuelve a descargar GRIDLOCK.html y prueba con un navegador moderno. Si no puedes girar con el ratón, haz clic dentro del juego y comprueba que no hay un menú abierto. Si no aparecen controles táctiles, activa Móvil en Configuración.",
+        "Si el multijugador no conecta, verifica que ambos usuarios tienen V13, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
+        "Si el mando no funciona, confirma su conexión y compatibilidad con el navegador; utiliza los controles alternativos si no se detecta. Si pierdes el progreso al abrir otro archivo, importa tu copia previa. Si el navegador no permite utilizar el micrófono, revisa los permisos y las restricciones del contexto local.",
+        "¿Es V13 un motor WebGL completo? No: conserva el renderizador de cuadrícula y añade geometría poligonal en perspectiva para los personajes y arma. ¿Está garantizado el multijugador? No: queda pendiente verificarlo entre dispositivos reales. ¿La clasificación es oficial y centralizada? No, la información de progreso y presencia depende de la implementación local y P2P."
+      ]
     }
   ]
 }
