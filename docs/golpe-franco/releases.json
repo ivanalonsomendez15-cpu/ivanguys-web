@@ -1,6 +1,6 @@
 {
   "latest": "V140",
-  "latestPublishedHtml": null,
+  "latestPublishedHtml": "V130",
   "releases": [
     {
       "version": "V140",
@@ -236,24 +236,21 @@
     },
     {
       "version": "V130",
-      "title": "V130 — Reconstrucción del motor",
-      "date": "23 nov 2026",
-      "size": "255,7 MB",
-      "status": "Registro histórico (sin descarga verificada)",
-      "description": "Se introdujeron peinados, cámaras, ajustes de pases y tácticas.",
+      "title": "GOLPE FRANCO NEXT V130",
+      "date": "8 dic 2026",
+      "size": "255.7 MB",
+      "status": "Descarga publicada",
+      "description": "Version V130. HTML completo entregado por el desarrollador. SHA-256: dc2a0196d82df79ec36fcae49a4fedd81e8950a7e428ff55e03e3bf7378a5758. Las notas editoriales detalladas se gestionan por separado.",
       "highlights": [
-        "Variantes adicionales de cabello tridimensional.",
-        "Centro táctico relacionado con la tecla F7.",
-        "Cambios de IA y pases anticipativos.",
-        "Esta reconstrucción partía de la V117, no del HTML original de la V129."
+        "Version V130. HTML completo entregado por el desarrollador. SHA-256: dc2a0196d82df79ec36fcae49a4fedd81e8950a7e428ff55e03e3bf7378a5758. Las notas editoriales detalladas se gestionan por separado."
       ],
       "assets": [
         {
-          "type": "Edición histórica",
-          "size": "255,7 MB",
-          "available": false,
-          "url": null,
-          "note": "Historial informativo: no se dispone todavía de URL HTTPS pública validada."
+          "type": "GOLPE_FRANCO_NEXT.html",
+          "size": "255.7 MB",
+          "available": true,
+          "url": "https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/golpe-franco-v130/GOLPE_FRANCO_NEXT.html",
+          "note": "Archivo publicado en GitHub Releases."
         }
       ]
     },
