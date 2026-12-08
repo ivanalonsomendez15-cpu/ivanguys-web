@@ -92,5 +92,93 @@
         "caption": "Arsenal: captura auténtica de la prueba local del mapa industrial. La resolución de salida de ambas imágenes es 1600 × 900."
       }
     ]
+  },
+  {
+    "version": "V14",
+    "date": "2026-12-08",
+    "published": false,
+    "announced": true,
+    "announceAt": "2026-12-08T22:30:00+01:00",
+    "releaseAt": "2026-12-09T06:30:00+01:00",
+    "title": "GRIDLOCK presenta Operation Breakpoint: la V14 abre una nueva etapa para el combate táctico",
+    "summary": "Siete mapas, cuatro modos individuales, un arsenal ampliado y nuevas clases de enemigos. El gran salto de contenido de IVANGUYS STUDIO se anuncia el 8 de diciembre a las 22:30; la descarga de la V14 está prevista para el 09/12/2026 a las 06:30 a. m., hora peninsular española.",
+    "cover": "assets/gridlock-v14-cover.webp",
+    "coverAlt": "Portada editorial de Operation Breakpoint, elaborada sobre una captura auténtica de Bastión con tipografía superpuesta.",
+    "sections": [
+      {
+        "heading": "Una expansión que cambia la forma de jugar",
+        "paragraphs": [
+          "Tras el cambio de perspectiva visual de la V13, GRIDLOCK da un paso centrado en el contenido jugable. Operation Breakpoint reúne nuevas operaciones individuales, equipamiento seleccionable, enemigos especializados y dos escenarios que amplían el repertorio del FPS. La actualización conserva los modos clásico y competitivo, el sistema de perfiles y la infraestructura de partidas por sala.",
+          "La noticia está programada para el 8 de diciembre de 2026 a las 22:30. La V14.0 NO estará disponible para descargar desde la web oficial hasta el 9 de diciembre de 2026 a las 06:30 a. m. (hora peninsular española, CET). Hasta la publicación verificada, el enlace permanente sigue ofreciendo la última versión publicada, V13.0."
+        ]
+      },
+      {
+        "heading": "Cuatro operaciones, cuatro formas de plantear el combate",
+        "paragraphs": [
+          "El nuevo menú Operaciones reúne el modo Oleadas sin límite de tiempo y tres alternativas con objetivos concretos. Extracción exige completar tres oleadas y llegar al punto de evacuación; Resistencia 180 convierte cada segundo de combate en un recurso; Punto de control obliga a mantener tres posiciones sucesivas durante doce segundos cada una, con la captura en pausa al abandonar la zona.",
+          "El jugador elige antes de desplegar uno de cuatro equipamientos y una de tres dificultades. Recluta facilita la recuperación y reduce la presión de los enemigos; Normal conserva el equilibrio de referencia; Veterano elimina la regeneración pasiva y aumenta la exigencia. El radar, los indicadores de objetivos y los resultados de operación permiten seguir el progreso."
+        ],
+        "bullets": [
+          "Oleadas: supervivencia sin límite.",
+          "Extracción: tres oleadas y evacuación.",
+          "Resistencia 180: tres minutos de simulación activa, pausados en ajustes.",
+          "Punto de control: tres zonas de doce segundos."
+        ]
+      },
+      {
+        "heading": "Bastión y Subzero: dos nuevos escenarios",
+        "paragraphs": [
+          "Bastión amplía el combate a una instalación de 24 × 24 celdas, con bloques de cobertura, corredores y una ambientación industrial. Subzero propone una instalación de 22 × 22 con materiales de tonalidad fría e iluminación azulada. Los cinco mapas históricos siguen disponibles.",
+          "Operation Breakpoint refuerza el estilo poligonal de la V13 con paneles de señalización en las paredes, líneas de orientación en el suelo, detalles adicionales en operadores y variaciones del arma en primera persona. Las imágenes de esta noticia son capturas de la versión ejecutada durante pruebas locales controladas; la portada añade diseño tipográfico sobre una de ellas. No son un render conceptual de un producto futuro."
+        ]
+      },
+      {
+        "heading": "El equipamiento deja de ser una elección única",
+        "paragraphs": [
+          "El modo individual incorpora Vector C9, Sentinel DMR y Titan LMG, junto al AK-47 anterior. Sus cargadores, cadencia, dispersión, daño y recarga son distintos, por lo que elegir equipamiento modifica la experiencia de la operación. El juego conserva el AK-47 en multijugador para evitar modificar el equilibrio competitivo de forma no probada.",
+          "Los guardias, exploradores, blindados y élites introducen diferencias de resistencia, velocidad y frecuencia de ataque a medida que avanzan las oleadas. Los suministros aparecen durante el combate y permiten recuperar salud o munición de reserva. El sonido de los disparos incorpora una nueva capa de ruido sintetizado y el fogonazo añade iluminación visual."
+        ]
+      },
+      {
+        "heading": "Progresión, objetivos y correcciones",
+        "paragraphs": [
+          "Se añaden seis misiones: Control total, Evacuación, Resistencia, Atlas, Logística y Rompefilas. Los perfiles pueden registrar el arma favorita a partir de las bajas, y las operaciones con objetivo ofrecen informes finales, récords locales y recompensas con una cuenta iniciada.",
+          "Se ha revisado el reinicio de munición, recarga y dispersión al comenzar una partida, así como la normalización de ángulos de jugadores remotos y el registro de impactos con efectos especiales. La red de la V14 está separada de versiones anteriores. El multijugador P2P entre equipos físicos sigue pendiente de validación."
+        ]
+      },
+      {
+        "heading": "Comparación con V13 y control de calidad",
+        "paragraphs": [
+          "V13 ofrecía cinco mapas, el AK-47, combate contra bots por oleadas y la nueva geometría poligonal. V14 amplía a siete mapas, cuatro modalidades individuales, cuatro equipamientos individuales, cuatro clases de bots y tres niveles de dificultad. El núcleo de partidas online, amigos, perfiles y ajustes anteriores se conserva.",
+          "La validación local en Chromium, sin conexión externa y con almacenamiento simulado, comprobó la selección de los modos, cuatro equipamientos, el disparo contra un bot (salud de 80 a 26 y munición de 12 a 11), el efecto de un botiquín (40 a 70), las condiciones de finalización de extracción, resistencia y control mediante pruebas aceleradas de lógica, y la ausencia de errores JavaScript observados. Bastión y Subzero presentan 392/392 y 328/328 celdas libres conectadas, respectivamente. El menú de operaciones se ha comprobado a 390 píxeles de anchura sin desbordamiento horizontal.",
+          "Se limita la frecuencia de actualización del HUD de misión y se mantiene el ajuste automático de resolución. No se ha medido una mejora comparativa de FPS bajo condiciones controladas, por lo que no se anuncia una cifra de rendimiento. Tampoco se garantiza aún la conectividad P2P real."
+        ]
+      },
+      {
+        "heading": "Calendario de lanzamiento y disponibilidad",
+        "paragraphs": [
+          "ANUNCIO: 08/12/2026 · 22:30 CET.",
+          "DESCARGA V14: programada para el 09/12/2026 a las 06:30 a. m. CET. El artículo no confirma la publicación del archivo hasta que se compruebe el Release y la integridad de la descarga.",
+          "Operation Breakpoint es la ampliación de contenido más amplia desde la renovación visual de V13. El próximo paso será verificar su comportamiento con jugadores reales y seguir evolucionando el motor gráfico sin comprometer la estabilidad. El enlace permanente de GRIDLOCK se mantiene."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v14-bastion.webp",
+        "alt": "Captura real de la prueba de Bastión con dos bots y Sentinel DMR.",
+        "caption": "Bastión: captura controlada del juego en ejecución, con operadores colocados para comprobar la geometría y los impactos."
+      },
+      {
+        "src": "assets/gridlock-v14-subzero.webp",
+        "alt": "Captura real de la prueba de Subzero, con arma Titan LMG y ambiente azul.",
+        "caption": "Subzero: escenario de la V14 durante una prueba local de renderizado."
+      },
+      {
+        "src": "assets/gridlock-v14-operations.webp",
+        "alt": "Captura real del nuevo menú con cuatro operaciones individuales.",
+        "caption": "Operaciones: selección de misión, arma, dificultad y récords locales. Las tres capturas son de 1600 × 900 píxeles."
+      }
+    ]
   }
 ]
