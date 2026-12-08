@@ -1,0 +1,49 @@
+{
+  "version": "Controles de la edición anterior; V12 pendiente de contraste",
+  "sections": [
+    {
+      "heading": "Cómo empezar y modos",
+      "paragraphs": [
+        "Descarga el HTML y ábrelo en un navegador moderno. El menú permite iniciar una partida, entrar en multijugador, competitivo, clásico o seleccionar mapa. Para los modos online necesitas conexión. Sigue las instrucciones de cada sala y de sus rondas."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "PC y teclado",
+      "paragraphs": [],
+      "controls": [
+        [
+          "W A S D",
+          "Moverse."
+        ],
+        [
+          "Ratón / clic",
+          "Apuntar / disparar."
+        ],
+        [
+          "R / Shift",
+          "Recargar / correr."
+        ],
+        [
+          "T / O",
+          "Chat multijugador / ajustes."
+        ],
+        [
+          "F / Tab",
+          "Inspeccionar arma / marcador multijugador."
+        ],
+        [
+          "Enter / Esc",
+          "Enviar o cancelar el chat."
+        ]
+      ]
+    },
+    {
+      "heading": "Móvil, comunicación y consejos",
+      "paragraphs": [
+        "Activa el modo móvil si es necesario. Usa el joystick táctil, la zona de cámara y los botones que aparecen durante la partida. En los descansos entre rondas, espera a que termine la cuenta atrás. Recarga a cubierto y consulta el marcador. Ajusta la sensibilidad desde el menú."
+      ],
+      "controls": []
+    }
+  ]
+}
