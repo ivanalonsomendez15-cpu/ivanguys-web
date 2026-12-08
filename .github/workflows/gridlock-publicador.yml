@@ -1,0 +1,67 @@
+name: GRIDLOCK - publicar versiones
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'gridlock/GRIDLOCK.html'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridlock-publicacion
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar HTML y versión
+        id: version
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os,re,pathlib,hashlib
+          p=pathlib.Path('gridlock/GRIDLOCK.html')
+          s=p.read_text(encoding='utf-8')
+          m=re.search(r'<title>GRIDLOCK\s*—\s*V(\d+(?:\.\d+)*)</title>',s)
+          assert m and '</html>' in s.lower() and len(s)>100000
+          v=m[1].removesuffix('.0')
+          scripts=re.findall(r'<script[^>]*>(.*?)</script>',s,re.S)
+          pathlib.Path('/tmp/gridlock.js').write_text('\n'.join(scripts))
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('tag=gridlock-v'+v+'\n')
+              f.write('version='+m[1]+'\n')
+              f.write('sha='+hashlib.sha256(p.read_bytes()).hexdigest()+'\n')
+          PY
+          node --check /tmp/gridlock.js
+      - name: Publicar versión y comprobar descarga
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+          VERSION: ${{ steps.version.outputs.version }}
+          SHA: ${{ steps.version.outputs.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          file=gridlock/GRIDLOCK.html
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            notes="GRIDLOCK $VERSION — HTML completo. SHA-256: $SHA."
+            if [ -f "gridlock/changelog/$TAG.md" ]; then
+              notes="$(cat "gridlock/changelog/$TAG.md")"
+            fi
+            gh release create "$TAG" "$file" --target "$GITHUB_SHA" --title "GRIDLOCK V$VERSION" --notes "$notes" --latest=false
+          fi
+          mkdir -p /tmp/gridlock-verify
+          gh release download "$TAG" -p GRIDLOCK.html -D /tmp/gridlock-verify
+          echo "$SHA  /tmp/gridlock-verify/GRIDLOCK.html" | sha256sum -c -
+          if ! gh release view gridlock-latest >/dev/null 2>&1; then
+            gh release create gridlock-latest "$file" --target "$GITHUB_SHA" --title "GRIDLOCK - descarga permanente" --notes "Enlace permanente exclusivo de GRIDLOCK. Versión: $VERSION." --latest=false
+          else
+            gh release upload gridlock-latest "$file" --clobber
+            gh release edit gridlock-latest --notes "Enlace permanente exclusivo de GRIDLOCK. Versión: $VERSION. SHA-256: $SHA." --latest=false
+          fi
+          rm /tmp/gridlock-verify/GRIDLOCK.html
+          gh release download gridlock-latest -p GRIDLOCK.html -D /tmp/gridlock-verify
+          echo "$SHA  /tmp/gridlock-verify/GRIDLOCK.html" | sha256sum -c -
