@@ -1,0 +1,99 @@
+{
+  "version": "V130 — manual de la edición recuperada",
+  "sections": [
+    {
+      "heading": "Primer partido",
+      "paragraphs": [
+        "Abre el HTML completo en un navegador moderno con WebGL2. Selecciona un modo, equipos y ajustes de partido. Configura dificultad, cámara, sonido, calidad gráfica y control táctil en Ajustes. En móvil, utiliza preferiblemente la orientación horizontal. Para el modo online se requiere conexión; sigue las instrucciones de la sala."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Teclado: ataque y defensa",
+      "paragraphs": [],
+      "controls": [
+        [
+          "W A S D / Shift",
+          "Moverse / sprint."
+        ],
+        [
+          "Espacio",
+          "Pase firme (mantener para potencia) / entrada en defensa."
+        ],
+        [
+          "Alt o V",
+          "Pase al hueco / presión de un compañero."
+        ],
+        [
+          "R",
+          "Centro o pase elevado / despeje."
+        ],
+        [
+          "E",
+          "Disparo (mantener para potencia y altura) / entrada deslizante."
+        ],
+        [
+          "C + E / F / X",
+          "Tiro colocado / vaselina / recorte."
+        ],
+        [
+          "C / Q / Esc",
+          "Proteger o contener / cambiar jugador / pausa."
+        ]
+      ]
+    },
+    {
+      "heading": "Mando Xbox y PlayStation",
+      "paragraphs": [],
+      "controls": [
+        [
+          "Stick izquierdo / RT o R2",
+          "Moverse / sprint."
+        ],
+        [
+          "A o ✕",
+          "Pase / entrada."
+        ],
+        [
+          "X o □",
+          "Pase al hueco / presión de compañero."
+        ],
+        [
+          "Y o △",
+          "Centro / despeje."
+        ],
+        [
+          "B o ○",
+          "Disparo / entrada deslizante."
+        ],
+        [
+          "LT+B o L2+○",
+          "Disparo colocado."
+        ],
+        [
+          "R3 / L3",
+          "Vaselina / recorte."
+        ],
+        [
+          "RB o R1 / LB o L1",
+          "Proteger o contener / cambiar jugador."
+        ],
+        [
+          "Start u Options / View o Share",
+          "Pausa / cambiar cámara."
+        ],
+        [
+          "Stick o cruceta, A o ✕, B o ○",
+          "Navegar menús, aceptar, volver."
+        ]
+      ]
+    },
+    {
+      "heading": "Móvil y consejos",
+      "paragraphs": [
+        "Joystick izquierdo para moverse; mantén CORRER para sprint. Usa HUECO, TIRO, PASE/ENTRADA, CAMBIAR, CENTRO y PROTEGER según la posesión; el botón de pausa detiene el partido. Reduce calidad si hay tirones. Mantén pulsados pase o tiro para graduar potencia."
+      ],
+      "controls": []
+    }
+  ]
+}
