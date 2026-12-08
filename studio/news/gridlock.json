@@ -1,0 +1,32 @@
+[
+  {
+    "version": "V12",
+    "date": "2026-12-08",
+    "published": true,
+    "title": "GRIDLOCK V12 renueva el aspecto del combate",
+    "summary": "La nueva versión revisa el arma en primera persona, los personajes y los escenarios de los cinco mapas.",
+    "cover": "assets/gridlock.png",
+    "coverAlt": "Arte promocional conceptual de GRIDLOCK",
+    "sections": [
+      {
+        "heading": "Un combate con una identidad visual más definida",
+        "paragraphs": [
+          "El arma en primera persona se ha redibujado con sombreado y fogonazo. Los enemigos y jugadores remotos también se han ampliado y rediseñado."
+        ]
+      },
+      {
+        "heading": "Los cinco mapas reciben mejoras",
+        "paragraphs": [
+          "Se revisan las texturas procedurales de paredes, suelos y techos, manteniendo las funciones y cambios multijugador de V11."
+        ]
+      },
+      {
+        "heading": "Disponibilidad y pruebas",
+        "paragraphs": [
+          "La V12 está publicada como HTML completo. Se ha realizado validación estática de JavaScript; la conexión PeerJS entre dispositivos físicos permanece pendiente de verificar."
+        ]
+      }
+    ],
+    "images": []
+  }
+]
