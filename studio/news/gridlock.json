@@ -28,5 +28,69 @@
       }
     ],
     "images": []
+  },
+  {
+    "version": "V13",
+    "date": "2026-12-08",
+    "published": true,
+    "title": "GRIDLOCK V13 abandona las siluetas planas y da un salto hacia el combate tridimensional",
+    "summary": "New Perspective transforma la presentación del FPS de IVANGUYS: arma y operadores con geometría poligonal, escenarios con perspectiva corregida, bots que recorren obstáculos y soporte inicial para mando.",
+    "cover": "assets/gridlock-v13-cover.webp",
+    "coverAlt": "Portada editorial GRIDLOCK V13 creada con una captura auténtica de la prueba local, con tipografía superpuesta.",
+    "sections": [
+      {
+        "heading": "Un cambio de perspectiva para el shooter",
+        "paragraphs": [
+          "Tras la renovación de texturas de la V12, GRIDLOCK V13.0 aborda un problema más profundo: el arma y los personajes se representaban mediante dibujos planos. New Perspective reemplaza esos elementos por una geometría de varias caras proyectada desde la cámara, sin sustituir el videojuego ni sus sistemas anteriores.",
+          "La actualización está disponible como HTML completo desde el 8 de diciembre de 2026. Mantiene el combate por oleadas, los modos en línea, los mapas y la progresión de la edición previa."
+        ]
+      },
+      {
+        "heading": "Arma y operadores con volumen",
+        "paragraphs": [
+          "El arma incorpora superficies diferenciadas, cargador, miras, manos y animaciones de inspección y recarga. Su posición en pantalla se ha revisado para evitar que la culata tape excesivamente la vista. Los operadores cuentan con casco, chaleco, piernas articuladas y una sombra de contacto, y los jugadores remotos muestran su orientación. El resultado tiene una estética low-poly, no un acabado fotorealista.",
+          "La proyección de paredes, suelos y techos utiliza una perspectiva coherente con los personajes. Se han añadido franjas de señalización, luces de techo y sombreado de bordes para reforzar la lectura de los espacios. Se conservan las cinco distribuciones de mapas existentes."
+        ]
+      },
+      {
+        "heading": "Jugabilidad, enemigos y controles",
+        "paragraphs": [
+          "Los bots disponen de navegación por celdas que les permite buscar rutas alrededor de los muros. Los impactos comprueban también la altura proyectada del objetivo, de modo que mirar por encima o por debajo de un personaje no debería producir el mismo resultado que apuntarle.",
+          "En PC, mantener el botón izquierdo permite disparar de forma continua; el derecho aproxima la posición del arma a la mira y reduce la dispersión. El soporte inicial de mandos estándar utiliza sticks, gatillos y botones para movimiento, cámara, disparo, apuntado, recarga e inspección. Los controles táctiles previos se conservan."
+        ],
+        "bullets": [
+          "Nuevas misiones: Cartógrafo, Veterano y Punto exacto.",
+          "Interpolación de posiciones remotas ajustada al tiempo entre fotogramas.",
+          "Restauración de la resolución manual al iniciar el archivo."
+        ]
+      },
+      {
+        "heading": "De V12 a V13: qué se ha comprobado",
+        "paragraphs": [
+          "En V12 los operadores y el arma eran representaciones dibujadas sobre el lienzo. V13 emplea caras poligonales proyectadas; los enemigos se sitúan en el suelo y el cálculo de profundidad de las paredes se ajusta a la perspectiva. También se modifica la selección automática de resolución para tomar 60 FPS como objetivo, no como garantía.",
+          "La comprobación local en Chromium cargó la interfaz, inició partidas en Original y Arsenal, verificó un disparo que redujo la salud de un bot de 80 a 58 y la munición de 30 a 29. No se observaron errores JavaScript en esta prueba. No se ha realizado una comparación de FPS controlada entre versiones ni se han verificado mandos físicos o partidas P2P entre equipos reales, por lo que no se anuncia una mejora cuantificada de rendimiento."
+        ]
+      },
+      {
+        "heading": "Disponibilidad y próximos pasos",
+        "paragraphs": [
+          "El HTML íntegro de 289.822 bytes está publicado en el lanzamiento gridlock-v13 y en el enlace permanente del juego. GitHub Actions verificó la sintaxis y la integridad SHA-256 de las descargas. La V12 sigue en el historial.",
+          "New Perspective establece una nueva base visual y de control. El reto siguiente será mejorar aún más los modelos y entornos, comprobar el multijugador real y ampliar el contenido competitivo sin perder estabilidad.",
+          "Descarga oficial permanente: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v13-original.webp",
+        "alt": "Captura real de GRIDLOCK V13 en el mapa Original con un bot poligonal y el arma en primera persona.",
+        "caption": "Original: captura de una prueba local de renderizado, con un bot colocado para comprobar su altura y el disparo. No es arte conceptual."
+      },
+      {
+        "src": "assets/gridlock-v13-arsenal.webp",
+        "alt": "Captura real de GRIDLOCK V13 en el escenario Arsenal.",
+        "caption": "Arsenal: captura auténtica de la prueba local del mapa industrial. La resolución de salida de ambas imágenes es 1600 × 900."
+      }
+    ]
   }
 ]
