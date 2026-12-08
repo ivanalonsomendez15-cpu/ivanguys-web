@@ -1,5 +1,6 @@
 {
   "latest": "V140",
+  "latestPublishedHtml": null,
   "releases": [
     {
       "version": "V140",
@@ -300,6 +301,5 @@
         }
       ]
     }
-  ],
-  "latestPublishedHtml": null
+  ]
 }
