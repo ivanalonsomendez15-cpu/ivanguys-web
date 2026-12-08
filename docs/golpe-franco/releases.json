@@ -1,6 +1,92 @@
 {
-  "latest": "V136",
+  "latest": "V140",
   "releases": [
+    {
+      "version": "V140",
+      "title": "V140 — REBUILT 05 / GF Render 2.0",
+      "date": "24 nov 2026",
+      "size": "No verificado en esta sesión",
+      "status": "Desarrollo registrado — sin publicación",
+      "description": "Registro de desarrollo; no equivale a una release ni acredita una descarga disponible.",
+      "highlights": [
+        "Carrera de jugador, fútbol callejero 3 contra 3 y 5 contra 5, y academia de habilidades: registrados en el desarrollo.",
+        "Posprocesado, luces, sombras ambientales, antialiasing y meteorología: cambios descritos en el desarrollo.",
+        "No se ha recuperado ni validado el HTML completo en esta sesión; sustitución integral del motor y partido completo pendientes de comprobar."
+      ],
+      "assets": [
+        {
+          "type": "HTML autónomo",
+          "size": "Pendiente de verificar",
+          "available": false,
+          "url": null,
+          "note": "No existe un archivo público verificado."
+        }
+      ]
+    },
+    {
+      "version": "V139",
+      "title": "V139 — REBUILT 04",
+      "date": "24 nov 2026",
+      "size": "No verificado en esta sesión",
+      "status": "Desarrollo registrado — sin publicación",
+      "description": "Registro de desarrollo; no equivale a una release ni acredita una descarga disponible.",
+      "highlights": [
+        "Corrección de orientación de camisetas; cambios descritos en modelos, animaciones, estadio, público y ambiente deportivo.",
+        "Meteorología variable, iluminación, IA y física: cambios registrados.",
+        "El servidor público no fue actualizado; pruebas completas pendientes."
+      ],
+      "assets": [
+        {
+          "type": "HTML autónomo",
+          "size": "Pendiente de verificar",
+          "available": false,
+          "url": null,
+          "note": "No existe un archivo público verificado."
+        }
+      ]
+    },
+    {
+      "version": "V138",
+      "title": "V138 — REBUILT 03",
+      "date": "24 nov 2026",
+      "size": "No verificado en esta sesión",
+      "status": "Desarrollo registrado — sin publicación",
+      "description": "Registro de desarrollo; no equivale a una release ni acredita una descarga disponible.",
+      "highlights": [
+        "Animación corporal, movimientos de cabeza, gestos, porteros y saques de banda: cambios registrados.",
+        "Correcciones de cliente online y caché de animaciones descritas; validación completa pendiente."
+      ],
+      "assets": [
+        {
+          "type": "HTML autónomo",
+          "size": "Pendiente de verificar",
+          "available": false,
+          "url": null,
+          "note": "No existe un archivo público verificado."
+        }
+      ]
+    },
+    {
+      "version": "V137",
+      "title": "V137 — REBUILT 02",
+      "date": "24 nov 2026",
+      "size": "No verificado en esta sesión",
+      "status": "Desarrollo registrado — sin publicación",
+      "description": "Registro de desarrollo; no equivale a una release ni acredita una descarga disponible.",
+      "highlights": [
+        "Reconstrucción de modelos articulados de futbolistas, césped y animaciones.",
+        "El usuario observó una mejora visual en su partida; quedan mejoras de movimiento."
+      ],
+      "assets": [
+        {
+          "type": "HTML autónomo",
+          "size": "Pendiente de verificar",
+          "available": false,
+          "url": null,
+          "note": "No existe un archivo público verificado."
+        }
+      ]
+    },
     {
       "version": "V136",
       "title": "V136 — RECONSTRUCCIÓN 3D",
@@ -214,5 +300,6 @@
         }
       ]
     }
-  ]
+  ],
+  "latestPublishedHtml": null
 }

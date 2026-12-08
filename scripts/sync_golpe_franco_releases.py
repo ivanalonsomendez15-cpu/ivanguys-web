@@ -18,7 +18,8 @@ from urllib.parse import urlparse
 REPO = "ivanalonsomendez15-cpu/ivanguys-web"
 OUTPUT = Path("docs/golpe-franco/releases.json")
 TAG = re.compile(r"^(?:golpe-franco(?:-next)?|gf-next)-v(\d+)(?:[-_].*)?$", re.I)
-FILE_EXT = re.compile(r"\.(?:zip|html|htm|exe|7z)$", re.I)
+HTML_NAME = "GOLPE_FRANCO_NEXT.html"
+MASTER_NAME = re.compile(r"^GOLPE_FRANCO_NEXT(?:_V\d+)?_MASTER_8K\.zip$")
 
 
 def releases():
@@ -54,7 +55,10 @@ def verified_github_asset(asset):
         return False
     if not isinstance(asset.get("size"), int) or asset["size"] <= 0:
         return False
-    if not FILE_EXT.search(str(asset.get("name", ""))):
+    name = str(asset.get("name", ""))
+    if asset.get("state") != "uploaded":
+        return False
+    if name != HTML_NAME and not MASTER_NAME.fullmatch(name):
         return False
     url = str(asset.get("browser_download_url", ""))
     parts = urlparse(url)
@@ -66,6 +70,12 @@ def synchronize():
     original = json.loads(OUTPUT.read_text(encoding="utf-8"))
     items = {item["version"]: item for item in original.get("releases", [])
              if re.fullmatch(r"V\d+", str(item.get("version", "")))}
+    # Never keep public download flags for removed or renamed assets.
+    for item in items.values():
+        item["assets"] = [{**asset, "available": False, "url": None}
+                          for asset in item.get("assets", [])]
+        if item.get("status") == "Descarga publicada":
+            item["status"] = "Registro histórico (descarga pendiente)"
     count = 0
     for release in releases():
         if release.get("draft") or release.get("prerelease"):
@@ -100,11 +110,17 @@ def synchronize():
             "status": "Descarga publicada" if assets_present else "Versión registrada, archivo pendiente",
             "description": notes[0] if notes else previous.get("description", "Versión publicada en GitHub Releases."),
             "highlights": notes[:12] if notes else previous.get("highlights", []),
-            "assets": assets_present if assets_present else previous.get("assets", []),
+            "assets": assets_present if assets_present else [
+                {**asset, "available": False, "url": None}
+                for asset in previous.get("assets", [])
+            ],
         }
         count += 1
     ordered = sorted(items.values(), key=lambda r: int(r["version"][1:]), reverse=True)
-    updated = {"latest": ordered[0]["version"], "releases": ordered}
+    latest_html = next((r["version"] for r in ordered if any(
+        a.get("available") and a.get("type") == HTML_NAME for a in r.get("assets", [])
+    )), None)
+    updated = {"latest": ordered[0]["version"], "latestPublishedHtml": latest_html, "releases": ordered}
     content = json.dumps(updated, ensure_ascii=False, indent=2) + "\n"
     prior = OUTPUT.read_text(encoding="utf-8")
     if content != prior:
