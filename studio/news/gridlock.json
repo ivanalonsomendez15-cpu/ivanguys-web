@@ -317,5 +317,104 @@
         "caption": "Inventario: captura auténtica del juego en ejecución con objetos de prueba; no corresponde a una cuenta real."
       }
     ]
+  },
+  {
+    "version": "V17",
+    "date": "2026-12-09",
+    "published": true,
+    "title": "GRIDLOCK XVII: Infinite Warfare transforma los mapas y lleva el FPS más allá de las partidas tradicionales",
+    "summary": "Tres cotas conectadas por rampas, diez planos reconstruidos, cinco escenarios nuevos, ópticas con zoom, editor local, entrenador estadístico y una campaña inicial de tres capítulos. La actualización prioriza profundidad y calidad frente a multiplicar contenido.",
+    "cover": "assets/gridlock-v17-cover.webp",
+    "coverAlt": "Portada editorial de Infinite Warfare, creada sobre una captura auténtica del combate ejecutado con Canvas.",
+    "sections": [
+      {
+        "heading": "La nueva apuesta: calidad por encima de cantidad",
+        "paragraphs": [
+          "Tras el estreno de Exchange en V16, IVANGUYS STUDIO presenta Infinite Warfare. La actualización conserva las bases del FPS y se concentra en mejorar la sensación de recorrido, combate y aprendizaje. La V17 pasa de 17 a 22 mapas y de 20 a 25 armas, una ampliación deliberadamente moderada acompañada de cambios técnicos.",
+          "El HTML completo se publicó el 9 de diciembre de 2026 a las 22:07 CET. El juego anterior sigue disponible en el historial; la descarga permanente apunta a la nueva edición."
+        ]
+      },
+      {
+        "heading": "Escenarios con relieve y recorridos más amplios",
+        "paragraphs": [
+          "El motor ya no presupone que todo el suelo esté a la misma altura. Cada escenario dispone de tres cotas unidas por dos rampas, con alturas de techo diferenciadas. Los nuevos cálculos de proyección y profundidad permiten representar superficies inclinadas; el minimapa distingue las elevaciones, la visibilidad de los bots y los disparos tienen en cuenta la altura del terreno.",
+          "Diez planos anteriores, entre ellos Metropolis, Dockyard, Terminal y Underground, se han sustituido por distribuciones con habitaciones, huecos de paso, corredores y rutas alternativas. Citadel, Observatory, Foundry, Harbor y The Vault completan la selección de 22 escenarios. Algunas áreas quedan abiertas al cielo. No se trata todavía de plantas superpuestas o edificios plenamente modelados: la geometría continúa basándose en cuadrículas con superficies elevadas.",
+          "Las comprobaciones locales confirmaron la conectividad de todas las celdas transitables de los 22 planos. La representación Canvas se ha ejecutado y fotografiado; WebGL conserva una ruta de geometría revisada, pero el contexto gráfico no se habilitó en el Chromium empleado para las pruebas."
+        ]
+      },
+      {
+        "heading": "Un combate más expresivo",
+        "paragraphs": [
+          "Los modelos poligonales del arsenal y de los operadores incorporan biseles, tubos, protecciones, miras y piezas adicionales. Raven C4, Spectre 9, Longbow, Breach 12 y Pulse P9 amplían la selección sin multiplicar artificialmente el catálogo. Las ópticas de precisión y francotirador ya modifican el campo de visión al apuntar, y aparece una retícula circular de mira. El campo de visión de base es configurable de 60 a 100 grados.",
+          "El jugador puede saltar y agacharse en operaciones individuales, escuchar pasos sintetizados y utilizar marcas temporales. En multijugador se revisa la interpolación para evitar posiciones dentro de paredes, se incorporan marcas de equipo y se conserva la economía del anfitrión. Las 25 armas aparecen en la tienda de ronda, con sugerencias asequibles y equipamientos favoritos. Saltos y agachado todavía no se sincronizan en multijugador."
+        ]
+      },
+      {
+        "heading": "Workshop, Coach y desafíos personalizados",
+        "paragraphs": [
+          "Workshop introduce un editor local con herramientas de pared y suelo, comprobación de perímetro y conectividad, importación y exportación JSON y un acceso directo al campo de tiro. El plano creado se carga en el juego real; no modifica el catálogo oficial ni se publica en una plataforma comunitaria.",
+          "Coach registra desplazamiento, disparos, impactos, recargas y daño recibido durante las operaciones individuales. Su informe incorpora un mapa de calor, consejos derivados de reglas sobre las estadísticas y exportación JSON. No se trata de un modelo de IA generativa. Los desafíos permiten compartir una configuración de mapa, arma, dificultad, bajas y tiempo máximo; la evaluación de resultado se realiza localmente."
+        ]
+      },
+      {
+        "heading": "Frecuencia Cero: tres operaciones enlazadas",
+        "paragraphs": [
+          "La campaña inicial conecta la extracción de Bastión, el control de sectores de Subzero y una defensa de 180 segundos en Observatory. Los capítulos se desbloquean al completar el anterior y el progreso se conserva en el navegador. El relato se presenta mediante breves textos de misión, no mediante escenas cinematográficas.",
+          "El director dinámico opcional provoca averías eléctricas temporales, suministros y refuerzos en las operaciones individuales. Las marcas de interacción permiten usar un cuadro de iluminación y, cuando existe una ruta alternativa válida, una compuerta que modifica la colisión del escenario. Estas interacciones son locales y no alteran las partidas competitivas."
+        ]
+      },
+      {
+        "heading": "Exchange y herramientas de diagnóstico",
+        "paragraphs": [
+          "El mercado centralizado de V16 conserva cajas, rotación semanal, transacciones y saldos online. V17 añade ordenación, filtros de rareza y precio sobre los resultados cargados y favoritos locales por acabado. No se han implantado subastas ni órdenes de compra.",
+          "El nuevo laboratorio muestra estadísticas de tiempo de fotograma, media de FPS y un percentil aproximado, además de iniciar una prueba de diez segundos durante el juego. F9 permite ocultar parte de la interfaz, el radar y otros indicadores para grabar. No se anuncia un aumento de FPS sin una comparación controlada."
+        ]
+      },
+      {
+        "heading": "Pruebas, disponibilidad y límites",
+        "paragraphs": [
+          "La revisión en Chromium comprobó carga, 22 mapas conectados, 25 armas visibles en el menú de compra, impacto y consumo de munición, rampas, zoom, compuerta con ruta alternativa, iluminación, desbloqueo de capítulos mediante pruebas de lógica, desafío, edición de mapa, marcas de equipo con identidades simuladas y compra de equipamiento con anfitrión simulado. Las pruebas de Exchange utilizaron respuestas de API simuladas y verificaron apertura, equipamiento, anuncio y compra. No se observaron errores JavaScript en las pruebas ejecutadas.",
+          "El lanzamiento gridlock-v17 contiene el HTML completo de 417.012 bytes. La descarga versionada y la permanente tienen el mismo SHA-256. Quedan pendientes el multijugador entre dispositivos físicos, la validación del renderizador WebGL en una GPU real, las plantas superpuestas, los modelos de calidad AAA, los servidores autoritativos, el antitrampas centralizado, el taller comunitario y las demás prestaciones de la hoja de ruta.",
+          "Infinite Warfare es una evolución del juego existente, no una demostración separada. Descarga oficial permanente: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v17-combat.webp",
+        "alt": "Captura auténtica de combate con un operador poligonal y el nuevo Longbow.",
+        "caption": "Prueba controlada de combate y geometría en Canvas, con un bot colocado para comprobar el impacto."
+      },
+      {
+        "src": "assets/gridlock-v17-terrain.webp",
+        "alt": "Captura del escenario Metropolis con suelo inclinado y espacio abierto al cielo.",
+        "caption": "Metropolis: área de transición y cielo visible en el renderizador Canvas. Captura de prueba, no arte conceptual."
+      },
+      {
+        "src": "assets/gridlock-v17-scope.webp",
+        "alt": "Captura de la mira telescópica en la prueba de zoom.",
+        "caption": "Apuntado: la óptica modifica el campo de visión y dibuja su retícula."
+      },
+      {
+        "src": "assets/gridlock-v17-workshop.webp",
+        "alt": "Interfaz del editor local de mapas Workshop.",
+        "caption": "Workshop: edición de planos de cuadrícula y validación antes de probarlos en el juego."
+      },
+      {
+        "src": "assets/gridlock-v17-coach.webp",
+        "alt": "Informe Coach con mapa de calor y estadísticas.",
+        "caption": "Coach: estadísticas generadas por una operación individual controlada."
+      },
+      {
+        "src": "assets/gridlock-v17-campaign.webp",
+        "alt": "Menú de los tres capítulos de Frecuencia Cero.",
+        "caption": "Campaña: selección de operaciones enlazadas con desbloqueo progresivo."
+      },
+      {
+        "src": "assets/gridlock-v17-buy.webp",
+        "alt": "Tienda de equipamiento de ronda durante una prueba con anfitrión simulado.",
+        "caption": "Tienda: arsenal ampliado y compra favorita. Prueba simulada de la lógica de anfitrión."
+      }
+    ]
   }
 ]
