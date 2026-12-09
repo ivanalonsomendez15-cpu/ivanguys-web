@@ -1,5 +1,5 @@
 {
-  "version": "V15.0",
+  "version": "V16.0",
   "sections": [
     {
       "heading": "1. Primeros pasos",
@@ -190,7 +190,7 @@
       "heading": "7. Multijugador por sala",
       "paragraphs": [
         "Desde MULTIJUGADOR, crea una sala o únete utilizando el código de cinco caracteres de otra persona. El anfitrión debe compartirlo con los demás jugadores; la sala muestra equipos rojo y azul y permite invitar a amigos. Vota el mapa antes de comenzar y espera a que el anfitrión inicie la partida.",
-        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V15; no es compatible en red con V14 y anteriores.",
+        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V16; no es compatible en red con V15 y anteriores.",
         "El juego utiliza conexiones entre pares, no servidores dedicados. No se garantiza conectividad en todas las redes."
       ]
     },
@@ -212,7 +212,8 @@
       "heading": "10. Cuenta y progreso",
       "paragraphs": [
         "En Configuración puedes crear una cuenta local, iniciar y cerrar sesión. El nombre admite entre 3 y 16 caracteres válidos. Usa una contraseña exclusiva para el juego, no una que utilices en otros servicios. El progreso está asociado al almacenamiento del navegador y no se sincroniza automáticamente entre dispositivos.",
-        "El perfil muestra ELO, victorias, derrotas, nivel, experiencia, bajas, muertes, K/D, precisión, headshots, racha, tiempo de juego, mapa favorito, fragmentos, daño online y créditos, según los datos disponibles. La clasificación refleja los jugadores que detecta la red del juego, no un registro global permanente."
+        "El perfil muestra ELO, victorias, derrotas, nivel, experiencia, bajas, muertes, K/D, precisión, headshots, racha, tiempo de juego, mapa favorito, fragmentos, daño online y créditos, según los datos disponibles. La clasificación refleja los jugadores que detecta la red del juego, no un registro global permanente.",
+        "Exchange utiliza una cuenta online de IVANGUYS independiente de la cuenta local del juego. No introduzcas tu contraseña local en el acceso online salvo que realmente sea la contraseña de esa cuenta. El inventario online y el saldo del servidor se conservan entre dispositivos; las estadísticas locales anteriores no se convierten en saldo del mercado."
       ]
     },
     {
@@ -254,7 +255,7 @@
       "heading": "16. Solución de errores y preguntas frecuentes",
       "paragraphs": [
         "Si el archivo no abre, vuelve a descargar GRIDLOCK.html y prueba con un navegador moderno. Si no puedes girar con el ratón, haz clic dentro del juego y comprueba que no hay un menú abierto. Si no aparecen controles táctiles, activa Móvil en Configuración.",
-        "Si el multijugador no conecta, verifica que ambos usuarios tienen V15, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
+        "Si el multijugador no conecta, verifica que ambos usuarios tienen V16, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
         "Si el mando no funciona, confirma su conexión y compatibilidad con el navegador; utiliza los controles alternativos si no se detecta. Si pierdes el progreso al abrir otro archivo, importa tu copia previa. Si el navegador no permite utilizar el micrófono, revisa los permisos y las restricciones del contexto local.",
         "¿Es V15 un motor WebGL completo? No. Hay una ruta opcional de renderizado de escenarios mediante WebGL y el motor Canvas como alternativa. ¿Está garantizado el multijugador? No: la conexión entre dispositivos reales queda pendiente de prueba. ¿Hay cuentas centralizadas o servidores autoritativos? No: la información de progreso depende de almacenamiento local y del sistema P2P."
       ]
@@ -318,10 +319,49 @@
       ]
     },
     {
-      "heading": "23. Diagnóstico de V15 y límites",
+      "heading": "23. Diagnóstico de V16 y límites",
       "paragraphs": [
-        "Si no puedes comprar, comprueba el tiempo de preparación, el saldo y la conexión al anfitrión. Si no tienes arma principal, utiliza la secundaria. Si WebGL no se inicia, selecciona Canvas. Para multijugador, todos los participantes necesitan V15.",
+        "Si no puedes comprar, comprueba el tiempo de preparación, el saldo y la conexión al anfitrión. Si no tienes arma principal, utiliza la secundaria. Si WebGL no se inicia, selecciona Canvas. Para multijugador, todos los participantes necesitan V16.",
         "Se han realizado pruebas locales con anfitrión simulado. No se garantiza aún la conectividad entre redes físicas, la compatibilidad con todos los mandos o el rendimiento de WebGL en tu equipo."
+      ]
+    },
+    {
+      "heading": "24. EXCHANGE: acceso al mercado",
+      "paragraphs": [
+        "Abre Configuración y pulsa EXCHANGE · CAJAS / MERCADO, junto a la tienda de skins. Inicia sesión con tu cuenta online de IVANGUYS STUDIO o crea una nueva y confirma tu correo si se solicita. No necesitas iniciar una cuenta local para acceder al mercado.",
+        "La sesión online se mantiene mientras el juego permanece abierto. El saldo e inventario permanecen en el servidor aunque cierres el archivo. Exchange necesita Internet y el servicio de autenticación disponible.",
+        "Cada cuenta recibe 6.000 créditos online iniciales y puede reclamar 500 créditos diarios. Este saldo se separa de los créditos locales y del dinero de compra de cada ronda. No hay compras con dinero real, transferencias bancarias ni retirada de fondos."
+      ]
+    },
+    {
+      "heading": "25. Cajas permanentes y rotación",
+      "paragraphs": [
+        "Las cajas permanentes Hierro, Espectro y Forja cuestan 1.800, 2.500 y 3.200 créditos online. Las dos colecciones semanales Exclusiva y Reliquia cuestan 4.500 y 6.000 créditos. Cada colección tiene ocho acabados posibles; selecciona Ver acabados para conocerlos antes de abrirla.",
+        "La rotación de las dos cajas semanales se calcula en el servidor cada domingo a las 00:00 de Madrid. La interfaz muestra la próxima fecha. Al terminar la semana, el catálogo público de cajas deja de ofrecer esa colección y sus objetos ya obtenidos pueden circular mediante el mercado entre jugadores.",
+        "Cada apertura consume el precio anunciado y entrega una skin aleatoria: común 65 %, rara 25 %, épica 9 %, legendaria 1 %. Dentro de una rareza, sus acabados son equiprobables. Las skins son cosméticas; no modifican el daño ni otros parámetros de las armas. No hay garantía de recibir un acabado concreto ni de venderlo posteriormente."
+      ]
+    },
+    {
+      "heading": "26. Inventario, equipamiento y venta",
+      "paragraphs": [
+        "Abre INVENTARIO para consultar tus objetos online. Puedes equipar una skin no anunciada: se aplica su acabado al arma en primera persona. VOLVER A SKIN LOCAL recupera el acabado local. El objeto se conserva en tu cuenta online; el equipamiento se mantiene durante la sesión actual.",
+        "Introduce el precio entero de venta (de 1 a 1.000.000.000 créditos) y pulsa PONER EN VENTA. El anuncio no necesita que permanezcas conectado. Puedes retirarlo si todavía no se ha vendido. Una skin anunciada no se puede equipar; la interfaz elimina el equipamiento cuando comprueba que ha sido anunciada o transferida.",
+        "El inventario admite hasta 500 objetos. No se pueden vender skins locales, porque no forman parte del inventario autenticado del mercado."
+      ]
+    },
+    {
+      "heading": "27. Compras e historial",
+      "paragraphs": [
+        "En MERCADO GLOBAL consulta los anuncios, busca por nombre o colección, navega por páginas y confirma una compra si tienes saldo suficiente. Los vendedores deciden sus precios. No puedes comprar tu propio anuncio; si otra persona lo compra primero o cambia el precio, la operación se rechaza.",
+        "El servidor realiza la transferencia del objeto y los créditos en una única transacción. No hay comisión de mercado. El apartado HISTORIAL muestra las últimas 30 operaciones de saldo, incluidos premios diarios, aperturas, compras y ventas.",
+        "Si se interrumpe la conexión durante una operación, usa REINTENTAR OPERACIÓN PENDIENTE antes de repetirla. Si no se puede cargar la cuenta, comprueba Internet, reintenta la conexión o vuelve a iniciar sesión. No compartas credenciales ni datos de tu cuenta."
+      ]
+    },
+    {
+      "heading": "28. Compatibilidad y alcance de Exchange",
+      "paragraphs": [
+        "El mercado utiliza una base de datos central; no depende del anfitrión de una partida PeerJS. Las pruebas SQL con identidades simuladas comprobaron la transferencia, el rechazo de duplicados, la retirada de cajas y el límite de premios diarios. Las pruebas de interfaz en Chromium utilizaron respuestas simuladas. El acceso real desde una cuenta de jugador en el navegador sigue pendiente de comprobación de extremo a extremo.",
+        "Las funciones anteriores de V15 se mantienen. El mercado no convierte los créditos locales en créditos online, no sincroniza la totalidad del progreso del juego y no garantiza que haya compradores. No se ha medido una mejora de FPS ni se han verificado nuevas partidas P2P físicas."
       ]
     }
   ]
