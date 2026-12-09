@@ -1,5 +1,5 @@
 {
-  "version": "V14.0",
+  "version": "V15.0",
   "sections": [
     {
       "heading": "1. Primeros pasos",
@@ -65,13 +65,25 @@
         [
           "Esc",
           "Liberar el puntero según el navegador."
+        ],
+        [
+          "B",
+          "Abrir o cerrar la tienda de equipamiento durante los 15 segundos de preparación."
+        ],
+        [
+          "1",
+          "Equipar arma principal comprada."
+        ],
+        [
+          "2",
+          "Equipar arma secundaria."
         ]
       ]
     },
     {
       "heading": "3. Mando estándar",
       "paragraphs": [
-        "V14 incorpora compatibilidad inicial mediante la API Gamepad de navegadores compatibles. Conecta el mando por USB o Bluetooth y pulsa un botón si el navegador no lo detecta inicialmente. No todos los modelos utilizan la misma distribución; la compatibilidad con mandos físicos todavía no se ha verificado."
+        "Conecta un mando por USB o Bluetooth y pulsa un botón si el navegador no lo detecta inicialmente. La API Gamepad admite la distribución estándar; los mandos físicos siguen pendientes de pruebas directas."
       ],
       "controls": [
         [
@@ -105,6 +117,10 @@
         [
           "Start / Options",
           "Abrir configuración."
+        ],
+        [
+          "LB / L1 y RB / R1",
+          "Cambiar de arma en multijugador."
         ]
       ]
     },
@@ -145,6 +161,14 @@
         [
           "CHAT",
           "Abrir chat en multijugador."
+        ],
+        [
+          "COMPRAR",
+          "Abrir o cerrar la tienda durante la preparación."
+        ],
+        [
+          "CAMBIAR",
+          "Alternar arma principal y secundaria en multijugador."
         ]
       ]
     },
@@ -152,13 +176,13 @@
       "heading": "5. Oleadas contra bots",
       "paragraphs": [
         "JUGAR comienza una partida contra enemigos controlados por el juego. El HUD indica salud, munición, oleada, bajas y minimapa. Derrota a los enemigos para avanzar de oleada; las siguientes incrementan la dificultad. La salud se recupera según la dificultad elegida y la munición de reserva se consume al recargar.",
-        "Los enemigos de V14 pueden buscar rutas por las celdas del mapa, además de perseguirte cuando tienen línea de visión. Los impactos en la cabeza conceden daño adicional; apunta a la altura de la cabeza del modelo. Si te eliminan, puedes reintentar o volver al menú. La repetición táctica muestra las posiciones registradas durante el tramo capturado."
+        "Los enemigos de V15 pueden buscar rutas por las celdas del mapa, además de perseguirte cuando tienen línea de visión. Los impactos en la cabeza conceden daño adicional; apunta a la altura de la cabeza del modelo. Si te eliminan, puedes reintentar o volver al menú. La repetición táctica muestra las posiciones registradas durante el tramo capturado."
       ]
     },
     {
       "heading": "6. Escenarios",
       "paragraphs": [
-        "Original es el mapa clásico de 16×16; Arsenal es un entorno industrial de 24×24; Laberinto tiene corredores y una ambientación oscura; Duna presenta una temática desértica; Terracota utiliza calles y estructuras de tonos cálidos. Selecciona MAPA y después JUGAR. Los cinco escenarios anteriores se conservan y se añaden Bastión (24 × 24) y Subzero (22 × 22).",
+        "Selecciona MAPA para elegir entre 17 escenarios: Original, Arsenal, Laberinto, Duna, Terracota, Bastión, Subzero, Metropolis, Blacksite, Dockyard, Dust Sector, Terminal, Quarantine, Frostline, Overgrowth, Underground y Skyscraper. Los diez nuevos escenarios son mapas de cuadrícula; no son recreaciones arquitectónicas con varias plantas. Se corrigieron conexiones en Arsenal, Duna y Terracota.",
         "Los fragmentos dorados de determinados espacios pueden recogerse jugando contra bots con sesión iniciada. Cada fragmento identificado se recompensa una sola vez."
       ]
     },
@@ -166,7 +190,7 @@
       "heading": "7. Multijugador por sala",
       "paragraphs": [
         "Desde MULTIJUGADOR, crea una sala o únete utilizando el código de cinco caracteres de otra persona. El anfitrión debe compartirlo con los demás jugadores; la sala muestra equipos rojo y azul y permite invitar a amigos. Vota el mapa antes de comenzar y espera a que el anfitrión inicie la partida.",
-        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cuando todos los integrantes de un equipo caen, se resuelve la ronda y se prepara la siguiente. La puntuación y el marcador detallado se consultan con TAB. Se muestran estadísticas de bajas, muertes, daño confirmado y salud. Usa la misma V14 en todos los dispositivos; no es compatible en red con V13 ni versiones anteriores.",
+        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V15; no es compatible en red con V14 y anteriores.",
         "El juego utiliza conexiones entre pares, no servidores dedicados. No se garantiza conectividad en todas las redes."
       ]
     },
@@ -194,15 +218,16 @@
     {
       "heading": "11. Misiones, recompensas e inventario",
       "paragraphs": [
-        "Completa objetivos y reclama sus recompensas en el perfil. Las bajas otorgan experiencia y créditos, y las bajas de headshot ofrecen experiencia adicional. V14 añade Cartógrafo (bajas en cinco mapas, 250 créditos), Veterano (100 bajas, 300 créditos) y Punto exacto (20 bajas de headshot, 300 créditos). También se mantienen los objetivos de primeras bajas, precisión, oleadas, exploración, victorias, impactos, daño y rachas.",
-        "En Configuración puedes consultar la galería de skins, buscar por nombre, marcar favoritas y equipar las disponibles. Las skins se consiguen mediante recompensas o compras con créditos del juego. Llegar a la oleada 5 diez veces activa el progreso de drop semanal y puede conceder una skin aleatoria. No hay compras con dinero real."
+        "El perfil permite consultar y reclamar recompensas de las 100 misiones. Los objetivos utilizan estadísticas registradas de bajas, oleadas, impactos, mapas, operaciones y suministros. No son un pase de batalla con dinero real.",
+        "La galería incluye 100 acabados cromáticos. Busca por nombre, marca favoritos y equipa los que tengas disponibles. Se consiguen con los créditos persistentes o recompensas del juego; los dólares de compra de una partida son una economía independiente."
       ]
     },
     {
       "heading": "12. Personalización y ajustes",
       "paragraphs": [
         "Configura el estilo de mira, tamaño, grosor, separación, opacidad y color. Copia el ID de tu mira o introduce otro ID válido para aplicar un diseño. Ajusta la sensibilidad del ratón, consulta la conversión aproximada CS2/Valorant y define el ping máximo para la búsqueda.",
-        "Regula el brillo, el volumen y la resolución interna: automática, 640×360, 960×540 o 1280×720. V14 conserva la resolución manual al iniciar y ajusta la automática hacia un objetivo de 60 FPS. El objetivo no garantiza esa cifra. Puedes elegir colores principal, secundario y oscuro para los equipos rojo y azul; el modelo V14 utiliza una identificación visual de equipo."
+        "Regula el brillo, el volumen y la resolución interna: automática, 640×360, 960×540 o 1280×720. V15 conserva la resolución manual al iniciar y ajusta la automática hacia un objetivo de 60 FPS. El objetivo no garantiza esa cifra. Puedes elegir colores principal, secundario y oscuro para los equipos rojo y azul; el modelo V15 utiliza una identificación visual de equipo.",
+        "En ajustes gráficos se puede seleccionar Canvas o intentar WebGL para la geometría del escenario. Si el navegador no permite un contexto WebGL, se conserva el renderizador Canvas. Las capturas verificadas de V15 corresponden a Canvas; no se ha medido una mejora de FPS."
       ]
     },
     {
@@ -229,35 +254,74 @@
       "heading": "16. Solución de errores y preguntas frecuentes",
       "paragraphs": [
         "Si el archivo no abre, vuelve a descargar GRIDLOCK.html y prueba con un navegador moderno. Si no puedes girar con el ratón, haz clic dentro del juego y comprueba que no hay un menú abierto. Si no aparecen controles táctiles, activa Móvil en Configuración.",
-        "Si el multijugador no conecta, verifica que ambos usuarios tienen V14, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
+        "Si el multijugador no conecta, verifica que ambos usuarios tienen V15, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
         "Si el mando no funciona, confirma su conexión y compatibilidad con el navegador; utiliza los controles alternativos si no se detecta. Si pierdes el progreso al abrir otro archivo, importa tu copia previa. Si el navegador no permite utilizar el micrófono, revisa los permisos y las restricciones del contexto local.",
-        "¿Es V14 un motor WebGL completo? No: conserva el renderizador de cuadrícula y añade geometría poligonal en perspectiva para los personajes y arma. ¿Está garantizado el multijugador? No: queda pendiente verificarlo entre dispositivos reales. ¿La clasificación es oficial y centralizada? No, la información de progreso y presencia depende de la implementación local y P2P."
+        "¿Es V15 un motor WebGL completo? No. Hay una ruta opcional de renderizado de escenarios mediante WebGL y el motor Canvas como alternativa. ¿Está garantizado el multijugador? No: la conexión entre dispositivos reales queda pendiente de prueba. ¿Hay cuentas centralizadas o servidores autoritativos? No: la información de progreso depende de almacenamiento local y del sistema P2P."
       ]
     },
     {
       "heading": "17. Operaciones individuales de V14",
       "paragraphs": [
         "En el menú Operaciones selecciona el mapa, el arma y la dificultad antes de pulsar DESPLEGAR. Oleadas continúa indefinidamente. Extracción requiere eliminar tres oleadas y llegar al punto de evacuación. Resistencia 180 exige sobrevivir 180 segundos de simulación activa; los ajustes detienen el cronómetro. Punto de control requiere ocupar tres zonas sucesivas durante 12 segundos cada una; salir de una zona pausa la captura.",
-        "Sigue los marcadores azules del radar para encontrar los objetivos. El HUD indica el progreso, tiempo, enemigos restantes y equipamiento. Al completar una operación con objetivo, se registran resultados locales y, con cuenta, se conceden 120 créditos y 200 XP. La pantalla final muestra bajas, tiempo, impactos, daño y headshots."
+        "Sigue los marcadores azules del radar para encontrar los objetivos. El HUD indica el progreso, tiempo, enemigos restantes y equipamiento. Al completar una operación con objetivo, se registran resultados locales y, con cuenta, se conceden 120 créditos y 200 XP. La pantalla final muestra bajas, tiempo, impactos, daño y headshots.",
+        "Campo de tiro: selecciona un arma y practica sin recibir daño de los enemigos. El objetivo es familiarizarte con los controles y parámetros de las veinte armas."
       ]
     },
     {
       "heading": "18. Arsenal y dificultad",
       "paragraphs": [
-        "Las cuatro armas se seleccionan antes de desplegar en individual: AK-47 (30 balas), VECTOR C9 (36), SENTINEL DMR (12) y TITAN LMG (60). El multijugador conserva el AK-47. Recluta reduce la presión y facilita la recuperación; Normal es la dificultad de referencia; Veterano elimina la regeneración pasiva y aumenta la exigencia. Las preferencias de equipamiento y dificultad se guardan localmente."
+        "El arsenal contiene veinte armas: AK-47, M4A1, SCAR, AUG, FAMAS, Vector C9, MP5, P90, UMP45, AWP, M24, Barrett, Sentinel DMR, MK14, M870, AA-12, Titan LMG, M249, Glock 18 y Desert Eagle. En individual se eligen antes de desplegar; en multijugador se adquieren durante la compra de ronda.",
+        "Cada arma tiene valores propios de daño, cadencia, dispersión, retroceso, cargador, reserva y recarga. Las escopetas simulan seis perdigones. Hay cinco niveles de dificultad; selecciona uno desde Operaciones antes de jugar."
       ]
     },
     {
       "heading": "19. Clases, suministros y escenarios",
       "paragraphs": [
         "Guardias, exploradores, blindados y élites aparecen progresivamente. Los exploradores son más rápidos, los blindados más resistentes y las élites aparecen desde la quinta oleada. Cada tres bajas puede aparecer un suministro durante 30 segundos: botiquín de hasta 30 puntos de salud o munición de reserva. Acércate para recogerlo. Los botiquines son verdes y la munición amarilla en el radar.",
-        "Bastión es un complejo industrial de 24 × 24 celdas y Subzero una instalación fría de 22 × 22. Con ellos hay siete mapas."
+        "Bastión y Subzero se conservan. Se añaden diez distribuciones nuevas, para un total de diecisiete. La conectividad de sus celdas transitables se ha comprobado localmente."
       ]
     },
     {
-      "heading": "20. Misiones añadidas",
+      "heading": "20. Misiones de progresión",
       "paragraphs": [
-        "Control total: completa 3 operaciones de control (450 CR). Evacuación: 3 extracciones (450 CR). Resistencia: 3 resistencias de 180 segundos (450 CR). Atlas: bajas en los siete mapas (500 CR). Logística: 20 suministros (250 CR). Rompefilas: 15 blindados eliminados (350 CR). Reclama las recompensas en el perfil. El arma favorita se calcula a partir de las bajas registradas por arma."
+        "La V15 amplía la lista hasta cien misiones con objetivos registrados y recompensas. Se conservan las misiones de operaciones, suministros, oleadas y bajas. Reclama los premios desde el perfil; consulta allí el progreso y el objetivo concreto de cada misión."
+      ]
+    },
+    {
+      "heading": "21. Economía táctica de cada ronda",
+      "paragraphs": [
+        "Al comenzar una partida online cada jugador recibe 800 dólares virtuales. Durante la fase de compra de 15 segundos puedes utilizar la tienda por categorías. El anfitrión procesa las solicitudes y no permite compras fuera de la fase o sin saldo suficiente. Las compras no cuestan dinero real.",
+        "Una victoria paga 3.250; una derrota consecutiva paga 1.400, 1.900, 2.400 o 2.900 según la racha. Un empate paga 1.800. Cada baja añade 300. El saldo se limita a 16.000. Si sobrevives conservas las armas; al morir pierdes el equipamiento comprado y conservas el saldo restante.",
+        "Los dólares de ronda no son los créditos persistentes del perfil. Cambiar de arma no repone la munición. El chaleco cuesta 650 y el blindaje completo 1.000. La economía no constituye un sistema antitrampas ni un servidor centralizado."
+      ],
+      "controls": [
+        [
+          "B",
+          "Abrir o cerrar la tienda durante la compra."
+        ],
+        [
+          "1",
+          "Arma principal."
+        ],
+        [
+          "2",
+          "Arma secundaria."
+        ]
+      ]
+    },
+    {
+      "heading": "22. Precios del arsenal virtual",
+      "paragraphs": [
+        "Fusiles: AK-47 2.700; M4A1 2.900; SCAR 3.100; AUG 3.300; FAMAS 2.050. Subfusiles: Vector C9 1.250; MP5 1.500; P90 2.350; UMP45 1.200.",
+        "Francotiradores: AWP 4.750; M24 3.300; Barrett 5.200. Precisión: Sentinel DMR 2.600; MK14 2.900. Escopetas: M870 1.200; AA-12 2.600.",
+        "Ametralladoras: Titan LMG 3.100; M249 4.500. Pistolas: Glock 18 200; Desert Eagle 700. Las cifras son precios exclusivamente internos del juego."
+      ]
+    },
+    {
+      "heading": "23. Diagnóstico de V15 y límites",
+      "paragraphs": [
+        "Si no puedes comprar, comprueba el tiempo de preparación, el saldo y la conexión al anfitrión. Si no tienes arma principal, utiliza la secundaria. Si WebGL no se inicia, selecciona Canvas. Para multijugador, todos los participantes necesitan V15.",
+        "Se han realizado pruebas locales con anfitrión simulado. No se garantiza aún la conectividad entre redes físicas, la compatibilidad con todos los mandos o el rendimiento de WebGL en tu equipo."
       ]
     }
   ]
