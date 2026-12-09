@@ -180,5 +180,76 @@
         "caption": "Operaciones: selección de misión, arma, dificultad y récords locales. Las tres capturas son de 1600 × 900 píxeles."
       }
     ]
+  },
+  {
+    "version": "V15",
+    "date": "2026-12-09",
+    "published": true,
+    "title": "GRIDLOCK XV transforma su combate con una economía táctica, veinte armas y diecisiete mapas",
+    "summary": "Total Evolution introduce una tienda por rondas inspirada en los shooters tácticos, amplía el arsenal a veinte armas, añade diez mapas y cien acabados cromáticos. El nuevo camino de renderizado WebGL es opcional, con Canvas como alternativa.",
+    "cover": "assets/gridlock-v15-cover.webp",
+    "coverAlt": "Portada editorial de GRIDLOCK XV realizada sobre una captura auténtica de la tienda de equipamiento.",
+    "sections": [
+      {
+        "heading": "La decisión comienza antes del disparo",
+        "paragraphs": [
+          "Total Evolution centra su mayor ampliación en una mecánica que modifica el ritmo del multijugador: la economía de partida. En los quince segundos previos a cada ronda, una tienda organizada por categorías permite elegir armas y protección según el presupuesto. El saldo inicial es de 800 dólares virtuales; no existe dinero real asociado a estas compras.",
+          "La victoria proporciona 3.250 dólares, las derrotas consecutivas ofrecen una compensación creciente de 1.400 a 2.900, el empate entrega 1.800 y cada baja suma 300. El saldo tiene un límite de 16.000. Sobrevivir permite conservar las armas; al caer se pierde el equipamiento adquirido, pero no el dinero restante. El anfitrión procesa las compras y rechaza solicitudes repetidas. Esto no sustituye un servidor dedicado ni constituye un sistema antitrampas completo."
+        ]
+      },
+      {
+        "heading": "Un arsenal de veinte armas",
+        "paragraphs": [
+          "La V14 disponía de cuatro equipamientos individuales. La V15 permite elegir veinte armas con distintos valores de daño, munición, recarga, cadencia, dispersión y retroceso, tanto en las operaciones individuales como en el nuevo sistema de compra multijugador. Las armas se agrupan por categorías y las escopetas simulan seis perdigones que agregan el daño sobre el objetivo principal.",
+          "La selección de arma principal y secundaria conserva su munición por separado. En teclado, B abre o cierra la tienda, y 1 y 2 cambian de arma. Se añaden protección ligera y completa, por 650 y 1.000 dólares virtuales respectivamente."
+        ]
+      },
+      {
+        "heading": "Diecisiete escenarios y cinco dificultades",
+        "paragraphs": [
+          "A Original, Arsenal, Laberinto, Duna, Terracota, Bastión y Subzero se suman Metropolis, Blacksite, Dockyard, Dust Sector, Terminal, Quarantine, Frostline, Overgrowth, Underground y Skyscraper. Son nuevas distribuciones de cuadrícula con coberturas y espacios de combate; sus nombres no implican una recreación arquitectónica realista ni edificios con varias plantas.",
+          "Se corrigieron conexiones en Arsenal, Duna y Terracota. Las comprobaciones de navegación de las diecisiete cuadrículas verificaron que sus celdas transitables forman un componente conectado. Cinco niveles de dificultad permiten ajustar el desafío y se incorpora un campo de tiro con las veinte armas y sin daño de enemigos. Los bots también reciben comportamientos adicionales de retirada y desplazamiento lateral."
+        ]
+      },
+      {
+        "heading": "Una progresión con más objetivos",
+        "paragraphs": [
+          "El catálogo pasa a cien acabados cromáticos para armas y cien misiones con objetivos registrados y recompensas. Se mantienen los perfiles y el sistema de créditos local; los créditos persistentes no son los dólares temporales de la economía de partida. El campo de tiro permite familiarizarse con el equipamiento antes de entrar al combate.",
+          "La ampliación no incluye todavía un pase de temporada centralizado, cuentas sincronizadas entre dispositivos ni el catálogo de operadores y logros de la hoja de ruta."
+        ]
+      },
+      {
+        "heading": "Un nuevo camino gráfico, con compatibilidad",
+        "paragraphs": [
+          "Total Evolution incorpora una ruta de renderizado de la geometría del escenario mediante WebGL y conserva Canvas como alternativa de compatibilidad. Chromium en el entorno de pruebas no habilitó el contexto WebGL, de modo que las capturas auténticas de esta noticia muestran el motor alternativo ejecutado localmente.",
+          "No se anuncia una mejora de FPS cuantificada ni una migración completa a un motor 3D con sombras dinámicas o navegación entre alturas. Los personajes y las armas conservan la presentación poligonal existente. La portada es una composición editorial sobre una captura real, no una representación conceptual de prestaciones futuras."
+        ]
+      },
+      {
+        "heading": "Control de calidad y disponibilidad",
+        "paragraphs": [
+          "Se comprobó la carga local en Chromium, el disparo contra un bot, las compras con saldo insuficiente, la conservación de munición, las recompensas de ronda y el inicio de una ronda con anfitrión simulado. No se observaron errores JavaScript en las pruebas ejecutadas. El multijugador P2P entre dispositivos físicos, WebGL en una GPU real y los mandos físicos siguen pendientes de validación.",
+          "El lanzamiento gridlock-v15 se publicó el 9 de diciembre de 2026 a las 21:04 CET. GitHub verificó el HTML íntegro de 340.153 bytes, con el mismo SHA-256 tanto en el lanzamiento versionado como en el enlace permanente. Las versiones anteriores permanecen en el historial.",
+          "Descarga oficial permanente: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html. Total Evolution constituye una expansión jugable del proyecto; la transformación gráfica y los sistemas multijugador centralizados de la hoja de ruta requieren desarrollo y validación adicionales."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v15-buy.webp",
+        "alt": "Captura del menú de compra de GRIDLOCK XV durante una prueba local.",
+        "caption": "Tienda por rondas: captura auténtica de la interfaz de equipamiento, con saldo, categorías y precios."
+      },
+      {
+        "src": "assets/gridlock-v15-operations.webp",
+        "alt": "Captura real del menú Operaciones V15.",
+        "caption": "Operaciones: selección de modalidad, mapa, dificultad y equipamiento individual."
+      },
+      {
+        "src": "assets/gridlock-v15-world.webp",
+        "alt": "Captura real del juego V15 ejecutado con Canvas.",
+        "caption": "Combate local con el renderizador Canvas alternativo. No representa una prueba de WebGL."
+      }
+    ]
   }
 ]
