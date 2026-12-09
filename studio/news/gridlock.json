@@ -251,5 +251,71 @@
         "caption": "Combate local con el renderizador Canvas alternativo. No representa una prueba de WebGL."
       }
     ]
+  },
+  {
+    "version": "V16",
+    "date": "2026-12-09",
+    "published": true,
+    "title": "GRIDLOCK XVI estrena Exchange: las skins pasan a tener un mercado propio entre jugadores",
+    "summary": "Tres cajas permanentes, dos colecciones renovadas cada domingo y un mercado global persistente marcan la primera economía online de objetos cosméticos del FPS de IVANGUYS.",
+    "cover": "assets/gridlock-v16-cover.webp",
+    "coverAlt": "Portada editorial de Exchange, compuesta sobre una captura de prueba de la interfaz V16.",
+    "sections": [
+      {
+        "heading": "La economía sale de la partida",
+        "paragraphs": [
+          "Tras introducir la compra de armas por rondas en V15, GRIDLOCK amplía su economía a los objetos cosméticos con Exchange. La novedad vive en Configuración, junto a la tienda de skins. Una cuenta online de IVANGUYS permite acceder a un inventario persistente y negociar objetos sin depender de un anfitrión de partida.",
+          "La economía de Exchange utiliza créditos virtuales independientes del saldo local y del dinero de cada ronda. Cada nueva cuenta recibe 6.000 créditos online y puede reclamar 500 diarios. No hay compras con dinero real ni retiradas de fondos."
+        ]
+      },
+      {
+        "heading": "Cinco cajas y una rotación semanal",
+        "paragraphs": [
+          "Hierro, Espectro y Forja forman el catálogo permanente, con precios de 1.800, 2.500 y 3.200 créditos. Exclusiva y Reliquia son colecciones semanales que cuestan 4.500 y 6.000 créditos. Cada colección contiene ocho acabados posibles; la rotación se calcula en el servidor los domingos a las 00:00 de Madrid.",
+          "Las colecciones semanales se retiran del catálogo público al terminar su periodo. Los objetos que ya se obtuvieron pueden seguir apareciendo en el mercado. No se garantiza su reventa ni su valor futuro.",
+          "Cada apertura ofrece una skin cosmética. Las probabilidades visibles son común 65 %, rara 25 %, épica 9 % y legendaria 1 %. La selección del objeto se realiza en el servidor; dentro de una rareza, sus acabados son equiprobables."
+        ]
+      },
+      {
+        "heading": "Un mercado global persistente",
+        "paragraphs": [
+          "Los jugadores pueden publicar sus objetos a un precio elegido por ellos, buscar anuncios, comprar skins y retirar ofertas todavía no vendidas. No se necesita permanecer conectado para que una oferta pueda recibir una compra. El historial registra los últimos movimientos de saldo.",
+          "La transferencia de créditos y del objeto se resuelve en una misma transacción del servidor. Se han añadido comprobaciones para rechazar compras duplicadas, precios que cambian, saldo insuficiente, anuncios propios y objetos no disponibles. Los precios son virtuales y no existe comisión de mercado."
+        ]
+      },
+      {
+        "heading": "Una nueva interfaz para la personalización",
+        "paragraphs": [
+          "La sección Exchange reorganiza las colecciones, el inventario, el mercado y el historial mediante pestañas adaptativas. Los acabados se previsualizan con ilustraciones de las cajas y del arma, y pueden equiparse para modificar el color del arma en primera persona sin alterar sus estadísticas.",
+          "Las capturas de esta noticia muestran el HTML V16 ejecutado en Chromium con una API de prueba. Las ofertas, los objetos y los saldos de esas imágenes son datos de demostración, no anuncios reales ni capturas de cuentas privadas. El motor de combate, los veinte tipos de armas y los diecisiete mapas de V15 se mantienen."
+        ]
+      },
+      {
+        "heading": "Pruebas, límites y disponibilidad",
+        "paragraphs": [
+          "En la base de datos real se ejecutó y revirtió una prueba transaccional con dos identidades sintéticas. Se comprobó la transferencia entre comprador y vendedor, el rechazo de una venta repetida, la idempotencia de una apertura, el bloqueo de cajas retiradas y el límite de la recompensa diaria. La interfaz se comprobó localmente con respuestas simuladas, incluyendo apertura, equipamiento, anuncios, compra y adaptación a 390 píxeles de anchura.",
+          "No se ha verificado todavía el acceso por correo desde una cuenta real en el navegador, ni se ha probado la capacidad del mercado con muchos usuarios concurrentes. Tampoco se ha medido una mejora de FPS. Exchange no sustituye el sistema P2P de las partidas.",
+          "La V16.0 se publicó el 9 de diciembre de 2026 a las 21:27 CET. El HTML completo de 359.656 bytes supera las comprobaciones de sintaxis e integridad SHA-256 tanto en el lanzamiento versionado como en el enlace permanente. Las versiones anteriores siguen disponibles.",
+          "Descarga oficial: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html. Exchange abre una etapa en la personalización del juego, con una economía compartida cuyo valor depende de la participación de los jugadores."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v16-cases.webp",
+        "alt": "Interfaz de las cinco cajas de Exchange durante una prueba local con datos de demostración.",
+        "caption": "Colecciones permanentes y semanales: captura real de la interfaz con respuestas de prueba."
+      },
+      {
+        "src": "assets/gridlock-v16-market.webp",
+        "alt": "Mercado de Exchange con anuncios ficticios de prueba.",
+        "caption": "Mercado global: interfaz real, anuncios simulados para comprobar la compra y la presentación de precios."
+      },
+      {
+        "src": "assets/gridlock-v16-inventory.webp",
+        "alt": "Inventario de Exchange durante una prueba con objetos ficticios.",
+        "caption": "Inventario: captura auténtica del juego en ejecución con objetos de prueba; no corresponde a una cuenta real."
+      }
+    ]
   }
 ]
