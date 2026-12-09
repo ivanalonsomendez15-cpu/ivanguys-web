@@ -96,12 +96,12 @@
   {
     "version": "V14",
     "date": "2026-12-08",
-    "published": false,
+    "published": true,
     "announced": true,
     "announceAt": "2026-12-08T22:30:00+01:00",
     "releaseAt": "2026-12-09T06:30:00+01:00",
     "title": "GRIDLOCK presenta Operation Breakpoint: la V14 abre una nueva etapa para el combate táctico",
-    "summary": "Siete mapas, cuatro modos individuales, un arsenal ampliado y nuevas clases de enemigos. El gran salto de contenido de IVANGUYS STUDIO se anuncia el 8 de diciembre a las 22:30; la descarga de la V14 está prevista para el 09/12/2026 a las 06:30 a. m., hora peninsular española.",
+    "summary": "Siete mapas, cuatro modos individuales, un arsenal ampliado y nuevas clases de enemigos. Operation Breakpoint ya está disponible desde el 9 de diciembre de 2026.",
     "cover": "assets/gridlock-v14-cover.webp",
     "coverAlt": "Portada editorial de Operation Breakpoint, elaborada sobre una captura auténtica de Bastión con tipografía superpuesta.",
     "sections": [
@@ -109,7 +109,7 @@
         "heading": "Una expansión que cambia la forma de jugar",
         "paragraphs": [
           "Tras el cambio de perspectiva visual de la V13, GRIDLOCK da un paso centrado en el contenido jugable. Operation Breakpoint reúne nuevas operaciones individuales, equipamiento seleccionable, enemigos especializados y dos escenarios que amplían el repertorio del FPS. La actualización conserva los modos clásico y competitivo, el sistema de perfiles y la infraestructura de partidas por sala.",
-          "La noticia está programada para el 8 de diciembre de 2026 a las 22:30. La V14.0 NO estará disponible para descargar desde la web oficial hasta el 9 de diciembre de 2026 a las 06:30 a. m. (hora peninsular española, CET). Hasta la publicación verificada, el enlace permanente sigue ofreciendo la última versión publicada, V13.0."
+          "La noticia se anunció para el 8 de diciembre de 2026 a las 22:30 y la descarga estaba prevista para el 9 de diciembre a las 06:30 CET. La publicación efectiva se ha completado el 9 de diciembre, después de la hora anunciada. El enlace permanente ya ofrece la V14.0."
         ]
       },
       {
@@ -158,7 +158,7 @@
         "heading": "Calendario de lanzamiento y disponibilidad",
         "paragraphs": [
           "ANUNCIO: 08/12/2026 · 22:30 CET.",
-          "DESCARGA V14: programada para el 09/12/2026 a las 06:30 a. m. CET. El artículo no confirma la publicación del archivo hasta que se compruebe el Release y la integridad de la descarga.",
+          "DESCARGA V14: disponible desde el 09/12/2026. El lanzamiento ha sufrido un retraso respecto a las 06:30 anunciadas. GitHub Releases ha publicado el HTML completo y ha verificado por SHA-256 tanto la descarga versionada como la permanente. Enlace: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html",
           "Operation Breakpoint es la ampliación de contenido más amplia desde la renovación visual de V13. El próximo paso será verificar su comportamiento con jugadores reales y seguir evolucionando el motor gráfico sin comprometer la estabilidad. El enlace permanente de GRIDLOCK se mantiene."
         ]
       }
