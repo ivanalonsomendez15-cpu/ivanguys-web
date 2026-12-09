@@ -1,17 +1,18 @@
 {
-  "version": "V16.0",
+  "version": "V17.0",
   "sections": [
     {
       "heading": "1. Primeros pasos",
       "paragraphs": [
         "Descarga GRIDLOCK.html desde el enlace oficial permanente: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html. Abre el archivo en un navegador moderno. El modo de oleadas puede jugarse localmente; las funciones de red requieren conexión a Internet y que PeerJS esté disponible.",
-        "En el menú principal puedes entrar directamente a jugar, elegir uno de los mapas, acceder a multijugador, clásico, competitivo, configuración, perfil, amigos y clasificación. Si cambias de versión, exporta antes tu progreso desde Configuración."
+        "En el menú principal puedes entrar directamente a jugar, elegir uno de los mapas, acceder a multijugador, clásico, competitivo, configuración, perfil, amigos y clasificación. Si cambias de versión, exporta antes tu progreso desde Configuración.",
+        "El menú incluye también Workshop, Coach, Desafíos, Rendimiento y Campaña. Las funciones locales no necesitan una cuenta online de Exchange."
       ]
     },
     {
       "heading": "2. Teclado y ratón",
       "paragraphs": [
-        "En ordenador, haz clic en la pantalla de juego para capturar el puntero. Mantén pulsado el disparo para fuego continuo. La inspección y la recarga son acciones independientes. El apuntado aproxima el arma a la mira y reduce la dispersión; no constituye un zoom óptico."
+        "En ordenador, haz clic en el juego para capturar el puntero. Mantén pulsado el disparo para fuego continuo. La inspección y recarga son independientes. El apuntado aproxima el arma y cambia progresivamente el campo de visión; los fusiles de precisión y francotirador muestran una retícula circular de mira."
       ],
       "controls": [
         [
@@ -77,6 +78,30 @@
         [
           "2",
           "Equipar arma secundaria."
+        ],
+        [
+          "Espacio",
+          "Saltar en operaciones individuales."
+        ],
+        [
+          "Ctrl izquierdo / derecho",
+          "Mantener para agacharse y reducir velocidad en individual."
+        ],
+        [
+          "E",
+          "Usar el interruptor de luces o compuerta próxima en individual."
+        ],
+        [
+          "Q",
+          "Marcar una posición temporal; se comparte con tu equipo en multijugador."
+        ],
+        [
+          "F8",
+          "Iniciar medición de rendimiento de diez segundos."
+        ],
+        [
+          "F9",
+          "Activar o desactivar la ocultación de parte del HUD y radar."
         ]
       ]
     },
@@ -169,6 +194,22 @@
         [
           "CAMBIAR",
           "Alternar arma principal y secundaria en multijugador."
+        ],
+        [
+          "SALTAR / AGACHAR",
+          "Mantener los botones para movimiento vertical local."
+        ],
+        [
+          "USAR",
+          "Interactuar con el interruptor o compuerta próxima en individual."
+        ],
+        [
+          "MARCAR",
+          "Crear marca de posición."
+        ],
+        [
+          "APUNTAR",
+          "Mantener para apuntado y óptica."
         ]
       ]
     },
@@ -176,13 +217,13 @@
       "heading": "5. Oleadas contra bots",
       "paragraphs": [
         "JUGAR comienza una partida contra enemigos controlados por el juego. El HUD indica salud, munición, oleada, bajas y minimapa. Derrota a los enemigos para avanzar de oleada; las siguientes incrementan la dificultad. La salud se recupera según la dificultad elegida y la munición de reserva se consume al recargar.",
-        "Los enemigos de V15 pueden buscar rutas por las celdas del mapa, además de perseguirte cuando tienen línea de visión. Los impactos en la cabeza conceden daño adicional; apunta a la altura de la cabeza del modelo. Si te eliminan, puedes reintentar o volver al menú. La repetición táctica muestra las posiciones registradas durante el tramo capturado."
+        "Los enemigos buscan rutas por las celdas y persiguen cuando existe línea de visión tridimensional sobre el terreno inclinado. Los impactos en la cabeza conceden daño adicional; apunta a la altura de la cabeza del modelo. Si te eliminan, reintenta o vuelve al menú. La repetición táctica muestra las posiciones registradas durante el tramo capturado."
       ]
     },
     {
       "heading": "6. Escenarios",
       "paragraphs": [
-        "Selecciona MAPA para elegir entre 17 escenarios: Original, Arsenal, Laberinto, Duna, Terracota, Bastión, Subzero, Metropolis, Blacksite, Dockyard, Dust Sector, Terminal, Quarantine, Frostline, Overgrowth, Underground y Skyscraper. Los diez nuevos escenarios son mapas de cuadrícula; no son recreaciones arquitectónicas con varias plantas. Se corrigieron conexiones en Arsenal, Duna y Terracota.",
+        "Selecciona MAPA para elegir entre 22 escenarios: Original, Arsenal, Laberinto, Duna, Terracota, Bastión, Subzero, Metropolis, Blacksite, Dockyard, Dust Sector, Terminal, Quarantine, Frostline, Overgrowth, Underground, Skyscraper, Citadel, Observatory, Foundry, Harbor y The Vault. Cada plano dispone de tres cotas enlazadas mediante rampas; las elevaciones se distinguen en el minimapa. Diez planos anteriores se han reconstruido con habitaciones, accesos, patios y corredores. Algunos sectores quedan abiertos al cielo. No existen todavía plantas superpuestas.",
         "Los fragmentos dorados de determinados espacios pueden recogerse jugando contra bots con sesión iniciada. Cada fragmento identificado se recompensa una sola vez."
       ]
     },
@@ -190,7 +231,7 @@
       "heading": "7. Multijugador por sala",
       "paragraphs": [
         "Desde MULTIJUGADOR, crea una sala o únete utilizando el código de cinco caracteres de otra persona. El anfitrión debe compartirlo con los demás jugadores; la sala muestra equipos rojo y azul y permite invitar a amigos. Vota el mapa antes de comenzar y espera a que el anfitrión inicie la partida.",
-        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V16; no es compatible en red con V15 y anteriores.",
+        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V17; las salas de V16 y anteriores no son compatibles. Pulsa Q para marcar temporalmente una posición a tus compañeros.",
         "El juego utiliza conexiones entre pares, no servidores dedicados. No se garantiza conectividad en todas las redes."
       ]
     },
@@ -227,8 +268,8 @@
       "heading": "12. Personalización y ajustes",
       "paragraphs": [
         "Configura el estilo de mira, tamaño, grosor, separación, opacidad y color. Copia el ID de tu mira o introduce otro ID válido para aplicar un diseño. Ajusta la sensibilidad del ratón, consulta la conversión aproximada CS2/Valorant y define el ping máximo para la búsqueda.",
-        "Regula el brillo, el volumen y la resolución interna: automática, 640×360, 960×540 o 1280×720. V15 conserva la resolución manual al iniciar y ajusta la automática hacia un objetivo de 60 FPS. El objetivo no garantiza esa cifra. Puedes elegir colores principal, secundario y oscuro para los equipos rojo y azul; el modelo V15 utiliza una identificación visual de equipo.",
-        "En ajustes gráficos se puede seleccionar Canvas o intentar WebGL para la geometría del escenario. Si el navegador no permite un contexto WebGL, se conserva el renderizador Canvas. Las capturas verificadas de V15 corresponden a Canvas; no se ha medido una mejora de FPS."
+        "Regula brillo, volumen y resolución interna (automática, 640×360, 960×540 o 1280×720). El ajuste automático busca 60 FPS, sin garantizarlos. Selecciona colores principal, secundario y oscuro para los equipos. El campo de visión se puede ajustar entre 60 y 100 grados desde Configuración.",
+        "Selecciona Canvas CPU o WebGL automático para la geometría del escenario. Si el navegador no permite un contexto WebGL, se conserva Canvas. Las capturas verificadas de V17 corresponden a Canvas; no se ha medido una mejora comparativa de FPS."
       ]
     },
     {
@@ -255,23 +296,23 @@
       "heading": "16. Solución de errores y preguntas frecuentes",
       "paragraphs": [
         "Si el archivo no abre, vuelve a descargar GRIDLOCK.html y prueba con un navegador moderno. Si no puedes girar con el ratón, haz clic dentro del juego y comprueba que no hay un menú abierto. Si no aparecen controles táctiles, activa Móvil en Configuración.",
-        "Si el multijugador no conecta, verifica que ambos usuarios tienen V16, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
+        "Si el multijugador no conecta, verifica que ambos usuarios tienen V17, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
         "Si el mando no funciona, confirma su conexión y compatibilidad con el navegador; utiliza los controles alternativos si no se detecta. Si pierdes el progreso al abrir otro archivo, importa tu copia previa. Si el navegador no permite utilizar el micrófono, revisa los permisos y las restricciones del contexto local.",
-        "¿Es V15 un motor WebGL completo? No. Hay una ruta opcional de renderizado de escenarios mediante WebGL y el motor Canvas como alternativa. ¿Está garantizado el multijugador? No: la conexión entre dispositivos reales queda pendiente de prueba. ¿Hay cuentas centralizadas o servidores autoritativos? No: la información de progreso depende de almacenamiento local y del sistema P2P."
+        "¿Es V17 un motor WebGL completo? No. Existe una ruta opcional de renderizado de escenarios mediante WebGL y un motor Canvas con cálculo de rampas. El acceso a WebGL no se habilitó en el Chromium de pruebas. ¿Está garantizado el multijugador? No: la conexión entre dispositivos reales queda pendiente. Exchange sí dispone de inventario y saldo centralizados; el progreso de combate y las partidas aún no dependen de servidores autoritativos."
       ]
     },
     {
-      "heading": "17. Operaciones individuales de V14",
+      "heading": "17. Operaciones individuales",
       "paragraphs": [
         "En el menú Operaciones selecciona el mapa, el arma y la dificultad antes de pulsar DESPLEGAR. Oleadas continúa indefinidamente. Extracción requiere eliminar tres oleadas y llegar al punto de evacuación. Resistencia 180 exige sobrevivir 180 segundos de simulación activa; los ajustes detienen el cronómetro. Punto de control requiere ocupar tres zonas sucesivas durante 12 segundos cada una; salir de una zona pausa la captura.",
         "Sigue los marcadores azules del radar para encontrar los objetivos. El HUD indica el progreso, tiempo, enemigos restantes y equipamiento. Al completar una operación con objetivo, se registran resultados locales y, con cuenta, se conceden 120 créditos y 200 XP. La pantalla final muestra bajas, tiempo, impactos, daño y headshots.",
-        "Campo de tiro: selecciona un arma y practica sin recibir daño de los enemigos. El objetivo es familiarizarte con los controles y parámetros de las veinte armas."
+        "Campo de tiro: selecciona una de las 25 armas y practica sin recibir daño de los enemigos. El objetivo es familiarizarte con los controles, el zoom y los parámetros del arsenal."
       ]
     },
     {
       "heading": "18. Arsenal y dificultad",
       "paragraphs": [
-        "El arsenal contiene veinte armas: AK-47, M4A1, SCAR, AUG, FAMAS, Vector C9, MP5, P90, UMP45, AWP, M24, Barrett, Sentinel DMR, MK14, M870, AA-12, Titan LMG, M249, Glock 18 y Desert Eagle. En individual se eligen antes de desplegar; en multijugador se adquieren durante la compra de ronda.",
+        "El arsenal contiene 25 armas: AK-47, M4A1, SCAR, AUG, FAMAS, Vector C9, MP5, P90, UMP45, AWP, M24, Barrett, Sentinel DMR, MK14, M870, AA-12, Titan LMG, M249, Glock 18, Desert Eagle, Raven C4, Spectre 9, Longbow, Breach 12 y Pulse P9. En individual se eligen antes de desplegar; en multijugador se adquieren durante la compra de ronda.",
         "Cada arma tiene valores propios de daño, cadencia, dispersión, retroceso, cargador, reserva y recarga. Las escopetas simulan seis perdigones. Hay cinco niveles de dificultad; selecciona uno desde Operaciones antes de jugar."
       ]
     },
@@ -279,7 +320,7 @@
       "heading": "19. Clases, suministros y escenarios",
       "paragraphs": [
         "Guardias, exploradores, blindados y élites aparecen progresivamente. Los exploradores son más rápidos, los blindados más resistentes y las élites aparecen desde la quinta oleada. Cada tres bajas puede aparecer un suministro durante 30 segundos: botiquín de hasta 30 puntos de salud o munición de reserva. Acércate para recogerlo. Los botiquines son verdes y la munición amarilla en el radar.",
-        "Bastión y Subzero se conservan. Se añaden diez distribuciones nuevas, para un total de diecisiete. La conectividad de sus celdas transitables se ha comprobado localmente."
+        "Bastión y Subzero se conservan. Los 22 escenarios disponen de relieve, y la conectividad de sus celdas transitables se ha comprobado localmente."
       ]
     },
     {
@@ -293,7 +334,8 @@
       "paragraphs": [
         "Al comenzar una partida online cada jugador recibe 800 dólares virtuales. Durante la fase de compra de 15 segundos puedes utilizar la tienda por categorías. El anfitrión procesa las solicitudes y no permite compras fuera de la fase o sin saldo suficiente. Las compras no cuestan dinero real.",
         "Una victoria paga 3.250; una derrota consecutiva paga 1.400, 1.900, 2.400 o 2.900 según la racha. Un empate paga 1.800. Cada baja añade 300. El saldo se limita a 16.000. Si sobrevives conservas las armas; al morir pierdes el equipamiento comprado y conservas el saldo restante.",
-        "Los dólares de ronda no son los créditos persistentes del perfil. Cambiar de arma no repone la munición. El chaleco cuesta 650 y el blindaje completo 1.000. La economía no constituye un sistema antitrampas ni un servidor centralizado."
+        "Los dólares de ronda no son los créditos persistentes del perfil. Cambiar de arma no repone la munición. El chaleco cuesta 650 y el blindaje completo 1.000. La economía no constituye un sistema antitrampas ni un servidor centralizado.",
+        "La tienda sugiere un arma principal asequible si no tienes ninguna equipada. Puedes guardar tu equipamiento favorito y solicitar la compra de cada pieza con un botón. El anfitrión sigue validando el precio, el saldo y la fase de compra. No se adquiere automáticamente un equipamiento completo."
       ],
       "controls": [
         [
@@ -315,13 +357,14 @@
       "paragraphs": [
         "Fusiles: AK-47 2.700; M4A1 2.900; SCAR 3.100; AUG 3.300; FAMAS 2.050. Subfusiles: Vector C9 1.250; MP5 1.500; P90 2.350; UMP45 1.200.",
         "Francotiradores: AWP 4.750; M24 3.300; Barrett 5.200. Precisión: Sentinel DMR 2.600; MK14 2.900. Escopetas: M870 1.200; AA-12 2.600.",
-        "Ametralladoras: Titan LMG 3.100; M249 4.500. Pistolas: Glock 18 200; Desert Eagle 700. Las cifras son precios exclusivamente internos del juego."
+        "Ametralladoras: Titan LMG 3.100; M249 4.500. Pistolas: Glock 18 200; Desert Eagle 700. Las cifras son precios exclusivamente internos del juego.",
+        "Novedades V17: Raven C4 2.500; Spectre 9 1.750; Longbow 3.900; Breach 12 1.900; Pulse P9 450. Precios en dólares virtuales de partida."
       ]
     },
     {
-      "heading": "23. Diagnóstico de V16 y límites",
+      "heading": "23. Diagnóstico de V17 y límites",
       "paragraphs": [
-        "Si no puedes comprar, comprueba el tiempo de preparación, el saldo y la conexión al anfitrión. Si no tienes arma principal, utiliza la secundaria. Si WebGL no se inicia, selecciona Canvas. Para multijugador, todos los participantes necesitan V16.",
+        "Si no puedes comprar, comprueba el tiempo de preparación, el saldo y la conexión al anfitrión. Si no tienes arma principal, utiliza la secundaria. Si WebGL no se inicia, selecciona Canvas. Para multijugador, todos los participantes necesitan V17.",
         "Se han realizado pruebas locales con anfitrión simulado. No se garantiza aún la conectividad entre redes físicas, la compatibilidad con todos los mandos o el rendimiento de WebGL en tu equipo."
       ]
     },
@@ -354,14 +397,82 @@
       "paragraphs": [
         "En MERCADO GLOBAL consulta los anuncios, busca por nombre o colección, navega por páginas y confirma una compra si tienes saldo suficiente. Los vendedores deciden sus precios. No puedes comprar tu propio anuncio; si otra persona lo compra primero o cambia el precio, la operación se rechaza.",
         "El servidor realiza la transferencia del objeto y los créditos en una única transacción. No hay comisión de mercado. El apartado HISTORIAL muestra las últimas 30 operaciones de saldo, incluidos premios diarios, aperturas, compras y ventas.",
-        "Si se interrumpe la conexión durante una operación, usa REINTENTAR OPERACIÓN PENDIENTE antes de repetirla. Si no se puede cargar la cuenta, comprueba Internet, reintenta la conexión o vuelve a iniciar sesión. No compartas credenciales ni datos de tu cuenta."
+        "Si se interrumpe la conexión durante una operación, usa REINTENTAR OPERACIÓN PENDIENTE antes de repetirla. Si no se puede cargar la cuenta, comprueba Internet, reintenta la conexión o vuelve a iniciar sesión. No compartas credenciales ni datos de tu cuenta.",
+        "Utiliza los filtros de rareza, límite de precio, ordenación y favoritos sobre los anuncios cargados en la página actual. BUSCAR consulta el mercado global por nombre o colección. La estrella guarda un acabado favorito en el navegador; no se sincroniza como parte del inventario online."
       ]
     },
     {
       "heading": "28. Compatibilidad y alcance de Exchange",
       "paragraphs": [
         "El mercado utiliza una base de datos central; no depende del anfitrión de una partida PeerJS. Las pruebas SQL con identidades simuladas comprobaron la transferencia, el rechazo de duplicados, la retirada de cajas y el límite de premios diarios. Las pruebas de interfaz en Chromium utilizaron respuestas simuladas. El acceso real desde una cuenta de jugador en el navegador sigue pendiente de comprobación de extremo a extremo.",
-        "Las funciones anteriores de V15 se mantienen. El mercado no convierte los créditos locales en créditos online, no sincroniza la totalidad del progreso del juego y no garantiza que haya compradores. No se ha medido una mejora de FPS ni se han verificado nuevas partidas P2P físicas."
+        "La V17 conserva los sistemas de Exchange V16. Las pruebas de interfaz en Chromium se han repetido con respuestas simuladas. El mercado no convierte los créditos locales en créditos online ni garantiza compradores. Subastas, órdenes de compra y sincronización de favoritos todavía no se ofrecen."
+      ]
+    },
+    {
+      "heading": "29. Workshop: editor local de mapas",
+      "paragraphs": [
+        "En el menú principal pulsa WORKSHOP. Introduce el nombre del mapa y elige PARED o SUELO. Pulsa o arrastra sobre el plano para editar celdas interiores. El perímetro y el punto verde de aparición deben conservarse. La validación exige entre 12 y 36 filas, 12 y 40 columnas, al menos 40 celdas libres y conexión de todas las zonas.",
+        "VALIDAR Y GUARDAR conserva un plano en el navegador. EXPORTAR coloca el JSON en el cuadro de texto para copiarlo y compartirlo; IMPORTAR valida y guarda el JSON pegado. PROBAR CON BOTS carga el plano en el campo de tiro real, con relieve, sin añadirlo al catálogo oficial de multijugador. Regresa al menú principal para recuperar el mapa oficial seleccionado. No hay publicación comunitaria centralizada."
+      ],
+      "controls": [
+        [
+          "PARED / SUELO",
+          "Seleccionar herramienta de edición."
+        ],
+        [
+          "Clic o arrastre",
+          "Pintar las celdas."
+        ],
+        [
+          "PROBAR CON BOTS",
+          "Iniciar una partida de entrenamiento local."
+        ],
+        [
+          "EXPORTAR / IMPORTAR",
+          "Compartir el plano como texto JSON."
+        ]
+      ]
+    },
+    {
+      "heading": "30. Coach y mapa de calor",
+      "paragraphs": [
+        "Completa o abandona una operación individual y abre COACH. El último informe presenta bajas, duración, precisión, recargas, daño recibido, desplazamientos y puntos de disparo. Verde representa recorrido; amarillo, disparos con impacto; rojo, disparos sin impacto. Las recomendaciones se calculan mediante reglas sobre estadísticas observadas, no mediante una IA generativa.",
+        "EXPORTAR INFORME JSON permite guardar el informe en un archivo. Los informes son locales, no una clasificación central."
+      ]
+    },
+    {
+      "heading": "31. Campaña Frecuencia Cero",
+      "paragraphs": [
+        "Desde CAMPAÑA, comienza El silencio de Bastión, una misión de extracción. Tras superarla se desbloquea Señal perdida, con tres zonas de control en Subzero; finalmente La última frecuencia exige sobrevivir 180 segundos en Observatory. Cada capítulo incluye un breve texto narrativo y equipamiento preseleccionado.",
+        "Al superar un capítulo, SIGUIENTE CAPÍTULO inicia el siguiente. El progreso se guarda localmente y los capítulos desbloqueados se pueden repetir. Es una primera campaña de operaciones enlazadas, no una historia con cinemáticas, decisiones ramificadas ni compañeros IA."
+      ]
+    },
+    {
+      "heading": "32. Director dinámico y escenarios interactivos",
+      "paragraphs": [
+        "Marca Director dinámico en Operaciones para activar acontecimientos durante partidas individuales, excepto campo de tiro y desafíos. El director también se activa en campaña. Cada 30 segundos de juego pueden producirse una avería eléctrica temporal de 12 segundos, un suministro o un refuerzo, si las condiciones lo permiten.",
+        "En individual, los marcadores verde azulado y dorado indican un interruptor de iluminación y, cuando existe una ruta alternativa válida, una compuerta. Acércate y pulsa E o USAR en móvil. El interruptor reduce o restablece la iluminación; una compuerta cambia la colisión del paso y no puede cerrarse si está ocupado. No todos los mapas disponen de compuerta. El multijugador mantiene la geometría común sin estas modificaciones locales."
+      ]
+    },
+    {
+      "heading": "33. Desafíos personalizados",
+      "paragraphs": [
+        "Abre DESAFÍOS y elige mapa oficial, arma, dificultad, objetivo de 1 a 100 bajas y tiempo entre 30 y 600 segundos. JUGAR DESAFÍO inicia oleadas con esas condiciones. Alcanzar las bajas antes de agotar el tiempo finaliza con éxito; agotar el tiempo finaliza sin éxito. No hay premio adicional de desafío ni ranking global.",
+        "EXPORTAR CONFIGURACIÓN genera el JSON y permite compartirlo; IMPORTAR Y JUGAR valida la configuración pegada antes de iniciar."
+      ]
+    },
+    {
+      "heading": "34. Laboratorio de rendimiento",
+      "paragraphs": [
+        "Abre RENDIMIENTO desde el menú principal o Configuración. El panel muestra el motor activo, la resolución, FPS medios, tiempo de fotograma p95 y una estimación del percentil inferior basada en los últimos 360 fotogramas disponibles. Inicia una medición de 10 segundos en una partida o pulsa F8 durante el juego; después consulta el resultado en el laboratorio.",
+        "Los resultados dependen del mapa, hardware, resolución, carga del sistema y navegador. No garantizan 200 FPS ni comparaciones con versiones anteriores. El renderizador WebGL podría estar acelerado por hardware o por software."
+      ]
+    },
+    {
+      "heading": "35. Marcas tácticas y grabación",
+      "paragraphs": [
+        "Pulsa Q o MARCAR para colocar una señal temporal en una posición delante del jugador. La marca aparece en el radar y, si es visible, en el escenario; caduca a los siete segundos. En multijugador solo se comparte con el equipo y se limita la frecuencia. No requiere micrófono.",
+        "Pulsa F9 para ocultar parte de los indicadores y el minimapa y volver a pulsar para restaurarlos. No incluye todavía grabador de vídeo, cámara libre ni exportación de clips."
       ]
     }
   ]
