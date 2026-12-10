@@ -543,5 +543,71 @@
         "caption": "Registro de posiciones de una operación de prueba; no representa estadísticas reales de un usuario."
       }
     ]
+  },
+  {
+    "version": "V20",
+    "date": "2026-12-10",
+    "published": true,
+    "title": "GRIDLOCK XX abre su comunidad online y mejora las herramientas de control",
+    "summary": "Community & Control añade mapas y desafíos comunitarios, clanes, registro mensual, un visor espacial, un aliado de campaña y personalización móvil, manteniendo los 22 mapas y 25 armas oficiales.",
+    "cover": "assets/gridlock-v20-cover.webp",
+    "coverAlt": "Portada editorial sobre una captura auténtica del visor de tres plantas.",
+    "sections": [
+      {
+        "heading": "Una comunidad con contenido jugable",
+        "paragraphs": [
+          "La nueva comunidad utiliza el servidor de IVANGUYS para publicar mapas validados, compartir desafíos y registrar votos únicos. Los jugadores pueden abrir esos contenidos en el motor local y retirar sus propias publicaciones. Los clanes permiten gestionar grupos abiertos de hasta veinte miembros y transferir el liderazgo al salir el responsable.",
+          "El registro mensual de asistencia se guarda en el servidor, con una marca diaria por cuenta. No es una temporada competitiva con resultados verificados ni una clasificación global."
+        ]
+      },
+      {
+        "heading": "Herramientas gráficas y personalización",
+        "paragraphs": [
+          "El visor espacial representa los planos de los escenarios en geometría giratoria y permite visualizar juntas tres plantas de Skyscraper. No equivale al renderizado simultáneo durante el combate. La inspección de skins utiliza una geometría de exhibición y la base personal permite configurar materiales, trofeo y vitrina en una sala orbital guardada localmente.",
+          "El HUD móvil admite ajustes de tamaño, transparencia, margen y distribución zurda. La cámara orbital de repetición reconstruye posiciones registradas de operaciones individuales, sin inventar acciones no registradas."
+        ]
+      },
+      {
+        "heading": "Campaña y coordinación",
+        "paragraphs": [
+          "El operador ECHO acompaña al jugador en campaña, sigue rutas por las celdas y ataca enemigos visibles. Sus bajas no se cuentan como personales. La pizarra táctica puede transmitir trazados a compañeros en la fase de preparación multijugador, con comprobación de pertenencia al equipo y limitación de frecuencia."
+        ]
+      },
+      {
+        "heading": "Comprobaciones y alcance",
+        "paragraphs": [
+          "Las pruebas SQL con dos identidades simuladas y transacciones revertidas verificaron publicación, rechazo de mapas inválidos, propiedad, votos, clanes, transferencia de liderazgo y registro diario. En Chromium se comprobaron las nuevas vistas, la personalización, la interfaz de comunidad con respuestas simuladas, supervivencia, aparición del aliado y reproducción orbital; la sintaxis de JavaScript pasó la comprobación.",
+          "Siguen sin verificarse el inicio de sesión desde cuentas reales, la transmisión entre dispositivos físicos, WebGL en una GPU real y la compatibilidad con mandos. El motor de combate no se ha reconstruido por completo y no se ha implantado el servidor de combate autoritativo. No se declaran completos todos los objetivos históricos."
+        ]
+      },
+      {
+        "heading": "Descarga oficial",
+        "paragraphs": [
+          "GitHub Releases ha publicado el HTML completo de 493.848 bytes. La versión numerada y el enlace permanente se comprobaron mediante SHA-256. Descarga: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v20-preview.webp",
+        "alt": "Vista tridimensional de las plantas de Skyscraper.",
+        "caption": "Visor espacial de las tres plantas, ejecutado localmente en Chromium."
+      },
+      {
+        "src": "assets/gridlock-v20-base.webp",
+        "alt": "Sala personal de exposición.",
+        "caption": "Personalización de la base orbital durante pruebas locales."
+      },
+      {
+        "src": "assets/gridlock-v20-replay.webp",
+        "alt": "Cámara orbital de repetición.",
+        "caption": "Reconstrucción de posiciones registradas en una operación de prueba."
+      },
+      {
+        "src": "assets/gridlock-v20-hud.webp",
+        "alt": "Panel de configuración de controles móviles.",
+        "caption": "Ajustes de tamaño, transparencia y distribución zurda."
+      }
+    ]
   }
 ]
