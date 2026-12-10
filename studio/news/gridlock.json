@@ -480,5 +480,68 @@
         "caption": "Informe generado por una operación de prueba; no son estadísticas de un jugador real."
       }
     ]
+  },
+  {
+    "version": "V19",
+    "date": "2026-12-10",
+    "published": true,
+    "title": "GRIDLOCK XIX reconstruye el combate vertical y amplía el mercado con Exchange Pro",
+    "summary": "Reconstruction conserva los 22 mapas y 25 armas e incorpora una operación de tres plantas, coberturas bajas, mamparas destructibles, accesorios, repetición táctica y transacciones avanzadas de skins.",
+    "cover": "assets/gridlock-v19-cover.webp",
+    "coverAlt": "Portada editorial de Reconstruction sobre una captura real de la operación vertical.",
+    "sections": [
+      {
+        "heading": "Combate vertical y entornos",
+        "paragraphs": [
+          "Skyscraper incorpora una operación individual de tres plantas con distribuciones independientes, enemigos y mamparas que conservan su estado mientras el jugador cambia de nivel. Un generador activa el ascensor y el terminal superior desbloquea el regreso a la salida cuando las plantas se han asegurado.",
+          "Las escaleras y el ascensor funcionan mediante transiciones entre planos. No se renderizan simultáneamente las tres plantas. Las coberturas bajas cuentan con alturas integradas en el nuevo trazado de rayos, en el minimapa, la visibilidad y las trayectorias de disparo. Se ha revisado también la construcción de geometría WebGL, todavía sin prueba física de GPU."
+        ]
+      },
+      {
+        "heading": "Armas y revisión de partidas",
+        "paragraphs": [
+          "El taller permite ajustar accesorios para operaciones individuales, con efectos sobre estadísticas y posibilidad de probar el arma en el campo de tiro. El equipamiento competitivo permanece separado para no modificar sus reglas.",
+          "Una nueva repetición táctica registra posiciones del jugador y enemigos a 5 Hz durante los últimos seis minutos de operación. Permite navegar, reproducir a varias velocidades y exportar el registro. Director incorpora el audio sintetizado a los vídeos del lienzo cuando el navegador lo admite; no graba micrófono ni chat de voz."
+        ]
+      },
+      {
+        "heading": "Exchange Pro: una economía transaccional",
+        "paragraphs": [
+          "La ampliación del mercado incorpora subastas, pujas con saldo reservado, órdenes de compra y ofertas de intercambio. Las operaciones se ejecutan en el servidor con verificación de propiedad y créditos, bloqueo de objetos reservados y protección frente a solicitudes repetidas.",
+          "Las subastas vencidas se liquidan al entrar o actuar en Exchange Pro. El historial de precios utiliza únicamente ventas registradas, y la valoración del inventario muestra los objetos con datos disponibles. Los avisos recogen las operaciones al actualizar. Todo utiliza créditos virtuales, sin dinero real."
+        ]
+      },
+      {
+        "heading": "Comprobaciones y alcance",
+        "paragraphs": [
+          "Las pruebas locales en Chromium comprobaron el recuento de mapas y armas, conectividad de las plantas, rotura de mamparas mediante disparos, transiciones, finalización con estados de combate simulados, taller, repetición y grabación con pistas de audio y vídeo. La interfaz del mercado fue probada con respuestas simuladas.",
+          "Las operaciones del mercado se verificaron en Supabase mediante tres identidades de prueba y una transacción revertida: pujas, devoluciones, liquidación, órdenes, intercambios, idempotencia e historial. Aún falta una prueba de inicio de sesión con cuentas reales. No se ha certificado el rendimiento WebGL en una GPU física ni el multijugador entre dispositivos.",
+          "No se han completado todos los objetivos históricos: servidor de combate autoritativo, motor gráfico de nivel AAA, plantas simultáneas y otros sistemas de la hoja de ruta. No se anuncian mejoras porcentuales de FPS sin mediciones comparables."
+        ]
+      },
+      {
+        "heading": "Descarga oficial",
+        "paragraphs": [
+          "GitHub Releases ofrece el HTML completo de 470.730 bytes. La versión numerada y el enlace permanente han sido comprobados mediante SHA-256. Descarga oficial: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v19-vertical.webp",
+        "alt": "Captura de la operación vertical de Skyscraper.",
+        "caption": "Operación vertical en Chromium durante una prueba local de la tercera planta."
+      },
+      {
+        "src": "assets/gridlock-v19-gunsmith.webp",
+        "alt": "Interfaz del taller de equipamiento.",
+        "caption": "Taller de equipamiento durante una prueba del cargador ampliado."
+      },
+      {
+        "src": "assets/gridlock-v19-replay.webp",
+        "alt": "Repetición táctica de una operación.",
+        "caption": "Registro de posiciones de una operación de prueba; no representa estadísticas reales de un usuario."
+      }
+    ]
   }
 ]
