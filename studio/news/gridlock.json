@@ -683,5 +683,66 @@
         "caption": "Atlas: plano de colisiones, sectores y objetivos del juego."
       }
     ]
+  },
+  {
+    "version": "V22",
+    "date": "2026-12-10",
+    "published": true,
+    "title": "GRIDLOCK XXII rediseña sus fachadas y materiales con Architectural Overhaul",
+    "summary": "Cuatro escenarios reciben un tratamiento arquitectónico más detallado con alturas de fachada variables, ventanas decorativas, materiales y cielo renovados. El catálogo conserva 22 mapas y 25 armas.",
+    "cover": "assets/gridlock-v22-cover.webp",
+    "coverAlt": "Portada editorial realizada a partir de una captura auténtica de Duna en Canvas.",
+    "sections": [
+      {
+        "heading": "De las paredes uniformes a las fachadas",
+        "paragraphs": [
+          "Architectural Overhaul conserva los cuatro planos ampliados en V21 y modifica su representación. Duna y Terracota incorporan mampostería, ventanas arqueadas y pavimentos cálidos. Metropolis y Arsenal utilizan tratamientos urbanos e industriales diferenciados. Las alturas de fachada varían, pero los pisos superiores no son transitables.",
+          "El diseño incluye materiales de madera y metal para coberturas, cornisas y marcos, cielo con degradado y sombreado ambiental simulado. Las colisiones y los recorridos de los planos permanecen sin cambios. No se trata de un motor de iluminación física ni de una recreación exacta de Counter-Strike 2."
+        ]
+      },
+      {
+        "heading": "Dos rutas de renderizado",
+        "paragraphs": [
+          "La ruta WebGL recibe shaders revisados, materiales diferenciados y detalles de malla adicionales. En Canvas también se han cambiado las siluetas y el aspecto de las fachadas y superficies. Las ventanas son ornamentales. Los personajes y las armas conservan los modelos existentes.",
+          "Se han localizado herramientas capaces de exportar mapas de Source 2, pero no se ha verificado una licencia para redistribuir los mapas originales de Valve. Ninguno se ha incluido en esta versión. Los materiales y geometría añadidos son procedurales y propios de GRIDLOCK."
+        ]
+      },
+      {
+        "heading": "Control de calidad",
+        "paragraphs": [
+          "La validación local comprobó la conectividad de los 22 mapas, el recuento de 25 armas, el inicio de operaciones en los cuatro escenarios y un disparo que redujo la salud del enemigo de 80 a 51 mientras consumía una bala. No se observaron errores JavaScript durante esas pruebas.",
+          "La construcción de mallas GPU produjo entre 5.512 y 6.624 triángulos por escenario remodelado, comprobados con una API simulada. Los shaders compilaron y enlazaron en EGL/GLES software. Chromium no pudo crear un contexto WebGL, de modo que las capturas corresponden al modo Canvas. No se ha certificado el renderizado en una GPU física ni una mejora de FPS."
+        ]
+      },
+      {
+        "heading": "Disponibilidad",
+        "paragraphs": [
+          "El HTML íntegro de 519.000 bytes se ha publicado en GitHub Releases. El enlace numerado y el permanente ofrecen el mismo SHA-256. Descarga oficial: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html.",
+          "Quedan pendientes la importación autorizada de modelos complejos, la reconstrucción completa de los demás escenarios, el motor tridimensional integral y otros objetivos del proyecto."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v22-duna.webp",
+        "alt": "Captura de Duna en V22 con fachadas de piedra y ventanas arqueadas.",
+        "caption": "Duna, renderizado Canvas en una prueba local."
+      },
+      {
+        "src": "assets/gridlock-v22-terracota.webp",
+        "alt": "Captura de Terracota en V22.",
+        "caption": "Terracota, captura auténtica del escenario ejecutado."
+      },
+      {
+        "src": "assets/gridlock-v22-metropolis.webp",
+        "alt": "Captura de Metropolis en V22.",
+        "caption": "Metropolis, entorno urbano en el renderizador alternativo Canvas."
+      },
+      {
+        "src": "assets/gridlock-v22-arsenal.webp",
+        "alt": "Captura de Arsenal en V22.",
+        "caption": "Arsenal, entorno industrial en el renderizador Canvas."
+      }
+    ]
   }
 ]
