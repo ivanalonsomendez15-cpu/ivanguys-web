@@ -1,0 +1,27 @@
+name: GRIDLOCK V26 - preparar release ZIP
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'gridlock/changelog/gridlock-v26.md'
+      - '.github/workflows/gridlock-v26-borrador.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar borrador sin alterar descargas existentes
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view gridlock-v26 >/dev/null 2>&1; then
+            echo "Release ya existente; no modificar."
+          else
+            gh release create gridlock-v26 --draft --target "$GITHUB_SHA" --title "GRIDLOCK V26.0 - Dust II Combat" --notes-file gridlock/changelog/gridlock-v26.md --latest=false
+          fi

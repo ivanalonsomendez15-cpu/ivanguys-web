@@ -629,6 +629,14 @@
         "El paquete local contiene 47 bloques de datos y un archivo de colisiones aproximadas. El importador interpreta los bloques como texto, sin ejecutarlos; verifica sus longitudes y, si Web Crypto está disponible, los hashes SHA-256. Si faltan los archivos de colisión, solo se permite el vuelo libre. Si faltan texturas, se usan colores de material aproximados.",
         "Pulsa JUGAR / EXPLORAR DUST II. WASD mueve, el ratón orienta la cámara, Shift acelera y espacio permite saltar cuando hay colisiones. V alterna el vuelo libre cuando hay una posición válida de inicio a pie. El visor necesita WebGL 2 y suficiente memoria. No hay combate ni multijugador en la geometría importada. La prueba local comprobó selección, detección de BIN ausente y reconocimiento del paquete; no verificó el renderizado completo. Los modos normales de GRIDLOCK mantienen el protocolo V22."
       ]
+    },
+    {
+      "heading": "59. V26: Dust II Combat (edición ZIP local)",
+      "paragraphs": [
+        "Descomprime el ZIP completo y abre GRIDLOCK.html. Selecciona DUST II ORIGINAL en MAPA o DUST II JUGAR en el menú principal. Elige modo, arma y dificultad. La edición incluye cinco modos individuales y exploración libre.",
+        "WASD y ratón; clic dispara, clic derecho apunta, R recarga, espacio salta y Esc pausa. Hay controles táctiles. El multijugador online no usa todavía Dust II. El paquete incluye materiales aproximados y optimizados.",
+        "Esta sección documenta la edición local V26; el enlace HTML permanente continúa siendo el de la versión pública anterior hasta que exista una publicación verificada del nuevo paquete."
+      ]
     }
   ]
 }

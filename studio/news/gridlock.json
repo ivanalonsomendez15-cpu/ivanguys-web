@@ -797,5 +797,56 @@
         "caption": "Reconocimiento de la carpeta local. No es una captura del mapa renderizado."
       }
     ]
+  },
+  {
+    "version": "V26",
+    "date": "2026-12-10",
+    "published": true,
+    "title": "GRIDLOCK XXVI — Dust II pasa de la exploración al combate individual",
+    "summary": "Presentación de la edición local V26, con geometría original, materiales texturizados y cinco modos individuales. El ZIP está verificado localmente; su descarga pública queda pendiente de adjuntar el archivo y confirmar los derechos de distribución.",
+    "cover": "assets/gridlock-v23-cover.webp",
+    "coverAlt": "Imagen de archivo de la edición V23 de importación local; no representa una captura de combate V26.",
+    "sections": [
+      {
+        "heading": "Un nuevo paso para Dust II",
+        "paragraphs": [
+          "Tras la edición V25 de materiales, GRIDLOCK V26 convierte el modelo importado de Dust II en un escenario de combate individual. El paquete conserva el mapa texturizado y el juego base. El nuevo modo no sustituye al motor original Source 2 ni implica que la experiencia sea idéntica a Counter-Strike 2."
+        ]
+      },
+      {
+        "heading": "Modos y controles",
+        "paragraphs": [
+          "La edición ofrece oleadas, control de zonas A/B, resistencia de 180 segundos, extracción y campo de tiro, además de exploración libre. Permite seleccionar arma y dificultad. El archivo de navegación registra 14.140 puntos.",
+          "Abre GRIDLOCK.html con Chrome o Edge, elige DUST II ORIGINAL en el selector de mapas o DUST II JUGAR en el menú, y selecciona modo, arma y dificultad. WASD y ratón para moverse y mirar, clic para disparar, clic derecho para apuntar, R para recargar, espacio para saltar y Esc para pausar. También hay controles táctiles."
+        ]
+      },
+      {
+        "heading": "Geometría y materiales",
+        "paragraphs": [
+          "El informe incluido registra 236 texturas de color, 162 mapas de normales, 209 mapas ORM y 686 asociaciones de materiales ORM. Faltan 11 texturas de color y cuatro mapas de normales. La edición optimizada reduce resolución de algunas imágenes y aproxima los materiales multicapa y las colisiones; no reproduce íntegramente el renderizado de Source 2."
+        ]
+      },
+      {
+        "heading": "Integridad, pruebas y límites",
+        "paragraphs": [
+          "El ZIP contiene GRIDLOCK.html, LEEME.txt e INFORME_TEXTURAS.json. La comprobación CRC de todos los archivos del paquete se ha superado. El HTML pesa 259.759.042 bytes. El paquete pesa 197.058.945 bytes.",
+          "No se ha comprobado el renderizado completo en GPU física durante esta publicación. Dust II no está integrado todavía en el multijugador online. No se afirma que exista paridad con CS2."
+        ]
+      },
+      {
+        "heading": "Descarga y estado real",
+        "paragraphs": [
+          "La edición está preparada para su publicación en GitHub Releases. El centro de descargas únicamente activa el botón V26 cuando detecta un Release público con el ZIP exacto y su SHA-256 verificado. La descarga HTML anterior permanece disponible de forma independiente.",
+          "Los recursos originales pertenecen a terceros; la distribución pública requiere comprobar la autorización correspondiente. SHA-256 del ZIP: a401f656e093627adb066917986a3b807f7405079f34833eb01af7352cf753f2."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v23-import.webp",
+        "alt": "Captura de archivo del importador de modelos de V23",
+        "caption": "Archivo histórico: interfaz de importación V23. No es una captura del combate V26."
+      }
+    ]
   }
 ]
