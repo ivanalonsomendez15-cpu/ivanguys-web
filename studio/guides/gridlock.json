@@ -1,5 +1,5 @@
 {
-  "version": "V22.0",
+  "version": "V23.0",
   "sections": [
     {
       "heading": "1. Primeros pasos",
@@ -620,6 +620,14 @@
       "paragraphs": [
         "Arsenal, Terracota, Metropolis y Duna conservan las distribuciones tácticas ampliadas de V21 y reciben fachadas de alturas variables, ventanas, arcos, cornisas, superficies de piedra, pavimento, madera y metal. Las ventanas son decorativas y las fachadas superiores no constituyen plantas transitables. La geometría de colisión horizontal se conserva. No se incluyen modelos ni texturas de Valve ni réplicas exactas de sus mapas.",
         "El modo WebGL automático intenta utilizar los nuevos shaders y las mallas con detalles adicionales. Canvas CPU utiliza un trazado revisado con siluetas y materiales arquitectónicos similares, sin todos los detalles geométricos GPU. La iluminación incluye sombreado ambiental simulado; no son sombras físicas dinámicas. Si WebGL no está disponible, utiliza Canvas. Las pruebas en Chromium se realizaron con Canvas; los shaders se compilaron y enlazaron en EGL/GLES software y la geometría se verificó con una API simulada. No se ha certificado el funcionamiento gráfico en una GPU física."
+      ]
+    },
+    {
+      "heading": "58. Dust II: importación de modelos locales",
+      "paragraphs": [
+        "En el menú principal de GRIDLOCK, abre DUST II · MAPA ORIGINAL. Selecciona la carpeta descomprimida del paquete local que contiene datos, o selecciona los archivos .gltf y .bin originales, además de las texturas PNG disponibles. La versión pública no incluye el mapa de Valve ni el paquete ZIP. Los archivos seleccionados se leen en el navegador; el importador no los envía al servidor.",
+        "El paquete local contiene 47 bloques de datos y un archivo de colisiones aproximadas. El importador interpreta los bloques como texto, sin ejecutarlos; verifica sus longitudes y, si Web Crypto está disponible, los hashes SHA-256. Si faltan los archivos de colisión, solo se permite el vuelo libre. Si faltan texturas, se usan colores de material aproximados.",
+        "Pulsa JUGAR / EXPLORAR DUST II. WASD mueve, el ratón orienta la cámara, Shift acelera y espacio permite saltar cuando hay colisiones. V alterna el vuelo libre cuando hay una posición válida de inicio a pie. El visor necesita WebGL 2 y suficiente memoria. No hay combate ni multijugador en la geometría importada. La prueba local comprobó selección, detección de BIN ausente y reconocimiento del paquete; no verificó el renderizado completo. Los modos normales de GRIDLOCK mantienen el protocolo V22."
       ]
     }
   ]
