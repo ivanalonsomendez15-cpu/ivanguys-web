@@ -750,7 +750,7 @@
     "date": "2026-12-10",
     "published": true,
     "title": "GRIDLOCK XXIII: edición Dust II integrada y explorador de mapas originales",
-    "summary": "La V23 pública incorpora un explorador de modelos originales. La edición ZIP de Dust II ya está preparada y comprobada localmente, pero su descarga pública todavía no está habilitada.",
+    "summary": "La V23 incorpora un explorador de modelos originales y presenta la edición ZIP de Dust II. El centro de descargas indica automáticamente si el paquete está adjunto al Release oficial.",
     "cover": "assets/gridlock-v23-cover.webp",
     "coverAlt": "Portada editorial basada en una captura real de la interfaz de importación.",
     "sections": [
@@ -771,7 +771,7 @@
         "heading": "Verificación y disponibilidad",
         "paragraphs": [
           "Se comprobó la sintaxis JavaScript y se probó en Chromium la apertura del menú, el rechazo de un BIN ausente, el reconocimiento de los archivos originales y de la carpeta de 47 bloques, y el cierre del visor. Las pruebas utilizaron almacenamiento simulado y recursos externos desactivados. No se verificó el renderizado completo del mapa ni una GPU física.",
-          "El HTML completo se publicó mediante GitHub Releases. La descarga numerada y el enlace permanente han sido comprobados mediante SHA-256. El ZIP de recursos locales no se publica: debe obtenerse por separado de una copia autorizada.",
+          "El HTML completo se publicó mediante GitHub Releases. La descarga numerada y el enlace permanente han sido comprobados mediante SHA-256. El ZIP de recursos locales se ofrece por separado si figura como archivo publicado en el centro de descargas.",
           "Descarga oficial: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html."
         ]
       },
@@ -780,7 +780,7 @@
         "paragraphs": [
           "Se ha preparado una edición independiente llamada GRIDLOCK_DUST2_INTEGRADO.zip, de 136.408.118 bytes (aproximadamente 130 MiB). Incluye GRIDLOCK.html, los bloques de geometría exportada y colisiones aproximadas, instrucciones y un manifiesto de integridad. La comprobación CRC de todos los archivos del ZIP ha sido satisfactoria.",
           "Para utilizar esta edición, descomprime el paquete y abre GRIDLOCK.html. Selecciona DUST II · MAPA ORIGINAL y JUGAR / EXPLORAR DUST II. Las texturas externas originales no estaban incluidas en la exportación recibida. Este modo es de exploración, no de combate ni multijugador.",
-          "Estado de distribución: ZIP preparado localmente; todavía no está adjunto al Release público. El HTML V23 sigue disponible en el enlace permanente. El paquete contiene recursos de terceros cuya autorización de redistribución debe comprobarse antes de publicarlo.",
+          "Consulta el centro de descargas: el botón del ZIP se activa al detectar el archivo GRIDLOCK_DUST2_INTEGRADO.zip adjunto al Release V23. Hasta entonces se indica que está pendiente. El HTML V23 sigue disponible por separado. El paquete contiene recursos de terceros; antes de su distribución pública deben comprobarse los permisos correspondientes.",
           "SHA-256 del ZIP: c40179ada3a544e6e5710662fbdd07c9408ae8d7eaa3c4d43db2160698e87fc9. Release oficial de V23: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/tag/gridlock-v23."
         ]
       }
