@@ -416,5 +416,69 @@
         "caption": "Tienda: arsenal ampliado y compra favorita. Prueba simulada de la lógica de anfitrión."
       }
     ]
+  },
+  {
+    "version": "V18",
+    "date": "2026-12-10",
+    "published": true,
+    "title": "GRIDLOCK XVIII consolida sus herramientas de juego, análisis y creación con No Compromise",
+    "summary": "La nueva versión conserva los 22 mapas y 25 armas de Infinite Warfare y amplía la ambientación individual, el editor de mapas, las herramientas de análisis, la grabación de vídeo y la economía por rondas.",
+    "cover": "assets/gridlock-v18-cover.webp",
+    "coverAlt": "Portada editorial sobre una captura real de la pizarra táctica de V18.",
+    "sections": [
+      {
+        "heading": "La calidad por encima de las cifras",
+        "paragraphs": [
+          "No Compromise continúa el trabajo de Infinite Warfare sin multiplicar el catálogo oficial. Los 22 escenarios y 25 armas se mantienen. La ampliación se concentra en herramientas de creación, diagnóstico y seguimiento de partidas.",
+          "En las operaciones individuales aparecen efectos de lluvia, nieve y niebla en zonas exteriores compatibles. Las opciones de día, atardecer y noche modifican visualmente la ambientación, con un ciclo de cuatro minutos de tiempo activo. Estos efectos no constituyen iluminación física ni sombras en tiempo real."
+        ]
+      },
+      {
+        "heading": "Un Workshop con memoria",
+        "paragraphs": [
+          "El editor dispone de biblioteca local para veinte mapas validados y hasta cuarenta trazos de deshacer y rehacer. Los planos se pueden recuperar y eliminar, y conservan la opción de compartir mediante JSON.",
+          "La pizarra táctica independiente admite hasta cien puntos dibujados sobre el mapa actual. Exporta los recorridos como anotaciones locales; no transmite automáticamente las marcas a otros jugadores ni valida las líneas como rutas transitables."
+        ]
+      },
+      {
+        "heading": "Del informe aislado a la evolución del jugador",
+        "paragraphs": [
+          "El centro de análisis conserva hasta doce operaciones individuales y permite consultar la precisión, daño recibido, distancia y bajas. Una cronología muestra los últimos doscientos eventos registrados de disparos y daño. Las comparaciones no necesariamente utilizan el mismo mapa o dificultad.",
+          "Coach propone ejercicios de precisión o consistencia mediante reglas basadas en el historial observado. El laboratorio mantiene quince benchmarks, con resolución, motor, mapa y mediciones reales. No se anuncian incrementos de FPS sin pruebas comparativas."
+        ]
+      },
+      {
+        "heading": "Director y economía de ronda",
+        "paragraphs": [
+          "El nuevo Director graba el lienzo del juego mediante MediaRecorder cuando el navegador lo admite. F10 inicia y detiene clips locales de hasta noventa segundos o alrededor de cuarenta megabytes. Se puede descargar el último vídeo, sin audio ni HUD HTML, en el formato admitido.",
+          "La tienda incorpora una recompra del equipamiento guardado, procesada secuencialmente por el anfitrión. Abrir o cerrar la tienda conserva la solicitud pendiente dentro de la fase de preparación. La economía Exchange centralizada anterior permanece sin cambios de servidor."
+        ]
+      },
+      {
+        "heading": "Pruebas, límites y disponibilidad",
+        "paragraphs": [
+          "En Chromium con almacenamiento simulado y sin acceso externo se comprobó la carga, los recuentos de mapas y armas, la biblioteca, los ajustes de ambientación, la pizarra, el inicio de una operación, la generación de un informe y una captura de vídeo de 114.445 bytes. No se observaron errores JavaScript en las pruebas ejecutadas. El contexto WebGL no estaba disponible y se utilizó Canvas.",
+          "Todavía quedan objetivos de la hoja de ruta sin completar: plantas superpuestas, servidores autoritativos, mercado de subastas y órdenes, modelos AAA, física avanzada y verificación real de las conexiones entre dispositivos. No se han completado todos los cambios propuestos para V18.",
+          "GitHub Releases ha publicado el HTML completo de 432.467 bytes. La versión numerada y el enlace permanente ofrecen el mismo SHA-256 verificado. Descarga: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v18-environment.webp",
+        "alt": "Captura del panel de ambientación V18.",
+        "caption": "Selección de meteorología e iluminación en la versión ejecutada durante pruebas locales."
+      },
+      {
+        "src": "assets/gridlock-v18-board.webp",
+        "alt": "Captura de la pizarra táctica V18.",
+        "caption": "Pizarra sobre el plano del mapa actual, capturada en Chromium."
+      },
+      {
+        "src": "assets/gridlock-v18-history.webp",
+        "alt": "Captura del centro de análisis V18.",
+        "caption": "Informe generado por una operación de prueba; no son estadísticas de un jugador real."
+      }
+    ]
   }
 ]
