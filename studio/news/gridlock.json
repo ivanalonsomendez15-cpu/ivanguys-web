@@ -609,5 +609,79 @@
         "caption": "Ajustes de tamaño, transparencia y distribución zurda."
       }
     ]
+  },
+  {
+    "version": "V21",
+    "date": "2026-12-10",
+    "published": true,
+    "title": "GRIDLOCK XXI amplía cuatro escenarios con Tactical Frontiers",
+    "summary": "Arsenal, Terracota, Metropolis y Duna se rediseñan con rutas diferenciadas, patios, edificios y zonas de control. El atlas táctico y las mejoras de radar, combate y sincronización acompañan una ampliación centrada en los mapas, no en la cantidad de contenido.",
+    "cover": "assets/gridlock-v21-cover.webp",
+    "coverAlt": "Portada editorial de Tactical Frontiers sobre una captura de Metropolis ejecutada en Chromium.",
+    "sections": [
+      {
+        "heading": "Cuatro diseños originales, una prioridad: los escenarios",
+        "paragraphs": [
+          "Tactical Frontiers reconstruye cuatro de los veintidós escenarios oficiales. Los principios de diseño de Nuke, Inferno, Mirage y Dust II de Counter-Strike 2 sirven de referencia para distinguir recorridos, zonas abiertas y cubiertas, puntos de interés y conexiones alternativas. No se han importado geometrías, texturas ni archivos de Valve; los planos son originales de GRIDLOCK.",
+          "Arsenal adopta un complejo industrial de 54×40 celdas, con 1.183 celdas transitables. Terracota desarrolla un barrio mediterráneo de 52×42 y 1.101 celdas libres. Metropolis se transforma en un distrito de 58×44 y 1.392 celdas libres. Duna amplía sus patios, galería y avenida hasta 56×40 y 1.160 celdas libres. Los otros dieciocho mapas conservan sus distribuciones."
+        ]
+      },
+      {
+        "heading": "Rutas, relieve y lectura táctica",
+        "paragraphs": [
+          "Cada plano reconstruido dispone de sectores con nombres propios, zonas abiertas y cubiertas, obstáculos de altura diferenciada, rampas de relieve y tres objetivos de control colocados de forma deliberada. Las posiciones de inicio de equipos se determinan cerca de bases específicas. El atlas táctico permite consultar el plano real y entrar en el campo de tiro; el radar indica el sector ocupado y los objetivos.",
+          "La navegación de enemigos prioriza puntos de aparición situados a distancias navegables de cinco a veinte celdas, si existen suficientes candidatos. El objetivo es que los escenarios más amplios no conviertan las oleadas en recorridos vacíos."
+        ]
+      },
+      {
+        "heading": "Combate, gráficos y red",
+        "paragraphs": [
+          "El render Canvas introduce tratamientos de materiales diferenciados y una mayor distancia de niebla. Se añaden detalles a los modelos de varias categorías de armas y efectos de impacto visual contra superficies en individual. El radar almacena una imagen estática del terreno para reducir cálculos repetidos, mientras los actores y objetivos permanecen dinámicos.",
+          "La nueva versión aísla sus salas de las anteriores y numera los estados de posición, descartando estados antiguos o duplicados en una ronda. Sigue siendo un sistema P2P, sin servidor autoritativo. Se conservan las veinticinco armas y las funciones de tienda de ronda, mercado, subastas, comunidad, campaña, Workshop y personalización."
+        ]
+      },
+      {
+        "heading": "Verificación y límites",
+        "paragraphs": [
+          "En Chromium con almacenamiento simulado y sin conexiones externas se comprobó la conectividad de todos los mapas, las doce zonas de control y ocho bases, el inicio del modo control en los cuatro escenarios, un disparo contra un bot (80 a 54 HP y 30 a 29 balas), desplazamiento de 48 unidades y rechazo de un paquete de posición desordenado simulado. El atlas no presentó desbordamiento horizontal en un viewport de 390 píxeles. La sintaxis de JavaScript pasó la comprobación de Node.",
+          "Las capturas son de la versión ejecutada con Canvas. El contexto WebGL no estaba disponible; no se ha probado una GPU física ni el multijugador entre dispositivos reales. No se publican cifras de mejora de FPS. Tampoco se han revalidado los servicios previos de extremo a extremo.",
+          "Quedan sin completar los dieciocho rediseños restantes, el render simultáneo de plantas durante combate, el motor 3D integral, los servidores autoritativos, el antitrampas avanzado y otros sistemas de la hoja de ruta. Tactical Frontiers no constituye el cierre definitivo de todos los requisitos."
+        ]
+      },
+      {
+        "heading": "Descarga oficial",
+        "paragraphs": [
+          "La V21 se ha publicado el 10 de diciembre de 2026 como un HTML íntegro de 508.603 bytes. El archivo de la versión numerada y el permanente tienen el mismo SHA-256, 1092b6e1c398c1ebe7273b30b20de78dc203859ffdb90f3f54d52385ec5f8085.",
+          "Enlace oficial: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v21-arsenal.webp",
+        "alt": "Captura de Arsenal reconstruido, acceso industrial.",
+        "caption": "Arsenal: sector de acceso, coberturas y nave industrial en una partida local de prueba."
+      },
+      {
+        "src": "assets/gridlock-v21-terracota.webp",
+        "alt": "Captura de la plaza sur de Terracota.",
+        "caption": "Terracota: arquitectura de tonos cálidos y espacios abiertos."
+      },
+      {
+        "src": "assets/gridlock-v21-metropolis.webp",
+        "alt": "Captura de Metropolis bajo lluvia.",
+        "caption": "Metropolis: avenida de acceso, coberturas y lluvia en Canvas."
+      },
+      {
+        "src": "assets/gridlock-v21-duna.webp",
+        "alt": "Captura de Duna reconstruido.",
+        "caption": "Duna: ciudad desértica durante una operación de prueba."
+      },
+      {
+        "src": "assets/gridlock-v21-atlas.webp",
+        "alt": "Atlas táctico con el plano de Metropolis.",
+        "caption": "Atlas: plano de colisiones, sectores y objetivos del juego."
+      }
+    ]
   }
 ]
