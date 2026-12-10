@@ -1,0 +1,7 @@
+# GRIDLOCK V20.0 — COMMUNITY & CONTROL
+
+- 22 mapas y 25 armas conservados. Comunidad online: publicar mapas validados, desafíos, votos únicos, retirar publicaciones propias, clanes abiertos de hasta 20 miembros con transferencia de liderazgo y registro mensual de asistencia. No hay clasificación global de combate ni temporadas competitivas verificadas.
+- Visor espacial de geometría de mapas, incluyendo tres plantas de Skyscraper en vista orbital. No cambia el motor de combate a un render simultáneo de plantas. Inspección 3D de acabados sobre un modelo de exposición y sala personal local personalizable.
+- ECHO sigue al jugador y ataca enemigos visibles en campaña; sus bajas no cuentan como bajas del jugador. Pizarra táctica compartida entre compañeros durante la preparación, HUD móvil configurable y cámara orbital de repetición de posiciones registradas.
+- Pruebas SQL revertidas: publicación, rechazo de mapa inválido, votos sin duplicación, propiedad, unión a clan, transferencia de liderazgo, registro mensual. Pruebas Chromium: carga, visor, sala, HUD, inspección, comunidad con respuestas simuladas, supervivencia, aparición de ECHO y cámara orbital. Sintaxis Node correcta. No se verificó P2P físico ni login real. No se han completado todos los objetivos históricos, especialmente servidor autoritativo y reconstrucción integral del motor.
+- SHA-256: 43dffd10cde52c23642621015df31a6039d041a99ef9eb9216ee0838eed60786.
