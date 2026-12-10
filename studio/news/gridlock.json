@@ -744,5 +744,49 @@
         "caption": "Arsenal, entorno industrial en el renderizador Canvas."
       }
     ]
+  },
+  {
+    "version": "V23",
+    "date": "2026-12-10",
+    "published": true,
+    "title": "GRIDLOCK XXIII abre la importación local de modelos 3D con Dust II",
+    "summary": "El juego incorpora un explorador de geometría glTF/BIN y de paquetes locales, conservando el juego base V22. Los recursos de Valve no forman parte de la descarga pública.",
+    "cover": "assets/gridlock-v23-cover.webp",
+    "coverAlt": "Portada editorial basada en una captura real de la interfaz de importación.",
+    "sections": [
+      {
+        "heading": "Un modelo original, sin alterar el juego base",
+        "paragraphs": [
+          "La nueva opción DUST II · MAPA ORIGINAL permite seleccionar la exportación local o la carpeta del paquete descomprimido. El visor utiliza las mallas del modelo seleccionado y no reemplaza los escenarios de las partidas normales. La versión pública distribuye el código del importador, no la geometría, las texturas ni los datos de colisión originales o derivados de Valve."
+        ]
+      },
+      {
+        "heading": "Carga y controles",
+        "paragraphs": [
+          "El paquete local se reconoce por sus 47 bloques de datos. Se interpretan como texto sin ejecutarlos y se verifican longitud y SHA-256 cuando Web Crypto está disponible. Con el archivo local de colisiones se habilita el movimiento a pie aproximado; con solo glTF/BIN se utiliza vuelo libre. Las imágenes de materiales que falten se sustituyen por colores aproximados.",
+          "El visor requiere WebGL 2. No integra todavía el combate o el multijugador en los modelos importados. Los modos normales conservan el protocolo de V22."
+        ]
+      },
+      {
+        "heading": "Verificación y disponibilidad",
+        "paragraphs": [
+          "Se comprobó la sintaxis JavaScript y se probó en Chromium la apertura del menú, el rechazo de un BIN ausente, el reconocimiento de los archivos originales y de la carpeta de 47 bloques, y el cierre del visor. Las pruebas utilizaron almacenamiento simulado y recursos externos desactivados. No se verificó el renderizado completo del mapa ni una GPU física.",
+          "El HTML completo se publicó mediante GitHub Releases. La descarga numerada y el enlace permanente han sido comprobados mediante SHA-256. El ZIP de recursos locales no se publica: debe obtenerse por separado de una copia autorizada.",
+          "Descarga oficial: https://github.com/ivanalonsomendez15-cpu/ivanguys-web/releases/download/gridlock-latest/GRIDLOCK.html."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/gridlock-v23-import.webp",
+        "alt": "Captura de la validación de los archivos originales en el importador.",
+        "caption": "Prueba real de selección glTF/BIN en Chromium: 3.599 mallas y 636 imágenes externas ausentes."
+      },
+      {
+        "src": "assets/gridlock-v23-package.webp",
+        "alt": "Captura de la detección del paquete local de 47 bloques.",
+        "caption": "Reconocimiento de la carpeta local. No es una captura del mapa renderizado."
+      }
+    ]
   }
 ]
