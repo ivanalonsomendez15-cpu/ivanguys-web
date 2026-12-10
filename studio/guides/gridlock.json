@@ -1,5 +1,5 @@
 {
-  "version": "V20.0",
+  "version": "V21.0",
   "sections": [
     {
       "heading": "1. Primeros pasos",
@@ -224,14 +224,15 @@
       "heading": "6. Escenarios",
       "paragraphs": [
         "Selecciona MAPA para elegir entre 22 escenarios: Original, Arsenal, Laberinto, Duna, Terracota, Bastión, Subzero, Metropolis, Blacksite, Dockyard, Dust Sector, Terminal, Quarantine, Frostline, Overgrowth, Underground, Skyscraper, Citadel, Observatory, Foundry, Harbor y The Vault. Cada plano dispone de tres cotas enlazadas mediante rampas; las elevaciones se distinguen en el minimapa. Diez planos anteriores se han reconstruido con habitaciones, accesos, patios y corredores. Algunos sectores quedan abiertos al cielo. No existen todavía plantas superpuestas.",
-        "Los fragmentos dorados de determinados espacios pueden recogerse jugando contra bots con sesión iniciada. Cada fragmento identificado se recompensa una sola vez."
+        "Los fragmentos dorados de determinados espacios pueden recogerse jugando contra bots con sesión iniciada. Cada fragmento identificado se recompensa una sola vez.",
+        "En V21 se han reconstruido de forma individual cuatro planos: Arsenal (54×40), Terracota (52×42), Metropolis (58×44) y Duna (56×40). Tienen sectores diferenciados, áreas abiertas y cubiertas, coberturas bajas y zonas de control. Los otros 18 planos mantienen su distribución anterior."
       ]
     },
     {
       "heading": "7. Multijugador por sala",
       "paragraphs": [
         "Desde MULTIJUGADOR, crea una sala o únete utilizando el código de cinco caracteres de otra persona. El anfitrión debe compartirlo con los demás jugadores; la sala muestra equipos rojo y azul y permite invitar a amigos. Vota el mapa antes de comenzar y espera a que el anfitrión inicie la partida.",
-        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V20; las salas de V19 y anteriores no son compatibles. Pulsa Q para marcar temporalmente una posición a tus compañeros.",
+        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V21; las salas de V20 y anteriores no son compatibles. Pulsa Q para marcar temporalmente una posición a tus compañeros.",
         "El juego utiliza conexiones entre pares, no servidores dedicados. No se garantiza conectividad en todas las redes."
       ]
     },
@@ -296,9 +297,9 @@
       "heading": "16. Solución de errores y preguntas frecuentes",
       "paragraphs": [
         "Si el archivo no abre, vuelve a descargar GRIDLOCK.html y prueba con un navegador moderno. Si no puedes girar con el ratón, haz clic dentro del juego y comprueba que no hay un menú abierto. Si no aparecen controles táctiles, activa Móvil en Configuración.",
-        "Si el multijugador no conecta, verifica que ambos usuarios tienen V20, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
+        "Si el multijugador no conecta, verifica que ambos usuarios tienen V21, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
         "Si el mando no funciona, confirma su conexión y compatibilidad con el navegador; utiliza los controles alternativos si no se detecta. Si pierdes el progreso al abrir otro archivo, importa tu copia previa. Si el navegador no permite utilizar el micrófono, revisa los permisos y las restricciones del contexto local.",
-        "¿Es V17 un motor WebGL completo? No. Existe una ruta opcional de renderizado de escenarios mediante WebGL y un motor Canvas con cálculo de rampas. El acceso a WebGL no se habilitó en el Chromium de pruebas. ¿Está garantizado el multijugador? No: la conexión entre dispositivos reales queda pendiente. Exchange sí dispone de inventario y saldo centralizados; el progreso de combate y las partidas aún no dependen de servidores autoritativos."
+        "¿Es V21 un motor WebGL completo? No. Existe una ruta opcional de renderizado de escenarios mediante WebGL y un motor Canvas con cálculo de rampas. El acceso a WebGL no se habilitó en el Chromium de pruebas. ¿Está garantizado el multijugador? No: la conexión entre dispositivos reales queda pendiente. Exchange sí dispone de inventario y saldo centralizados; el progreso de combate y las partidas aún no dependen de servidores autoritativos."
       ]
     },
     {
@@ -592,6 +593,26 @@
       "paragraphs": [
         "Se ha verificado el cliente en Chromium y el servidor de comunidad mediante identidades simuladas y transacciones revertidas. No se observó error JavaScript durante las pruebas ejecutadas. El inicio de sesión desde cuentas reales, la pizarra entre dispositivos, la GPU física y la compatibilidad con mandos no se han certificado.",
         "La reconstrucción integral del motor de combate, servidor autoritativo, antitrampas y varias funcionalidades de la hoja de ruta siguen sin completarse."
+      ]
+    },
+    {
+      "heading": "54. Atlas táctico",
+      "paragraphs": [
+        "Pulsa ATLAS TÁCTICO en el menú principal o ATLAS dentro de Operations Lab. Selecciona un mapa en el desplegable para ver su plano de colisiones. Los cuatro mapas reconstruidos muestran sectores con nombre, zonas exteriores (azul grisáceo), zonas cubiertas (gris), coberturas bajas (ocre), bases roja y azul y tres puntos de control numerados. Pulsa ENTRENAR EN ESTE MAPA para iniciar campo de tiro individual; durante una partida online debes salir antes. El radar en juego muestra el sector actual y los puntos fijos en los cuatro mapas."
+      ]
+    },
+    {
+      "heading": "55. Nuevos recorridos y combate",
+      "paragraphs": [
+        "Arsenal: acceso oeste, patio de carga, taller, nave, sala de control, depósito, servicio sur y acceso este. Terracota: plazas, calle del Olivo, arco, casas, mercado, bodega, jardines y soportales. Metropolis: plaza norte, estación, avenida, archivo, mercado, galería y oficinas. Duna: patio alto, avenida larga, calle central, galería, patio bajo y almacén. Son escenarios originales inspirados en principios de diseño táctico de CS2, no réplicas.",
+        "El modo control utiliza tres puntos diseñados para cada uno. Los enemigos de oleadas aparecen preferentemente a una distancia de navegación entre cinco y veinte celdas, si hay suficientes lugares disponibles. La elevación es un relieve continuo con rampas; no hay pisos superpuestos durante combate. Los efectos de impacto contra paredes son visuales y se muestran en individual."
+      ]
+    },
+    {
+      "heading": "56. Red, rendimiento y alcance de V21",
+      "paragraphs": [
+        "La V21 numera los estados de posición enviados a otros jugadores y descarta paquetes duplicados o antiguos en una misma ronda. La red sigue siendo P2P y no constituye una solución antitrampas ni un servidor autoritativo. Usa la misma V21 en todos los dispositivos. El radar conserva una imagen estática del terreno y vuelve a calcularla cuando cambia el plano, mientras los actores y objetivos se actualizan por separado.",
+        "La validación local comprobó conectividad de los 22 planos, puntos de inicio, 12 objetivos diseñados, ocho bases, inicio del modo control en los cuatro planos, un disparo contra un bot, movimiento y paquetes simulados, además del atlas en un viewport de 390 píxeles. No se verificaron GPU física, partidas entre dispositivos, rendimiento comparativo, ni todos los servicios previos de extremo a extremo. No se han completado todos los objetivos históricos."
       ]
     }
   ]
