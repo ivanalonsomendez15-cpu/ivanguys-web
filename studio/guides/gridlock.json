@@ -1,5 +1,5 @@
 {
-  "version": "V17.0",
+  "version": "V18.0",
   "sections": [
     {
       "heading": "1. Primeros pasos",
@@ -231,7 +231,7 @@
       "heading": "7. Multijugador por sala",
       "paragraphs": [
         "Desde MULTIJUGADOR, crea una sala o únete utilizando el código de cinco caracteres de otra persona. El anfitrión debe compartirlo con los demás jugadores; la sala muestra equipos rojo y azul y permite invitar a amigos. Vota el mapa antes de comenzar y espera a que el anfitrión inicie la partida.",
-        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V17; las salas de V16 y anteriores no son compatibles. Pulsa Q para marcar temporalmente una posición a tus compañeros.",
+        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V18; las salas de V17 y anteriores no son compatibles. Pulsa Q para marcar temporalmente una posición a tus compañeros.",
         "El juego utiliza conexiones entre pares, no servidores dedicados. No se garantiza conectividad en todas las redes."
       ]
     },
@@ -296,7 +296,7 @@
       "heading": "16. Solución de errores y preguntas frecuentes",
       "paragraphs": [
         "Si el archivo no abre, vuelve a descargar GRIDLOCK.html y prueba con un navegador moderno. Si no puedes girar con el ratón, haz clic dentro del juego y comprueba que no hay un menú abierto. Si no aparecen controles táctiles, activa Móvil en Configuración.",
-        "Si el multijugador no conecta, verifica que ambos usuarios tienen V17, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
+        "Si el multijugador no conecta, verifica que ambos usuarios tienen V18, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
         "Si el mando no funciona, confirma su conexión y compatibilidad con el navegador; utiliza los controles alternativos si no se detecta. Si pierdes el progreso al abrir otro archivo, importa tu copia previa. Si el navegador no permite utilizar el micrófono, revisa los permisos y las restricciones del contexto local.",
         "¿Es V17 un motor WebGL completo? No. Existe una ruta opcional de renderizado de escenarios mediante WebGL y un motor Canvas con cálculo de rampas. El acceso a WebGL no se habilitó en el Chromium de pruebas. ¿Está garantizado el multijugador? No: la conexión entre dispositivos reales queda pendiente. Exchange sí dispone de inventario y saldo centralizados; el progreso de combate y las partidas aún no dependen de servidores autoritativos."
       ]
@@ -473,6 +473,45 @@
       "paragraphs": [
         "Pulsa Q o MARCAR para colocar una señal temporal en una posición delante del jugador. La marca aparece en el radar y, si es visible, en el escenario; caduca a los siete segundos. En multijugador solo se comparte con el equipo y se limita la frecuencia. No requiere micrófono.",
         "Pulsa F9 para ocultar parte de los indicadores y el minimapa y volver a pulsar para restaurarlos. No incluye todavía grabador de vídeo, cámara libre ni exportación de clips."
+      ]
+    },
+    {
+      "heading": "36. Ambientación de operaciones",
+      "paragraphs": [
+        "En Configuración → AMBIENTACIÓN elige meteorología automática, despejado, lluvia, nieve o niebla, y día, atardecer, noche o ciclo de cuatro minutos de tiempo activo. Los efectos de precipitación aparecen en zonas exteriores compatibles; la iluminación es un tinte visual, no sombras físicas ni cambios de colisión. Se aplica a operaciones individuales, no al competitivo. Las preferencias se guardan localmente."
+      ]
+    },
+    {
+      "heading": "37. Workshop: biblioteca y edición",
+      "paragraphs": [
+        "En Workshop, DESHACER y REHACER permiten recorrer hasta 40 trazos de edición. GUARDAR EN BIBLIOTECA conserva hasta 20 mapas validados, sustituyendo el plano del mismo nombre. ABRIR recupera una copia editable y ELIMINAR retira la copia guardada. La biblioteca permanece en el navegador; utiliza la exportación JSON para compartir. No hay publicación comunitaria global."
+      ]
+    },
+    {
+      "heading": "38. Centro de análisis y Coach",
+      "paragraphs": [
+        "El centro ANÁLISIS guarda hasta 12 operaciones individuales en el navegador. Elige un informe para ver estadísticas, variación respecto a la operación anterior y hasta los últimos 200 eventos de disparo o daño recibido. La comparación puede incluir distintas dificultades o mapas: no es una prueba controlada. EXPORTAR OPERACIÓN descarga el informe como JSON.",
+        "En Coach, INICIAR EJERCICIO propone un desafío basado en reglas según la precisión registrada. No utiliza un modelo de IA generativa."
+      ]
+    },
+    {
+      "heading": "39. Pizarra táctica",
+      "paragraphs": [
+        "En Configuración → PIZARRA TÁCTICA, pulsa zonas libres del mapa actual para añadir hasta 100 puntos y dibujar un plan. DESHACER PUNTO retira el último, LIMPIAR borra el recorrido y EXPORTAR PLAN genera un JSON. Las líneas son anotaciones; no garantizan una ruta navegable. No se comparten automáticamente con compañeros ni muestran posiciones de enemigos."
+      ]
+    },
+    {
+      "heading": "40. Director: captura de vídeo",
+      "paragraphs": [
+        "Durante una partida, F10 comienza o detiene una grabación local del lienzo a una frecuencia solicitada de 30 FPS. La captura no incluye audio ni elementos HTML del HUD. El límite es 90 segundos o aproximadamente 40 MB. F9 conserva la función previa de ocultar indicadores.",
+        "Desde DIRECTOR descarga el último vídeo terminado en WebM o MP4, según el navegador. El vídeo permanece en memoria hasta cerrar el archivo. Requiere compatibilidad con MediaRecorder y captureStream. No incluye cámara libre ni cámara lenta."
+      ]
+    },
+    {
+      "heading": "41. Recompra y rendimiento",
+      "paragraphs": [
+        "Durante la compra de ronda, GUARDA PARA RECOMPRA (botón GUARDAR PARA RECOMPRA) almacena el equipamiento actual. RECOMPRAR muestra el coste de los objetos faltantes y envía las compras de una en una al anfitrión, siempre que quede tiempo y saldo. La operación se detiene si no se confirma una compra; no garantiza comprar todos los artículos si termina la fase.",
+        "El laboratorio conserva las últimas 15 mediciones completadas con mapa, motor y resolución. Exporta el historial como JSON. Las recomendaciones dependen de los resultados observados, no de cifras prometidas. Para comparar, utiliza el mismo mapa y resolución en condiciones similares."
       ]
     }
   ]
