@@ -1,5 +1,5 @@
 {
-  "version": "V18.0",
+  "version": "V19.0",
   "sections": [
     {
       "heading": "1. Primeros pasos",
@@ -231,7 +231,7 @@
       "heading": "7. Multijugador por sala",
       "paragraphs": [
         "Desde MULTIJUGADOR, crea una sala o únete utilizando el código de cinco caracteres de otra persona. El anfitrión debe compartirlo con los demás jugadores; la sala muestra equipos rojo y azul y permite invitar a amigos. Vota el mapa antes de comenzar y espera a que el anfitrión inicie la partida.",
-        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V18; las salas de V17 y anteriores no son compatibles. Pulsa Q para marcar temporalmente una posición a tus compañeros.",
+        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V19; las salas de V18 y anteriores no son compatibles. Pulsa Q para marcar temporalmente una posición a tus compañeros.",
         "El juego utiliza conexiones entre pares, no servidores dedicados. No se garantiza conectividad en todas las redes."
       ]
     },
@@ -296,7 +296,7 @@
       "heading": "16. Solución de errores y preguntas frecuentes",
       "paragraphs": [
         "Si el archivo no abre, vuelve a descargar GRIDLOCK.html y prueba con un navegador moderno. Si no puedes girar con el ratón, haz clic dentro del juego y comprueba que no hay un menú abierto. Si no aparecen controles táctiles, activa Móvil en Configuración.",
-        "Si el multijugador no conecta, verifica que ambos usuarios tienen V18, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
+        "Si el multijugador no conecta, verifica que ambos usuarios tienen V19, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
         "Si el mando no funciona, confirma su conexión y compatibilidad con el navegador; utiliza los controles alternativos si no se detecta. Si pierdes el progreso al abrir otro archivo, importa tu copia previa. Si el navegador no permite utilizar el micrófono, revisa los permisos y las restricciones del contexto local.",
         "¿Es V17 un motor WebGL completo? No. Existe una ruta opcional de renderizado de escenarios mediante WebGL y un motor Canvas con cálculo de rampas. El acceso a WebGL no se habilitó en el Chromium de pruebas. ¿Está garantizado el multijugador? No: la conexión entre dispositivos reales queda pendiente. Exchange sí dispone de inventario y saldo centralizados; el progreso de combate y las partidas aún no dependen de servidores autoritativos."
       ]
@@ -472,7 +472,7 @@
       "heading": "35. Marcas tácticas y grabación",
       "paragraphs": [
         "Pulsa Q o MARCAR para colocar una señal temporal en una posición delante del jugador. La marca aparece en el radar y, si es visible, en el escenario; caduca a los siete segundos. En multijugador solo se comparte con el equipo y se limita la frecuencia. No requiere micrófono.",
-        "Pulsa F9 para ocultar parte de los indicadores y el minimapa y volver a pulsar para restaurarlos. No incluye todavía grabador de vídeo, cámara libre ni exportación de clips."
+        "Pulsa F9 para ocultar parte de los indicadores y el minimapa y volver a pulsar para restaurarlos. F10 permite grabar y descargar clips mediante Director. No incluye cámara libre."
       ]
     },
     {
@@ -503,8 +503,8 @@
     {
       "heading": "40. Director: captura de vídeo",
       "paragraphs": [
-        "Durante una partida, F10 comienza o detiene una grabación local del lienzo a una frecuencia solicitada de 30 FPS. La captura no incluye audio ni elementos HTML del HUD. El límite es 90 segundos o aproximadamente 40 MB. F9 conserva la función previa de ocultar indicadores.",
-        "Desde DIRECTOR descarga el último vídeo terminado en WebM o MP4, según el navegador. El vídeo permanece en memoria hasta cerrar el archivo. Requiere compatibilidad con MediaRecorder y captureStream. No incluye cámara libre ni cámara lenta."
+        "Durante una partida, F10 comienza o detiene una grabación local del lienzo a una frecuencia solicitada de 30 FPS. La captura incluye audio sintetizado del juego si el navegador lo admite; no incluye micrófono, chat de voz ni elementos HTML del HUD. El límite es 90 segundos o aproximadamente 40 MB. F9 conserva la función previa de ocultar indicadores.",
+        "Desde DIRECTOR descarga el último vídeo terminado en WebM o MP4, según el navegador. El vídeo permanece en memoria hasta cerrar el archivo. Requiere compatibilidad con MediaRecorder y captureStream. No incluye cámara libre; la repetición táctica independiente admite cambio de velocidad."
       ]
     },
     {
@@ -512,6 +512,45 @@
       "paragraphs": [
         "Durante la compra de ronda, GUARDA PARA RECOMPRA (botón GUARDAR PARA RECOMPRA) almacena el equipamiento actual. RECOMPRAR muestra el coste de los objetos faltantes y envía las compras de una en una al anfitrión, siempre que quede tiempo y saldo. La operación se detiene si no se confirma una compra; no garantiza comprar todos los artículos si termina la fase.",
         "El laboratorio conserva las últimas 15 mediciones completadas con mapa, motor y resolución. Exporta el historial como JSON. Las recomendaciones dependen de los resultados observados, no de cifras prometidas. Para comparar, utiliza el mismo mapa y resolución en condiciones similares."
+      ]
+    },
+    {
+      "heading": "42. Operación vertical: Skyscraper",
+      "paragraphs": [
+        "En Operaciones selecciona OPERACIÓN VERTICAL. Asegura los tres niveles de Skyscraper, activa el generador de la planta baja, recupera los datos en el terminal superior y vuelve a la salida. Los planos, enemigos y mamparas de cada planta se conservan durante la operación. Las plantas se cargan por separado y las escaleras y ascensores emplean transiciones; no hay render simultáneo de plantas ni disparos entre niveles.",
+        "E/USAR activa el punto cercano o asciende mediante la escalera; X baja por la escalera. El ascensor necesita energía y permite desplazarse entre los extremos. Consulta los marcadores del nivel. Las mamparas señalizadas se destruyen con disparos y abren pasos reales."
+      ]
+    },
+    {
+      "heading": "43. Coberturas y altura de disparo",
+      "paragraphs": [
+        "Las coberturas bajas tienen altura diferenciada en los escenarios compatibles. Permiten ver y disparar por encima de ellas si la trayectoria supera su altura, pero mantienen colisión horizontal. El minimapa distingue estas coberturas. El trazado Canvas y la malla WebGL se han revisado; las pruebas se realizaron en Canvas y no certifican el funcionamiento en GPU real."
+      ]
+    },
+    {
+      "heading": "44. Taller de equipamiento",
+      "paragraphs": [
+        "En TALLER selecciona un arma y sus accesorios compatibles. Se muestran las estadísticas modificadas y se guardan las preferencias localmente. PROBAR EN CAMPO DE TIRO inicia una prueba real del arma. Los accesorios afectan operaciones individuales, no al competitivo ni al mercado de skins."
+      ]
+    },
+    {
+      "heading": "45. Repetición táctica",
+      "paragraphs": [
+        "Tras completar o abandonar una operación abre REPETICIÓN. Se conservan en memoria hasta seis minutos de posiciones del jugador y enemigos, registradas a 5 Hz. Reproduce, pausa, navega por la cronología y elige una velocidad de 0,25× a 4×. Exporta los datos como JSON. No es una grabación cinematográfica ni una repetición multijugador."
+      ]
+    },
+    {
+      "heading": "46. Exchange Pro: subastas y órdenes",
+      "paragraphs": [
+        "Tras autenticarte en Exchange, pulsa EXCHANGE PRO. Publica una subasta desde un objeto sin anunciar, indica el precio inicial y elige 1, 6, 24 o 72 horas. Las pujas reservan créditos; al ser superadas se devuelven. No puedes pujar por tu propia subasta ni cancelar una subasta con pujas. La liquidación de las vencidas se procesa al consultar o actuar en Exchange Pro, no mediante un temporizador independiente. Si el inventario del ganador está lleno, se devuelve la puja y el objeto al vendedor.",
+        "Una orden de compra reserva su importe y solicita un acabado determinado. Otro jugador puede completarla con un objeto disponible que coincida. Cancelar devuelve los créditos reservados. Las operaciones usan créditos virtuales sin dinero real."
+      ]
+    },
+    {
+      "heading": "47. Intercambios, precios y avisos",
+      "paragraphs": [
+        "Publica el objeto que ofreces y selecciona el acabado que deseas. El otro jugador entrega un objeto disponible coincidente y el servidor transfiere ambos. Los objetos reservados no pueden anunciarse simultáneamente en el mercado original. El servidor comprueba identidad, propiedad, estado, saldo y capacidad; las solicitudes repetidas conservan un identificador para evitar duplicados.",
+        "PRECIOS muestra ventas registradas de los últimos 90 días. La valoración del inventario suma medias de ventas de 30 días para objetos con datos, no garantiza ingresos. AVISOS muestra liquidaciones, ventas y transferencias al actualizar. La prueba SQL se realizó en transacciones revertidas con identidades simuladas y el cliente con respuestas simuladas; falta una prueba de inicio de sesión real."
       ]
     }
   ]
