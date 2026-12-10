@@ -1,5 +1,5 @@
 {
-  "version": "V19.0",
+  "version": "V20.0",
   "sections": [
     {
       "heading": "1. Primeros pasos",
@@ -231,7 +231,7 @@
       "heading": "7. Multijugador por sala",
       "paragraphs": [
         "Desde MULTIJUGADOR, crea una sala o únete utilizando el código de cinco caracteres de otra persona. El anfitrión debe compartirlo con los demás jugadores; la sala muestra equipos rojo y azul y permite invitar a amigos. Vota el mapa antes de comenzar y espera a que el anfitrión inicie la partida.",
-        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V19; las salas de V18 y anteriores no son compatibles. Pulsa Q para marcar temporalmente una posición a tus compañeros.",
+        "La partida enfrenta a dos equipos por rondas y el objetivo es ganar 13. Cada ronda comienza con 15 segundos de preparación y compra, seguidos de hasta 120 segundos de combate. Al eliminar a todo el equipo rival se resuelve la ronda; si se acaba el tiempo se aplica la resolución por supervivientes y salud. TAB muestra el marcador. Todos los jugadores deben utilizar la misma V20; las salas de V19 y anteriores no son compatibles. Pulsa Q para marcar temporalmente una posición a tus compañeros.",
         "El juego utiliza conexiones entre pares, no servidores dedicados. No se garantiza conectividad en todas las redes."
       ]
     },
@@ -296,7 +296,7 @@
       "heading": "16. Solución de errores y preguntas frecuentes",
       "paragraphs": [
         "Si el archivo no abre, vuelve a descargar GRIDLOCK.html y prueba con un navegador moderno. Si no puedes girar con el ratón, haz clic dentro del juego y comprueba que no hay un menú abierto. Si no aparecen controles táctiles, activa Móvil en Configuración.",
-        "Si el multijugador no conecta, verifica que ambos usuarios tienen V19, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
+        "Si el multijugador no conecta, verifica que ambos usuarios tienen V20, Internet activo y el código correcto de la sala. Reinicia la sala si un usuario se desconecta; algunas redes restringen la comunicación entre pares. Si nadie aparece en la búsqueda, puede que no haya suficientes jugadores conectados. Si los FPS son bajos, reduce la resolución y utiliza el modo automático.",
         "Si el mando no funciona, confirma su conexión y compatibilidad con el navegador; utiliza los controles alternativos si no se detecta. Si pierdes el progreso al abrir otro archivo, importa tu copia previa. Si el navegador no permite utilizar el micrófono, revisa los permisos y las restricciones del contexto local.",
         "¿Es V17 un motor WebGL completo? No. Existe una ruta opcional de renderizado de escenarios mediante WebGL y un motor Canvas con cálculo de rampas. El acceso a WebGL no se habilitó en el Chromium de pruebas. ¿Está garantizado el multijugador? No: la conexión entre dispositivos reales queda pendiente. Exchange sí dispone de inventario y saldo centralizados; el progreso de combate y las partidas aún no dependen de servidores autoritativos."
       ]
@@ -412,7 +412,7 @@
       "heading": "29. Workshop: editor local de mapas",
       "paragraphs": [
         "En el menú principal pulsa WORKSHOP. Introduce el nombre del mapa y elige PARED o SUELO. Pulsa o arrastra sobre el plano para editar celdas interiores. El perímetro y el punto verde de aparición deben conservarse. La validación exige entre 12 y 36 filas, 12 y 40 columnas, al menos 40 celdas libres y conexión de todas las zonas.",
-        "VALIDAR Y GUARDAR conserva un plano en el navegador. EXPORTAR coloca el JSON en el cuadro de texto para copiarlo y compartirlo; IMPORTAR valida y guarda el JSON pegado. PROBAR CON BOTS carga el plano en el campo de tiro real, con relieve, sin añadirlo al catálogo oficial de multijugador. Regresa al menú principal para recuperar el mapa oficial seleccionado. No hay publicación comunitaria centralizada."
+        "VALIDAR Y GUARDAR conserva un plano en el navegador. EXPORTAR coloca el JSON en el cuadro de texto para copiarlo y compartirlo; IMPORTAR valida y guarda el JSON pegado. PROBAR CON BOTS carga el plano en el campo de tiro real, con relieve, sin añadirlo al catálogo oficial de multijugador. Regresa al menú principal para recuperar el mapa oficial seleccionado. La comunidad online permite publicar mapas validados y jugar los de otros usuarios."
       ],
       "controls": [
         [
@@ -444,7 +444,7 @@
       "heading": "31. Campaña Frecuencia Cero",
       "paragraphs": [
         "Desde CAMPAÑA, comienza El silencio de Bastión, una misión de extracción. Tras superarla se desbloquea Señal perdida, con tres zonas de control en Subzero; finalmente La última frecuencia exige sobrevivir 180 segundos en Observatory. Cada capítulo incluye un breve texto narrativo y equipamiento preseleccionado.",
-        "Al superar un capítulo, SIGUIENTE CAPÍTULO inicia el siguiente. El progreso se guarda localmente y los capítulos desbloqueados se pueden repetir. Es una primera campaña de operaciones enlazadas, no una historia con cinemáticas, decisiones ramificadas ni compañeros IA."
+        "Al superar un capítulo, SIGUIENTE CAPÍTULO inicia el siguiente. El progreso se guarda localmente y los capítulos desbloqueados se pueden repetir. Es una primera campaña de operaciones enlazadas, con el apoyo del operador ECHO, sin cinemáticas ni decisiones ramificadas."
       ]
     },
     {
@@ -484,7 +484,7 @@
     {
       "heading": "37. Workshop: biblioteca y edición",
       "paragraphs": [
-        "En Workshop, DESHACER y REHACER permiten recorrer hasta 40 trazos de edición. GUARDAR EN BIBLIOTECA conserva hasta 20 mapas validados, sustituyendo el plano del mismo nombre. ABRIR recupera una copia editable y ELIMINAR retira la copia guardada. La biblioteca permanece en el navegador; utiliza la exportación JSON para compartir. No hay publicación comunitaria global."
+        "En Workshop, DESHACER y REHACER permiten recorrer hasta 40 trazos de edición. GUARDAR EN BIBLIOTECA conserva hasta 20 mapas validados, sustituyendo el plano del mismo nombre. ABRIR recupera una copia editable y ELIMINAR retira la copia guardada. La biblioteca permanece en el navegador; utiliza la exportación JSON para compartir. Para publicar en la comunidad global, inicia sesión y abre COMUNIDAD."
       ]
     },
     {
@@ -497,7 +497,7 @@
     {
       "heading": "39. Pizarra táctica",
       "paragraphs": [
-        "En Configuración → PIZARRA TÁCTICA, pulsa zonas libres del mapa actual para añadir hasta 100 puntos y dibujar un plan. DESHACER PUNTO retira el último, LIMPIAR borra el recorrido y EXPORTAR PLAN genera un JSON. Las líneas son anotaciones; no garantizan una ruta navegable. No se comparten automáticamente con compañeros ni muestran posiciones de enemigos."
+        "Dibuja hasta 100 puntos sobre celdas libres del mapa actual. DESHACER, LIMPIAR y EXPORTAR gestionan el plan. ENVIAR A EQUIPO comparte el trazado con compañeros durante la preparación multijugador; ACTUALIZAR PLANES muestra los recibidos. Las líneas son anotaciones, no una garantía de rutas transitables. La sincronización física P2P sigue pendiente de prueba."
       ]
     },
     {
@@ -551,6 +551,47 @@
       "paragraphs": [
         "Publica el objeto que ofreces y selecciona el acabado que deseas. El otro jugador entrega un objeto disponible coincidente y el servidor transfiere ambos. Los objetos reservados no pueden anunciarse simultáneamente en el mercado original. El servidor comprueba identidad, propiedad, estado, saldo y capacidad; las solicitudes repetidas conservan un identificador para evitar duplicados.",
         "PRECIOS muestra ventas registradas de los últimos 90 días. La valoración del inventario suma medias de ventas de 30 días para objetos con datos, no garantiza ingresos. AVISOS muestra liquidaciones, ventas y transferencias al actualizar. La prueba SQL se realizó en transacciones revertidas con identidades simuladas y el cliente con respuestas simuladas; falta una prueba de inicio de sesión real."
+      ]
+    },
+    {
+      "heading": "48. Comunidad online y publicaciones",
+      "paragraphs": [
+        "Inicia sesión con IVANGUYS en Exchange y después entra en COMUNIDAD → MAPAS / DESAFÍOS. PUBLICAR MAPA DEL WORKSHOP utiliza el borrador validado. Para publicar un desafío, introduce su título y el JSON exportado desde DESAFÍOS. El servidor valida estructura, conectividad del mapa y límites de las condiciones. Puedes mantener hasta 20 publicaciones por cuenta, valorar una publicación con un voto por cuenta, retirar tus propios contenidos y cargar un mapa o desafío directamente en el motor local.",
+        "Los mapas comunitarios no amplían el catálogo de 22 mapas oficiales. No hay clasificaciones globales de resultados de combate verificadas. No publiques información privada en títulos ni contenidos."
+      ]
+    },
+    {
+      "heading": "49. Clanes y actividad mensual",
+      "paragraphs": [
+        "En COMUNIDAD → CLANES puedes crear un clan abierto o unirte usando un alias de 3 a 16 caracteres. El máximo es 20 miembros y cada cuenta pertenece a un único clan. Si el líder sale, el integrante más antiguo recibe el liderazgo; si no quedan integrantes se elimina el clan vacío. No hay aún torneos de clanes ni rangos internos adicionales.",
+        "En TEMPORADA registra una vez al día tu asistencia. Los días se conservan en el servidor y se contabilizan por mes en hora de Madrid. No equivale a una temporada competitiva con ELO centralizado ni un pase con recompensas económicas."
+      ]
+    },
+    {
+      "heading": "50. Visor espacial, skins y base",
+      "paragraphs": [
+        "VISOR 3D permite girar arrastrando y hacer zoom con la rueda. Selecciona un mapa oficial, el borrador de Workshop o la vista de tres plantas de Skyscraper. Las plantas se muestran juntas en este visor de geometría, no simultáneamente durante el combate. En Exchange, INSPECCIONAR 3D abre un modelo de exhibición de la skin.",
+        "BASE PERSONAL permite elegir materiales, trofeo decorativo, vitrina y arma de exhibición; se conserva localmente. Es una sala orbital de exposición, no una base transitable o visitable online."
+      ]
+    },
+    {
+      "heading": "51. ECHO y cámara orbital",
+      "paragraphs": [
+        "En la campaña Frecuencia Cero, ECHO sigue al jugador utilizando el plano navegable y ataca amenazas visibles. Sus bajas no se suman a las estadísticas personales. No recibe órdenes complejas ni participa en multijugador. Las pruebas verificaron su aparición durante campaña, no una partida completa.",
+        "En REPETICIÓN → CÁMARA ORBITAL 3D puedes reconstruir las posiciones registradas de la última operación, navegar por tiempo, girar y ampliar, reproducir a varias velocidades y pausar. No reproduce disparos o animaciones que no fueron registrados."
+      ]
+    },
+    {
+      "heading": "52. HUD móvil personalizable",
+      "paragraphs": [
+        "En HUD MÓVIL ajusta el tamaño de joystick y botones, transparencia, margen inferior y laterales; activa la distribución zurda para invertir los lados. RESTABLECER recupera los valores iniciales. Se guardan en este navegador. La disposición física en diferentes móviles todavía debe probarse."
+      ]
+    },
+    {
+      "heading": "53. Validación y límites de V20",
+      "paragraphs": [
+        "Se ha verificado el cliente en Chromium y el servidor de comunidad mediante identidades simuladas y transacciones revertidas. No se observó error JavaScript durante las pruebas ejecutadas. El inicio de sesión desde cuentas reales, la pizarra entre dispositivos, la GPU física y la compatibilidad con mandos no se han certificado.",
+        "La reconstrucción integral del motor de combate, servidor autoritativo, antitrampas y varias funcionalidades de la hoja de ruta siguen sin completarse."
       ]
     }
   ]
