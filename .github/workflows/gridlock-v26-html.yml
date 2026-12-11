@@ -1,0 +1,75 @@
+name: GRIDLOCK - extraer HTML de V26 ZIP
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gridlock-publicacion
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.release.tag_name == 'gridlock-v26'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ZIP_NAME: GRIDLOCK_V26_DUST2_COMBAT.zip
+      ZIP_SHA: a401f656e093627adb066917986a3b807f7405079f34833eb01af7352cf753f2
+    steps:
+      - name: Validar release público y descargar ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release view gridlock-v26 --json isDraft,isPrerelease,assets > /tmp/gridlock-v26-release.json
+          python3 - <<'PY'
+          import json, os
+          r=json.load(open('/tmp/gridlock-v26-release.json'))
+          assert not r['isDraft'] and not r['isPrerelease'], 'V26 todavía no es pública'
+          assert any(a['name']==os.environ['ZIP_NAME'] and a['size']==197058945 for a in r['assets']), 'Falta el ZIP original'
+          PY
+          mkdir -p /tmp/gridlock-v26
+          gh release download gridlock-v26 -p "$ZIP_NAME" -D /tmp/gridlock-v26
+          echo "$ZIP_SHA  /tmp/gridlock-v26/$ZIP_NAME" | sha256sum -c -
+      - name: Extraer únicamente el juego completo
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, zipfile, shutil, pathlib
+          p=pathlib.Path('/tmp/gridlock-v26')
+          with zipfile.ZipFile(p/os.environ['ZIP_NAME']) as z:
+              assert z.testzip() is None, 'ZIP dañado'
+              candidates=[i for i in z.infolist() if i.filename=='GRIDLOCK.html']
+              assert len(candidates)==1 and candidates[0].file_size==259759042, 'HTML inesperado'
+              with z.open(candidates[0]) as src, open(p/'GRIDLOCK.html','wb') as dst:
+                  shutil.copyfileobj(src,dst,1024*1024)
+          assert (p/'GRIDLOCK.html').stat().st_size==259759042
+          with open(p/'GRIDLOCK.html','rb') as f:
+              assert b'<html' in f.read(65536).lower()
+              f.seek(-65536,2)
+              assert b'</html>' in f.read().lower()
+          PY
+      - name: Publicar HTML verificado en versión y enlace permanente
+        shell: bash
+        run: |
+          set -euo pipefail
+          f=/tmp/gridlock-v26/GRIDLOCK.html
+          sha=$(sha256sum "$f" | cut -d' ' -f1)
+          gh release upload gridlock-v26 "$f" --clobber
+          mkdir -p /tmp/gridlock-check
+          gh release download gridlock-v26 -p GRIDLOCK.html -D /tmp/gridlock-check
+          echo "$sha  /tmp/gridlock-check/GRIDLOCK.html" | sha256sum -c -
+          gh release view gridlock-latest --json body > /tmp/gridlock-alias.json
+          python3 - <<'PY'
+          import json,re
+          s=json.load(open('/tmp/gridlock-alias.json'))['body'] or ''
+          v=re.search(r'Versión:\s*(\d+)',s)
+          assert not v or int(v.group(1))<=26, 'No sustituir una versión posterior'
+          PY
+          gh release upload gridlock-latest "$f" --clobber
+          rm /tmp/gridlock-check/GRIDLOCK.html
+          gh release download gridlock-latest -p GRIDLOCK.html -D /tmp/gridlock-check
+          echo "$sha  /tmp/gridlock-check/GRIDLOCK.html" | sha256sum -c -
+          gh release edit gridlock-latest --notes "Enlace permanente exclusivo de GRIDLOCK. Versión: 26.0. SHA-256: $sha." --latest=false
