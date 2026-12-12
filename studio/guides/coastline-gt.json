@@ -1,5 +1,5 @@
 {
-  "version": "Guía provisional — V187 pendiente de contraste",
+  "version": "V189 — guía provisional",
   "sections": [
     {
       "heading": "Explorar Oviedo",
@@ -19,6 +19,14 @@
       "heading": "Rendimiento y exploración",
       "paragraphs": [
         "Consulta el mapa antes de iniciar una ruta. Detén el vehículo antes de cambiar de modo. Si el navegador pierde el foco, vuelve al juego y comprueba los controles antes de continuar. Las representaciones de edificios pueden ser aproximadas."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Casa del Termómetro — Grupo 01A",
+      "paragraphs": [
+        "Busca Casa del Termómetro o San Francisco 21 y selecciona el resultado. Acércate a la ubicación para examinar el modelo individual. El grupo 01 todavía no está terminado y la reproducción de las fachadas sigue pendiente de mediciones y contraste visual.",
+        "Puedes descargar el HTML completo desde el botón DESCARGAR OFFLINE de la página original."
       ],
       "controls": []
     }
