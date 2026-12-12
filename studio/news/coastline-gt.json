@@ -1,5 +1,41 @@
 [
   {
+    "version": "V189",
+    "date": "2026-12-12",
+    "published": true,
+    "title": "COASTLINE GT V189 inicia la reconstrucción individual de la Escandalera",
+    "summary": "La Casa del Termómetro recibe un modelo vinculado a su huella OSM original y un destino en el buscador. El grupo 01 sigue abierto.",
+    "cover": "assets/coastline-gt.webp",
+    "coverAlt": "Arte promocional conceptual de COASTLINE GT, no captura de V189",
+    "sections": [
+      {
+        "heading": "La arquitectura, edificio por edificio",
+        "paragraphs": [
+          "La nueva versión incorpora una malla específica para la Casa del Termómetro (OSM 484169548) que distingue los segmentos de su esquina acristalada, las bandas horizontales, la carpintería y la marquesina. La documentación consultada describe nueve plantas. La reproducción no está certificada y las alturas, proporciones y materiales visuales requieren contraste adicional."
+        ]
+      },
+      {
+        "heading": "Jugabilidad y acceso",
+        "paragraphs": [
+          "El inmueble se añade al buscador como Casa del Termómetro, calle San Francisco, 21. El HTML completo conserva el código y los datos cartográficos originales de la V188; no se ha sustituido el atlas de 10.501 vías y 29.554 huellas."
+        ]
+      },
+      {
+        "heading": "Estado y rendimiento",
+        "paragraphs": [
+          "El despliegue V189 figura listo y la validación inicial no devolvió errores. El tamaño del HTML superó el límite de inspección automática; no hay una prueba visual de la escena ni nuevas métricas FPS verificadas. Ningún edificio del grupo 01 está certificado como terminado."
+        ]
+      },
+      {
+        "heading": "Disponibilidad",
+        "paragraphs": [
+          "La dirección permanente se mantiene: https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/. Descarga el archivo completo mediante DESCARGAR OFFLINE."
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
     "version": "V187",
     "date": "2026-11-15",
     "published": true,
