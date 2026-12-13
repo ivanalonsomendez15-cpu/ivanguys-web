@@ -78,6 +78,12 @@
         "En INSPECCIÓN 01A revisa los cinco accesos centrales, dos laterales y cinco ventanas del ático. El resultado depende de la generación de los vanos desde los tramos cartográficos y no es una certificación visual."
       ],
       "controls": []
+    },
+    {
+      "heading": "Resultado V196",
+      "paragraphs": [
+        "La inspección automática en navegador confirmó las cinco huellas, cinco mallas y cinco conjuntos de rasgos. Los modelos no están certificados como reproducciones métricas exactas."
+      ]
     }
   ]
 }
