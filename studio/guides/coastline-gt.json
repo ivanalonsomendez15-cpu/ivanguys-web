@@ -1,5 +1,5 @@
 {
-  "version": "V191 — guía provisional",
+  "version": "V192 — guía provisional",
   "sections": [
     {
       "heading": "Explorar Oviedo",
@@ -41,6 +41,13 @@
       "heading": "Teatro Campoamor — Grupo 01A",
       "paragraphs": [
         "Busca Teatro Campoamor en el GPS y acércate por la calle Pelayo al entorno de la Escandalera. La nueva malla contiene el diseño de los siete accesos, ventanales altos y elementos arquitectónicos. Su verificación visual y métrica está pendiente; el grupo no se considera terminado."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Palacio de la Junta General — Grupo 01A",
+      "paragraphs": [
+        "Busca Junta General, Palacio Regional o Fruela 13 y selecciona el resultado. Acércate por la calle Fruela para comprobar la malla individual, cuya aparición y fidelidad visual siguen pendientes de prueba in situ. El grupo no está terminado."
       ],
       "controls": []
     }
