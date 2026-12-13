@@ -1,5 +1,41 @@
 [
   {
+    "version": "V190",
+    "date": "2026-12-13",
+    "published": true,
+    "title": "COASTLINE GT V190 incorpora la Casa García Conde a la reconstrucción de la Escandalera",
+    "summary": "Un modelo individual vinculado al inmueble histórico añade torres, mansardas, balcones y destino GPS; el grupo 01A continúa abierto.",
+    "cover": "assets/coastline-gt.webp",
+    "coverAlt": "Arte promocional conceptual de COASTLINE GT, no captura de V190",
+    "sections": [
+      {
+        "heading": "La Casa García Conde",
+        "paragraphs": [
+          "La nueva malla se vincula exclusivamente al identificador OSM 161422982. El código representa los rasgos distintivos de las referencias fotográficas: dos rotondas rematadas por cúpulas, cubierta de mansarda, óculos, balaustradas y decoración de piedra. Las dimensiones son estimadas; la fachada y la cubierta no están certificadas."
+        ]
+      },
+      {
+        "heading": "Exploración y GPS",
+        "paragraphs": [
+          "Se añade Casa García Conde al buscador, con alias Casa Conde y acceso por la calle Argüelles. Se conserva el modelo de la Casa del Termómetro y el atlas original de 10.501 vías y 29.554 huellas."
+        ]
+      },
+      {
+        "heading": "Validación y rendimiento",
+        "paragraphs": [
+          "El despliegue V190 está listo y no registró errores en la validación inicial. El tamaño del HTML excede el límite de inspección automática; aún no se ha verificado visualmente el modelo en la escena ni medido su rendimiento. El grupo 01A sigue abierto, con cero edificios certificados."
+        ]
+      },
+      {
+        "heading": "Disponibilidad",
+        "paragraphs": [
+          "El enlace permanente sigue siendo https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/. El HTML completo se obtiene con DESCARGAR OFFLINE."
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
     "version": "V189",
     "date": "2026-12-12",
     "published": true,
