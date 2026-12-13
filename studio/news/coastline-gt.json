@@ -1,5 +1,35 @@
 [
   {
+    "version": "V196",
+    "date": "2026-12-13",
+    "published": true,
+    "title": "COASTLINE GT V196 corrige la asignación de los vanos del Teatro Campoamor",
+    "summary": "La prueba de V195 confirmó 29.554 huellas, cinco mallas válidas y cuatro comprobaciones de rasgos superadas. V196 corrige la distribución de los arcos en la fachada del Campoamor.",
+    "cover": "assets/coastline-gt.webp",
+    "coverAlt": "Arte promocional conceptual, no captura de V196",
+    "sections": [
+      {
+        "heading": "Corrección localizada",
+        "paragraphs": [
+          "Cada vano se asigna a un tramo real de la fachada dentro de su intervalo correspondiente, evitando duplicaciones por solapamiento de segmentos OSM y ajustando la anchura disponible. No se modifica la huella original."
+        ]
+      },
+      {
+        "heading": "Pruebas y estado",
+        "paragraphs": [
+          "La inspección de V195 localizó las cinco huellas y generó las cinco mallas, con cuatro de cinco comprobaciones de rasgos superadas. V196 se ha desplegado sin errores de validación inicial. El tamaño del HTML supera el límite de inspección automática. La certificación arquitectónica y la comparación visual in situ siguen pendientes."
+        ]
+      },
+      {
+        "heading": "Disponibilidad",
+        "paragraphs": [
+          "Se conserva el enlace permanente https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/ y la descarga completa."
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
     "version": "V195",
     "date": "2026-12-13",
     "published": true,
