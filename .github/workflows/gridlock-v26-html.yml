@@ -3,6 +3,10 @@ on:
   release:
     types: [published]
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/gridlock-v26-html.yml'
 permissions:
   contents: write
 concurrency:
@@ -10,12 +14,12 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.event_name == 'workflow_dispatch' || github.event.release.tag_name == 'gridlock-v26'
+    if: github.event_name == 'workflow_dispatch' || github.event_name == 'push' || github.event.release.tag_name == 'gridlock-v26'
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      ZIP_NAME: GRIDLOCK_V26_DUST2_COMBAT.zip
+      ZIP_NAME: GRIDLOCK_V26_DUST2_COMBAT.1.zip
       HTML_SHA: caa24b1e476723a6ceceb1b32cde224f45cc1a3d91ce558f061f849d8768f4ee
       ZIP_SHA: a401f656e093627adb066917986a3b807f7405079f34833eb01af7352cf753f2
     steps:
