@@ -1,5 +1,35 @@
 [
   {
+    "version": "V195",
+    "date": "2026-12-13",
+    "published": true,
+    "title": "COASTLINE GT V195 incorpora inspección arquitectónica desde el atlas completo de Oviedo",
+    "summary": "La auditoría deja de depender de la caché del sector, añade vistas de las mallas individuales y referencias arquitectónicas.",
+    "cover": "assets/coastline-gt.webp",
+    "coverAlt": "Arte promocional conceptual, no captura de V195",
+    "sections": [
+      {
+        "heading": "Inspección del grupo 01A",
+        "paragraphs": [
+          "La nueva auditoría usa las 29.554 huellas del atlas empaquetado como fuente y presenta los resultados de las cinco mallas de forma individual. Las previsualizaciones giratorias se generan desde la geometría del propio código."
+        ]
+      },
+      {
+        "heading": "Correcciones",
+        "paragraphs": [
+          "Se añade una representación interpretativa del reloj del Banco Herrero y enlaces a las referencias de los cinco edificios. Las proporciones verticales aún no están certificadas."
+        ]
+      },
+      {
+        "heading": "Estado y disponibilidad",
+        "paragraphs": [
+          "Despliegue listo sin errores de validación inicial. El inspector HTML no puede analizar todo el archivo por su tamaño. Se mantiene la descarga completa y la dirección permanente; no se declara terminado el grupo 01A."
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
     "version": "V194",
     "date": "2026-12-13",
     "published": true,
