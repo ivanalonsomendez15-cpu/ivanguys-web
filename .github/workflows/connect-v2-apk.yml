@@ -31,8 +31,19 @@ jobs:
               w.setparams((1,2,rate,0,"NONE","not compressed"))
               w.writeframes(b"".join(struct.pack("<h",int(10000*min(1,(i%rate)/1000,(rate-i%rate)/1000)*math.sin(2*math.pi*(720 if i//(rate//3)%2 else 950)*i/rate))) for i in range(7*rate)))
           PY
-      - uses: android-actions/setup-android@v3
-      - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Configure preinstalled Android SDK
+        run: |
+          export ANDROID_HOME=/usr/local/lib/android/sdk
+          export ANDROID_SDK_ROOT="$ANDROID_HOME"
+          echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$ANDROID_HOME" >> "$GITHUB_ENV"
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          test -x "$SDKMANAGER"
+          if [ ! -f "$ANDROID_HOME/platforms/android-35/android.jar" ] || [ ! -x "$ANDROID_HOME/build-tools/35.0.0/apksigner" ]; then
+            set +o pipefail
+            yes | "$SDKMANAGER" --sdk_root="$ANDROID_HOME" --licenses >/dev/null
+            "$SDKMANAGER" --sdk_root="$ANDROID_HOME" 'platforms;android-35' 'build-tools;35.0.0'
+          fi
       - run: gradle -p connect-v2 :app:assembleDebug --no-daemon
       - run: |
           APK=connect-v2/app/build/outputs/apk/debug/app-debug.apk
