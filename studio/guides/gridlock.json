@@ -1,5 +1,5 @@
 {
-  "version": "V23.0",
+  "version": "V26.0",
   "sections": [
     {
       "heading": "1. Primeros pasos",
@@ -636,6 +636,14 @@
         "Descomprime el ZIP completo y abre GRIDLOCK.html. Selecciona DUST II ORIGINAL en MAPA o DUST II JUGAR en el menú principal. Elige modo, arma y dificultad. La edición incluye cinco modos individuales y exploración libre.",
         "WASD y ratón; clic dispara, clic derecho apunta, R recarga, espacio salta y Esc pausa. Hay controles táctiles. El multijugador online no usa todavía Dust II. El paquete incluye materiales aproximados y optimizados.",
         "Esta sección documenta la edición local V26; el enlace HTML permanente continúa siendo el de la versión pública anterior hasta que exista una publicación verificada del nuevo paquete."
+      ]
+    },
+    {
+      "heading": "60. V27: edición local de realismo y físicas (en pruebas)",
+      "paragraphs": [
+        "Utiliza el instalador local entregado con la compilación, el HTML o ZIP exacto de V26 y el ZIP original de modelos. El instalador comprueba los datos y genera GRIDLOCK.html completo sin conexión. No modifica la base original.",
+        "En Dust II, usa F8 o el botón de depuración para consultar mallas cercanas, límites, hitboxes, rutas y tiempos de físicas. El modo conserva el combate individual; el multijugador de Dust II todavía no está disponible. Se necesitan pruebas de GPU y dispositivos móviles.",
+        "Esta sección describe una edición local de desarrollo y no una descarga pública. El enlace permanente conserva V26."
       ]
     }
   ]
