@@ -1,5 +1,41 @@
 [
   {
+    "version": "V191",
+    "date": "2026-12-13",
+    "published": true,
+    "title": "COASTLINE GT V191 reconstruye la fachada del Teatro Campoamor",
+    "summary": "El tercer modelo individual del grupo 01A incorpora accesos arqueados, grandes ventanales y decoración arquitectónica, conservando el atlas urbano.",
+    "cover": "assets/coastline-gt.webp",
+    "coverAlt": "Arte promocional conceptual de COASTLINE GT, no captura de V191",
+    "sections": [
+      {
+        "heading": "El Campoamor, edificio por edificio",
+        "paragraphs": [
+          "El código incorpora una malla exclusiva de la huella OSM 11128109, con una composición basada en las fotografías de la galería oficial del teatro y Wikimedia Commons. Se modelan cinco accesos centrales y dos laterales, puertas, ventanales, balaustradas, relieves y la inscripción del teatro. Las dimensiones verticales y los detalles laterales son aproximados; la geometría no está certificada."
+        ]
+      },
+      {
+        "heading": "Exploración y continuidad",
+        "paragraphs": [
+          "El destino Teatro Campoamor se mantiene en el buscador. El juego conserva las 10.501 vías y las 29.554 huellas del atlas anterior, junto con los modelos de Casa del Termómetro y Casa García Conde."
+        ]
+      },
+      {
+        "heading": "Validación y rendimiento",
+        "paragraphs": [
+          "AppDeploy informa de que el despliegue V191 está listo, sin errores de validación. El inspector automático no ha podido analizar el HTML por su tamaño; no se ha verificado el renderizado in situ ni medido FPS. Tres de los cinco edificios cuentan con nuevas implementaciones individuales; ninguno está certificado y el grupo 01A permanece abierto."
+        ]
+      },
+      {
+        "heading": "Disponibilidad",
+        "paragraphs": [
+          "El enlace permanente sigue siendo https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/. El archivo HTML completo está disponible mediante DESCARGAR OFFLINE."
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
     "version": "V190",
     "date": "2026-12-13",
     "published": true,
