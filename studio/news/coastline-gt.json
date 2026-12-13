@@ -1,5 +1,41 @@
 [
   {
+    "version": "V192",
+    "date": "2026-12-13",
+    "published": true,
+    "title": "COASTLINE GT V192 añade el Palacio de la Junta General a la reconstrucción de Fruela",
+    "summary": "Cuarto modelo individual del grupo 01A, con fachada monumental, cubierta abombada y destino GPS.",
+    "cover": "assets/coastline-gt.webp",
+    "coverAlt": "Arte promocional conceptual de COASTLINE GT, no captura de V192",
+    "sections": [
+      {
+        "heading": "La arquitectura del Palacio Regional",
+        "paragraphs": [
+          "El código incorpora una malla exclusiva de la huella OSM 202430900, con tres cuerpos centrales arqueados, columnas, balcones, escalinata y cubierta de pizarra abombada. Las referencias incluyen https://www.jgpa.es/el-palacio y https://mapcarta.com/es/W202430900. Las dimensiones y los relieves son estimados."
+        ]
+      },
+      {
+        "heading": "Exploración y jugabilidad",
+        "paragraphs": [
+          "El buscador incorpora Junta General y Fruela 13. Se conservan las 10.501 vías y las 29.554 huellas del atlas original sin modificarlas."
+        ]
+      },
+      {
+        "heading": "Validación, gráficos y rendimiento",
+        "paragraphs": [
+          "AppDeploy confirma el despliegue listo sin errores de validación. El inspector HTML superó su límite de tamaño; la presencia de la huella en el atlas comprimido y el renderizado in situ no se han comprobado en esta entrega. No hay medidas FPS nuevas. Cuatro de cinco modelos individuales están implementados en código; ninguno está certificado."
+        ]
+      },
+      {
+        "heading": "Disponibilidad",
+        "paragraphs": [
+          "El enlace permanente se mantiene: https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/ El HTML completo se obtiene con DESCARGAR OFFLINE. El grupo 01A permanece abierto."
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
     "version": "V191",
     "date": "2026-12-13",
     "published": true,
