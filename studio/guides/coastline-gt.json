@@ -1,5 +1,5 @@
 {
-  "version": "V192 — guía provisional",
+  "version": "V193 — guía provisional",
   "sections": [
     {
       "heading": "Explorar Oviedo",
@@ -48,6 +48,13 @@
       "heading": "Palacio de la Junta General — Grupo 01A",
       "paragraphs": [
         "Busca Junta General, Palacio Regional o Fruela 13 y selecciona el resultado. Acércate por la calle Fruela para comprobar la malla individual, cuya aparición y fidelidad visual siguen pendientes de prueba in situ. El grupo no está terminado."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Banco Herrero, Ayuntamiento y Camposagrado",
+      "paragraphs": [
+        "Busca los tres nombres en el GPS. Acércate por las vías señaladas para comprobar sus modelos. El Ayuntamiento conserva los accesos anteriores; los arcos representados no garantizan paso físico. Las fachadas y el renderizado específico aún requieren comprobación. El grupo 01A tiene cinco modelos escritos, no certificados."
       ],
       "controls": []
     }
