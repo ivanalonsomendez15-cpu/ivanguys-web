@@ -1,5 +1,5 @@
 {
-  "version": "V194 — guía provisional",
+  "version": "V195 — guía provisional",
   "sections": [
     {
       "heading": "Explorar Oviedo",
@@ -62,6 +62,13 @@
       "heading": "Auditar grupo 01A",
       "paragraphs": [
         "Tras cargar el atlas, pulsa AUDITAR 01A. Comprueba las cinco filas, sus huellas, triángulos y estado de rasgos. Una malla válida no equivale a una fachada medida ni certificada. Cierra el panel para volver a conducir."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Inspección completa 01A",
+      "paragraphs": [
+        "Abre INSPECCIÓN 01A desde la página principal o https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/game.html?audit=01A. El panel verifica las huellas del atlas completo, genera las mallas y permite girar las vistas que estén disponibles. Las referencias enlazadas sirven para contrastar la arquitectura; la inspección técnica no equivale a certificar la fidelidad."
       ],
       "controls": []
     }
