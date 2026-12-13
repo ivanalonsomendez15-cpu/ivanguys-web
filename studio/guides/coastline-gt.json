@@ -1,5 +1,5 @@
 {
-  "version": "V196 — guía provisional",
+  "version": "V197 — guía provisional",
   "sections": [
     {
       "heading": "Explorar Oviedo",
@@ -84,6 +84,13 @@
       "paragraphs": [
         "La inspección automática en navegador confirmó las cinco huellas, cinco mallas y cinco conjuntos de rasgos. Los modelos no están certificados como reproducciones métricas exactas."
       ]
+    },
+    {
+      "heading": "Revisión arquitectónica 01A",
+      "paragraphs": [
+        "Abre game.html?audit=01A para inspeccionar las cinco mallas y consultar referencias. V197 modifica los cinco modelos con detalles inspirados en fotografías; no equivale a una certificación métrica. Próximo grupo propuesto: Cajastur, Casa Chile, Fruela 12, Uría 1 y Uría 3."
+      ],
+      "controls": []
     }
   ]
 }
