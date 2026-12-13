@@ -1,5 +1,5 @@
 {
-  "version": "V195 — guía provisional",
+  "version": "V196 — guía provisional",
   "sections": [
     {
       "heading": "Explorar Oviedo",
@@ -69,6 +69,13 @@
       "heading": "Inspección completa 01A",
       "paragraphs": [
         "Abre INSPECCIÓN 01A desde la página principal o https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/game.html?audit=01A. El panel verifica las huellas del atlas completo, genera las mallas y permite girar las vistas que estén disponibles. Las referencias enlazadas sirven para contrastar la arquitectura; la inspección técnica no equivale a certificar la fidelidad."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Comprobación de Campoamor",
+      "paragraphs": [
+        "En INSPECCIÓN 01A revisa los cinco accesos centrales, dos laterales y cinco ventanas del ático. El resultado depende de la generación de los vanos desde los tramos cartográficos y no es una certificación visual."
       ],
       "controls": []
     }
