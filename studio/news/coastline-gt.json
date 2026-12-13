@@ -1,5 +1,54 @@
 [
   {
+    "version": "V197",
+    "date": "2026-12-13",
+    "published": true,
+    "title": "COASTLINE GT V197 refina los cinco edificios de la Escandalera y Fruela",
+    "summary": "Revisión basada en referencias fotográficas: materiales, cristaleras, balaustradas, escalinata y cúpula cobriza.",
+    "cover": "assets/coastline-gt.webp",
+    "coverAlt": "Arte promocional conceptual, no captura de V197",
+    "sections": [
+      {
+        "heading": "Cinco reconstrucciones individuales",
+        "paragraphs": [
+          "Termómetro: cristalera alta y carpintería. Casa García Conde: balaustradas pétreas y guirnaldas. Campoamor: balaustrada del ático. Junta General: barandillas de escalinata. Banco Herrero: tono cobrizo de cúpula, detalles del reloj, dos niveles principales de ventanales y rejas. Las proporciones siguen siendo estimadas."
+        ],
+        "bullets": [
+          "https://www.urbipedia.org/hoja/Casa_del_Term%C3%B3metro",
+          "https://ovetus.com/casa-conde-oviedo.html",
+          "https://www.teatrocampoamor.es/galeria.html",
+          "https://www.jgpa.es/planta-baja-vista-exterior-del-palacio",
+          "https://oviedo.vivirasturias.com/patrimonio-civil/i/60864241/edificio-banco-herrero"
+        ]
+      },
+      {
+        "heading": "Jugabilidad y gráficos",
+        "paragraphs": [
+          "Se conserva el juego completo, la inspección 01A y el atlas anterior de 29.554 huellas y 10.501 trazados. No se han alterado las huellas OSM originales."
+        ]
+      },
+      {
+        "heading": "Validación y límites",
+        "paragraphs": [
+          "Despliegue listo sin errores de validación inicial. El inspector sigue limitado por el tamaño del HTML. La nueva versión no cuenta con una prueba de renderizado in situ ni nuevas medidas FPS. No se certifica una coincidencia métrica o visual del 100 %."
+        ]
+      },
+      {
+        "heading": "Próximo grupo",
+        "paragraphs": [
+          "Propuesta 01B: Cajastur, Casa Chile, Fruela 12, Uría 1 y Uría 3. No se considera completado el objetivo final de 01A."
+        ]
+      },
+      {
+        "heading": "Disponibilidad",
+        "paragraphs": [
+          "https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/"
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
     "version": "V196",
     "date": "2026-12-13",
     "published": true,
