@@ -1,5 +1,46 @@
 [
   {
+    "version": "V193",
+    "date": "2026-12-13",
+    "published": true,
+    "title": "COASTLINE GT V193 acelera la reconstrucción monumental de Oviedo con tres modelos individuales",
+    "summary": "Banco Herrero, Ayuntamiento y Palacio de Camposagrado reciben código arquitectónico específico; cinco modelos escritos en 01A y dos más en desarrollo.",
+    "cover": "assets/coastline-gt.webp",
+    "coverAlt": "Arte promocional conceptual, no captura de V193",
+    "sections": [
+      {
+        "heading": "Tres edificios, tres diseños",
+        "paragraphs": [
+          "Banco Herrero (OSM 202430899): cúpula esquinera, mansardas y balcones; Ayuntamiento (OSM 88682560): torre, reloj y arquería representada sin paso físico nuevo; Camposagrado (OSM 80588648): fachadas diferenciadas de Porlier y San Juan. Las proporciones y ornamentos siguen siendo interpretativos."
+        ],
+        "bullets": [
+          "Referencias: https://oviedo.vivirasturias.com/patrimonio-civil/i/60864241/edificio-banco-herrero",
+          "https://el.tesorodeoviedo.es/index.php?title=Casa_consistorial",
+          "https://www.spain.info/es/lugares-interes/palacio-camposagrado/"
+        ]
+      },
+      {
+        "heading": "Jugabilidad y continuidad",
+        "paragraphs": [
+          "Se mantienen los destinos GPS existentes, el HTML completo y los datos originales de 10.501 vías y 29.554 huellas. Los modelos específicos recurren al modelo anterior si faltan datos de orientación. El desarrollo futuro se organiza en lotes, sin renunciar a reconstrucciones individuales."
+        ]
+      },
+      {
+        "heading": "Verificación y rendimiento",
+        "paragraphs": [
+          "AppDeploy confirma despliegue listo con validación sin errores; advierte que el HTML excede el límite de inspección y que hay siete pruebas declaradas. No se ha comprobado el renderizado in situ ni medido FPS. Cinco modelos de 01A y dos adicionales están escritos en código, cero certificados. El grupo no está terminado."
+        ]
+      },
+      {
+        "heading": "Disponibilidad",
+        "paragraphs": [
+          "Juego y descarga HTML en https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/. Se conserva el enlace original."
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
     "version": "V192",
     "date": "2026-12-13",
     "published": true,
