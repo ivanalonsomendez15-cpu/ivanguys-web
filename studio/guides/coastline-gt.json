@@ -1,5 +1,5 @@
 {
-  "version": "V190 — guía provisional",
+  "version": "V191 — guía provisional",
   "sections": [
     {
       "heading": "Explorar Oviedo",
@@ -34,6 +34,13 @@
       "heading": "Casa García Conde — Grupo 01A",
       "paragraphs": [
         "Busca Casa Conde o Casa García Conde en el GPS y selecciona el resultado. Acércate a la Plaza de la Escandalera por la calle Argüelles. El modelo individual es provisional; todavía debe contrastarse con fotografías y mediciones. La Casa del Termómetro continúa disponible y el grupo no está terminado."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Teatro Campoamor — Grupo 01A",
+      "paragraphs": [
+        "Busca Teatro Campoamor en el GPS y acércate por la calle Pelayo al entorno de la Escandalera. La nueva malla contiene el diseño de los siete accesos, ventanales altos y elementos arquitectónicos. Su verificación visual y métrica está pendiente; el grupo no se considera terminado."
       ],
       "controls": []
     }
