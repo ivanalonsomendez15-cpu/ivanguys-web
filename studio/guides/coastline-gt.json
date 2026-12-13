@@ -1,5 +1,5 @@
 {
-  "version": "V193 — guía provisional",
+  "version": "V194 — guía provisional",
   "sections": [
     {
       "heading": "Explorar Oviedo",
@@ -55,6 +55,13 @@
       "heading": "Banco Herrero, Ayuntamiento y Camposagrado",
       "paragraphs": [
         "Busca los tres nombres en el GPS. Acércate por las vías señaladas para comprobar sus modelos. El Ayuntamiento conserva los accesos anteriores; los arcos representados no garantizan paso físico. Las fachadas y el renderizado específico aún requieren comprobación. El grupo 01A tiene cinco modelos escritos, no certificados."
+      ],
+      "controls": []
+    },
+    {
+      "heading": "Auditar grupo 01A",
+      "paragraphs": [
+        "Tras cargar el atlas, pulsa AUDITAR 01A. Comprueba las cinco filas, sus huellas, triángulos y estado de rasgos. Una malla válida no equivale a una fachada medida ni certificada. Cierra el panel para volver a conducir."
       ],
       "controls": []
     }
