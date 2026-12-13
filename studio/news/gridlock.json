@@ -848,5 +848,41 @@
         "caption": "Archivo histórico: interfaz de importación V23. No es una captura del combate V26."
       }
     ]
+  },
+  {
+    "version": "V27",
+    "date": "2026-12-13",
+    "published": true,
+    "title": "GRIDLOCK XXVII — Avance de realismo, personajes y físicas",
+    "summary": "Compilación local de desarrollo basada en V26: personajes esqueléticos, colisiones triangulares en Dust II, hitboxes articuladas y herramientas de diagnóstico. No es una nueva descarga pública.",
+    "cover": "assets/gridlock-v23-cover.webp",
+    "coverAlt": "Arte de archivo de GRIDLOCK, no captura de V27.",
+    "sections": [
+      {
+        "heading": "Personajes y animaciones",
+        "paragraphs": [
+          "La edición local incorpora dos modelos de terceros aportados para pruebas, con 16.470 y 17.715 triángulos y esqueletos de 94 y 86 huesos. Se han seleccionado clips de movimiento y se utilizan alternativas propias para las acciones que requieren adaptación. No se afirma que todas las animaciones sean originales."
+        ]
+      },
+      {
+        "heading": "Física de Dust II",
+        "paragraphs": [
+          "El análisis registra 3.283 mallas y 3.780.790 triángulos candidatos a colisión. Se excluyeron 52 volúmenes del sistema sólido para no tratar disparadores como paredes. Se incorporaron consultas espaciales, cápsulas, hitboxes articuladas y diagnóstico local."
+        ]
+      },
+      {
+        "heading": "Verificación y límites",
+        "paragraphs": [
+          "Las pruebas de lógica y de lectura de recursos se ejecutaron sin GPU. Se verificó suelo en cuatro emplazamientos; 91 de 94 puntos de navegación de la muestra fueron compatibles. Quedan pendientes pruebas visuales, móvil, red, integración completa del multijugador de Dust II, sombras y ajuste de navegación."
+        ]
+      },
+      {
+        "heading": "Estado de distribución",
+        "paragraphs": [
+          "La reconstrucción local desde V26 y los recursos aportados produce un HTML completo de 359.605.585 bytes. No se publica este paquete en Releases al no haberse acreditado autorización para redistribuir los recursos de terceros. La descarga permanente y el historial de versiones permanecen intactos. V27 no es aún una versión pública; queda pendiente la edición con recursos propios o de licencia compatible."
+        ]
+      }
+    ],
+    "images": []
   }
 ]
