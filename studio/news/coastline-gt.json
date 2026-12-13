@@ -1,5 +1,41 @@
 [
   {
+    "version": "V194",
+    "date": "2026-12-13",
+    "published": true,
+    "title": "COASTLINE GT V194 revisa los cinco edificios del grupo 01A e incorpora una auditoría de mallas",
+    "summary": "Correcciones de arquitectura, prueba técnica de las huellas y mallas específicas, y distinción entre comprobación de código y fidelidad visual.",
+    "cover": "assets/coastline-gt.webp",
+    "coverAlt": "Arte promocional conceptual, no captura de V194",
+    "sections": [
+      {
+        "heading": "Correcciones arquitectónicas",
+        "paragraphs": [
+          "Casa del Termómetro: cuerpo superior provisional y marquesina oscura. Casa García Conde: barandillas refinadas. Campoamor: ajuste de inscripción. Junta General: control de creación de cubierta central. Banco Herrero: cierre de cúpula y nervaduras metálicas."
+        ]
+      },
+      {
+        "heading": "Auditoría del grupo 01A",
+        "paragraphs": [
+          "El botón AUDITAR 01A construye las cinco mallas en memoria a partir de las huellas cargadas y comprueba coordenadas finitas, triángulos y rasgos esperados. No certifica mediciones ni renderizado visual."
+        ]
+      },
+      {
+        "heading": "Estado y continuidad",
+        "paragraphs": [
+          "Despliegue listo sin errores de validación inicial. El inspector HTML no puede analizar el archivo completo por su tamaño. Las dimensiones siguen siendo interpretativas y no existen métricas FPS nuevas. Se conserva el enlace permanente y el atlas anterior; grupo 01A pendiente de certificación."
+        ]
+      },
+      {
+        "heading": "Disponibilidad",
+        "paragraphs": [
+          "https://coastline-gt-oviedo-v29-mapa-10501-hn2m4q.v2.appdeploy.ai/"
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
     "version": "V193",
     "date": "2026-12-13",
     "published": true,
