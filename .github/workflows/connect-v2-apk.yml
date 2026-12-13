@@ -1,4 +1,4 @@
-name: CONNECT Android build
+name: CONNECT Android V3 build
 on:
   push:
     branches: [connect-v2-apk-build]
@@ -31,6 +31,7 @@ jobs:
               w.setparams((1,2,rate,0,"NONE","not compressed"))
               w.writeframes(b"".join(struct.pack("<h",int(10000*min(1,(i%rate)/1000,(rate-i%rate)/1000)*math.sin(2*math.pi*(720 if i//(rate//3)%2 else 950)*i/rate))) for i in range(7*rate)))
           PY
+          python3 upgrade-v3.py
       - name: Configure preinstalled Android SDK
         run: |
           export ANDROID_HOME=/usr/local/lib/android/sdk
@@ -49,14 +50,14 @@ jobs:
           APK=connect-v2/app/build/outputs/apk/debug/app-debug.apk
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
           mkdir -p output
-          cp "$APK" output/IVANGUYS-CONNECT-V2.0.apk
-          cp "$APK" connect-v2/IVANGUYS-CONNECT-V2.0.apk
+          cp "$APK" output/IVANGUYS-CONNECT-V3.0-CALLS.apk
+          cp "$APK" connect-v2/IVANGUYS-CONNECT-V3.0-CALLS.apk
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f connect-v2/IVANGUYS-CONNECT-V2.0.apk
-          git commit -m 'Deliver verified Android APK'
+          git add -f connect-v2/IVANGUYS-CONNECT-V3.0-CALLS.apk
+          git commit -m 'Deliver verified V3 calls APK'
           git push origin HEAD:connect-v2-apk-build
       - uses: actions/upload-artifact@v4
         with:
-          name: IVANGUYS-CONNECT-V2.0
-          path: output/IVANGUYS-CONNECT-V2.0.apk
+          name: IVANGUYS-CONNECT-V3.0-CALLS
+          path: output/IVANGUYS-CONNECT-V3.0-CALLS.apk
