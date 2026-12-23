@@ -1,10 +1,18 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-23T15:44:01.968909+00:00",
+  "lastUpdated": "2026-12-23T21:16:08.667752+00:00",
   "channelTitle": "ivanguys",
   "subscribers": 676,
-  "videoCount": 203,
+  "videoCount": 204,
   "videos": [
+    {
+      "id": "87NJYRp6dOQ",
+      "title": "Me TIRÉ PEDOS para Ganar con Mi Amigo!",
+      "url": "https://www.youtube.com/watch?v=87NJYRp6dOQ",
+      "thumbnail": "https://i1.ytimg.com/vi/87NJYRp6dOQ/hqdefault.jpg",
+      "published": "2026-12-23T20:30:20+00:00",
+      "type": "video"
+    },
     {
       "id": "azd45Acvq90",
       "title": "Demostrando que un pan puede llegar a 1.000 subs día 45 #pan  #challenge",
@@ -116,14 +124,6 @@
       "thumbnail": "https://i4.ytimg.com/vi/_mfbTZWvaHI/hqdefault.jpg",
       "published": "2026-11-21T17:00:31+00:00",
       "type": "video"
-    },
-    {
-      "id": "IJ6I9Gr3GpA",
-      "title": "“AURA” #humor #mindset #factos #aura #edits #fyp #shorts #reels #viral",
-      "url": "https://www.youtube.com/watch?v=IJ6I9Gr3GpA",
-      "thumbnail": "https://i2.ytimg.com/vi/IJ6I9Gr3GpA/hqdefault.jpg",
-      "published": "2026-11-20T17:00:17+00:00",
-      "type": "short"
     }
   ]
 }
